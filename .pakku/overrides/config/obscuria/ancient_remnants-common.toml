@@ -5,43 +5,43 @@
 #====================================================
 # Default: 100
 # Range: > 0
-hunter_monolith_placement_spacing = 60
+hunter_monolith_placement_spacing = 50
 # Default: 20
 # Range: > 0
-hunter_monolith_placement_separation = 20
-hunter_monolith_biomes = ["minecraft:badlands"]
+hunter_monolith_placement_separation = 25
+hunter_monolith_biomes = ["#ancient_remnants:has_structure/cherry_monument", "#c:is_badlands", "#minecraft:is_badlands", "minecraft:badlands"]
 # Default: 100
 # Range: > 0
-warrior_monolith_placement_spacing = 60
+warrior_monolith_placement_spacing = 50
 # Default: 20
 # Range: > 0
-warrior_monolith_placement_separation = 20
-warrior_monolith_biomes = ["minecraft:ice_spikes"]
+warrior_monolith_placement_separation = 25
+warrior_monolith_biomes = ["minecraft:snowy_slopes", "minecraft:ice_spikes"]
 # Default: 100
 # Range: > 0
-sentinel_monolith_placement_spacing = 60
+sentinel_monolith_placement_spacing = 50
 # Default: 20
 # Range: > 0
-sentinel_monolith_placement_separation = 20
+sentinel_monolith_placement_separation = 25
 sentinel_monolith_biomes = ["minecraft:deep_frozen_ocean"]
 # Default: 100
 # Range: > 0
-cherry_monument_placement_spacing = 60
+cherry_monument_placement_spacing = 50
 # Default: 20
 # Range: > 0
-cherry_monument_placement_separation = 20
+cherry_monument_placement_separation = 25
 cherry_monument_biomes = ["minecraft:cherry_grove"]
 # Default: 100
 # Range: > 0
-oakwood_monument_placement_spacing = 60
+oakwood_monument_placement_spacing = 50
 # Default: 20
 # Range: > 0
-oakwood_monument_placement_separation = 20
+oakwood_monument_placement_separation = 25
 oakwood_monument_biomes = ["#minecraft:is_forest"]
 # Default: 100
 # Range: > 0
-coniferous_monument_placement_spacing = 60
+coniferous_monument_placement_spacing = 50
 # Default: 20
 # Range: > 0
-coniferous_monument_placement_separation = 20
-coniferous_monument_biomes = ["#minecraft:is_taiga"]
+coniferous_monument_placement_separation = 25
+coniferous_monument_biomes = ["#c:is_taiga", "#minecraft:is_taiga"]
