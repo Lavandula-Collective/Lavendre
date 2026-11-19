@@ -1,7 +1,0 @@
-{
-  "type": "remi:tag",
-  "id": "vinery:white_wine",
-  "tag": "vinery:white_wine",
-  "registry": "minecraft:item",
-  "enabled": false
-}

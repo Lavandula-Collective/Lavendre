@@ -5,7 +5,9 @@
   "contents": [
     "#c:foods/raw_fish",
     "#c:foods/raw_fishes",
-    "#tide:fish"
+    "#tide:fish",
+    "#tide:cookable_fish",
+    "tide:crystalline_carp"
   ],
   "exclusions": [
     "farmersdelight:cod_slice",

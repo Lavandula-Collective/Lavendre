@@ -1,0 +1,5 @@
+{
+  "id": "lavendre:stagecoaches",
+  "type": "remi:regex",
+  "regex": ".*:.*stagecoach.*"
+}

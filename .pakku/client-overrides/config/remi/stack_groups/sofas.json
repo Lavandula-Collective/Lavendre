@@ -1,0 +1,5 @@
+{
+  "id": "lavendre:sofas",
+  "type": "remi:regex",
+  "regex": ".*:.*_sofa$"
+}

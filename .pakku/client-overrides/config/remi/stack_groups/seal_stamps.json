@@ -1,0 +1,5 @@
+{
+  "id": "lavendre:seal_stamps",
+  "type": "remi:regex",
+  "regex": "envelope:.*seal_stamp$"
+}

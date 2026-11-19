@@ -1,0 +1,5 @@
+{
+  "id": "lavendre:cook_stools",
+  "type": "remi:regex",
+  "regex": ".*:cook_stool_.*"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "lavendre:boards",
+  "type": "remi:regex",
+  "regex": "kaleidoscope_tavern:.*_board$"
+}

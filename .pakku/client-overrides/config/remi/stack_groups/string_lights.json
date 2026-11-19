@@ -1,0 +1,5 @@
+{
+  "id": "lavendre:string_lights",
+  "type": "remi:regex",
+  "regex": "kaleidoscope_tavern:.*string_lights_.*"
+}

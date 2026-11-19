@@ -1,0 +1,5 @@
+{
+  "id": "lavendre:special_paintings",
+  "type": "remi:regex",
+  "regex": "kaleidoscope_tavern:.*_painting$"
+}
