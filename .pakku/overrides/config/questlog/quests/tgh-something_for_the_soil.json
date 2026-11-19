@@ -1,0 +1,62 @@
+{
+  "title": "Something for the Soil",
+  "sort_order": 2,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Prepare §3Organic Compost§r. Its recipes combine dirt, straw, and bone meal with tree bark or rotten flesh. Place it where it can mature; sun, nearby water, and mushrooms help the composting process.\n\n§8§oGood soil is worth a little patience.§r",
+  "description_completed": "You've prepared §3Organic Compost§r, ready to leave to mature.\n\n§8§oGood soil is worth a little patience.§r",
+  "icon": {
+    "item": "farmersdelight:organic_compost"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-a_fiber_worth_keeping",
+      "icon": {
+        "item": "farmersdelight:straw"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:organic_compost",
+          "icon": {
+            "item": "farmersdelight:organic_compost"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:organic_compost",
+          "icon": {
+            "item": "farmersdelight:organic_compost"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:organic_compost"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_meal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

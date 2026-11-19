@@ -1,0 +1,83 @@
+{
+  "title": "Pot of Fiery Fondue",
+  "sort_order": 181,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Pot of Fiery Fondue§r, a larger serving of a boldly named fondue. The pot makes this rich dish a natural choice for the middle of the table.\n\n§8§oA shared pot gives everyone a reason to sit a little closer.§r",
+  "icon": {
+    "item": "brewinandchewin:fiery_fondue_pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:fiery_fondue_pot",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:fiery_fondue_pot",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:fiery_fondue_pot"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:fiery_fondue_pot",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:fiery_fondue_pot",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:fiery_fondue_pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:fiery_fondue_pot"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

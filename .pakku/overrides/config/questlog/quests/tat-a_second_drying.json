@@ -1,0 +1,57 @@
+{
+  "title": "A Second Drying",
+  "sort_order": 6,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Dry §3Dried Green Tea§r once more to prepare §3Dried Oolong Tea§r. The Bamboo Tray and Wooden or Copper Silo both accept the prepared green leaves. One green leaf becomes one oolong leaf.\n\nOn the tray, allow about a minute and a half for this step. Collect the oolong for a drink, or set some aside for the final drying into black tea.\n\n§8§oThere is room for another kind of tea beside the kettle.§r",
+  "description_completed": "You've prepared §3Dried Oolong Tea§r from dried green tea.\n\n§8§oThere is room for another kind of tea beside the kettle.§r",
+  "icon": {
+    "item": "herbalbrews:dried_oolong_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-leaves_left_to_dry",
+      "icon": {
+        "item": "herbalbrews:dried_green_tea"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "icon": {
+        "item": "herbalbrews:dried_oolong_tea"
+      },
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 320,
+  "right_panel_width": 280,
+  "panel_height": 280
+}

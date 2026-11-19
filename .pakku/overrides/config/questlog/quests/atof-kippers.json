@@ -1,0 +1,83 @@
+{
+  "title": "Kippers",
+  "sort_order": 51,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Kippers§r, smoked fish with a distinctly savory flavor. It's a different way to prepare a catch from grilling or frying.\n\n§8§oThe smoky scent makes this meal easy to recognize.§r",
+  "icon": {
+    "item": "brewinandchewin:kippers"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:kippers",
+          "icon": {
+            "item": "brewinandchewin:kippers"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:kippers",
+          "icon": {
+            "item": "brewinandchewin:kippers"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:kippers"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:kippers",
+          "icon": {
+            "item": "brewinandchewin:kippers"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:kippers",
+          "icon": {
+            "item": "brewinandchewin:kippers"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:kippers"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:kippers"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Your Questbook",
+  "sort_order": 0,
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "Press §3J§r to open your §3Questbook§r. It gathers tutorials, discoveries, and stories, and offers suggestions when you want to try something unfamiliar.\n\nQuests are §3optional§r. Leaving them unfinished does not prevent you from building, crafting, exploring, or using the features they describe. Some quest lines follow a set sequence so each step can introduce the next at a comfortable pace. That sequence guides the questbook; you can still play and progress through Lavendre without completing it.\n\nThe shortcut can be changed in Minecraft's §3Key Binds§r settings.\n\n§8§oThere is guidance here whenever you want it, and room to find your own way.§r",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": true,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-your_questbook",
+      "name": "Read about the questbook",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:book"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "right_panel_width": 250,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false
+}

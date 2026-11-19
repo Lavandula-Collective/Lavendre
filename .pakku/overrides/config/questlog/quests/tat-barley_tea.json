@@ -1,0 +1,83 @@
+{
+  "title": "Wheat Aroma Oolong Tea",
+  "sort_order": 103,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Wheat Aroma Oolong Tea§r, an oolong tea with a grain-like aroma. It adds a different variation to the leaf teas you've found.\n\n§8§oA quiet drink to enjoy while the kitchen settles down.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:barley_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:barley_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:barley_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:barley_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:barley_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:barley_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:barley_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:barley_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:barley_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:barley_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:barley_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:barley_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Terracotta Thin Pot",
+  "sort_order": 139,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Terracotta Thin Pot§r, a piece of pottery for a simple table or shelf.\n\n§8§oA little pottery makes a table feel thoughtfully set.§r",
+  "icon": {
+    "item": "handcrafted:terracotta_thin_pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_thin_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thin_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_thin_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thin_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:terracotta_thin_pot"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-hands_in_clay",
+      "icon": {
+        "item": "lilis_pottery:pottery_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_thin_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thin_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_thin_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thin_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:terracotta_thin_pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "handcrafted:terracotta_thin_pot"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

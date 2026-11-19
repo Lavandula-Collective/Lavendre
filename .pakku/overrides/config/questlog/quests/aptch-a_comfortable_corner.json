@@ -1,0 +1,197 @@
+{
+  "title": "A Comfortable Corner",
+  "sort_order": 6,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Place or use a §3Couch§r. A quiet corner near the things you enjoy is a perfectly good plan for the space.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §3Couch§r for a comfortable corner.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "icon": {
+    "item": "handcrafted:oak_couch"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:acacia_couch",
+          "icon": {
+            "item": "handcrafted:acacia_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:acacia_couch",
+          "icon": {
+            "item": "handcrafted:acacia_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:bamboo_couch",
+          "icon": {
+            "item": "handcrafted:bamboo_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:bamboo_couch",
+          "icon": {
+            "item": "handcrafted:bamboo_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:birch_couch",
+          "icon": {
+            "item": "handcrafted:birch_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:birch_couch",
+          "icon": {
+            "item": "handcrafted:birch_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:cherry_couch",
+          "icon": {
+            "item": "handcrafted:cherry_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:cherry_couch",
+          "icon": {
+            "item": "handcrafted:cherry_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:crimson_couch",
+          "icon": {
+            "item": "handcrafted:crimson_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:crimson_couch",
+          "icon": {
+            "item": "handcrafted:crimson_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:dark_oak_couch",
+          "icon": {
+            "item": "handcrafted:dark_oak_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:dark_oak_couch",
+          "icon": {
+            "item": "handcrafted:dark_oak_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:jungle_couch",
+          "icon": {
+            "item": "handcrafted:jungle_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:jungle_couch",
+          "icon": {
+            "item": "handcrafted:jungle_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:mangrove_couch",
+          "icon": {
+            "item": "handcrafted:mangrove_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:mangrove_couch",
+          "icon": {
+            "item": "handcrafted:mangrove_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:oak_couch",
+          "icon": {
+            "item": "handcrafted:oak_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:oak_couch",
+          "icon": {
+            "item": "handcrafted:oak_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:spruce_couch",
+          "icon": {
+            "item": "handcrafted:spruce_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:spruce_couch",
+          "icon": {
+            "item": "handcrafted:spruce_couch"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:warped_couch",
+          "icon": {
+            "item": "handcrafted:warped_couch"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:warped_couch",
+          "icon": {
+            "item": "handcrafted:warped_couch"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_couch"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 240
+}

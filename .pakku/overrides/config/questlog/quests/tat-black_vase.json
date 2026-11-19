@@ -1,0 +1,83 @@
+{
+  "title": "Black Vase",
+  "sort_order": 190,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Black Vase§r, a pottery vase with a familiar decorative form. The black finish gives it a darker, understated look.\n\n§8§oA vase is a pleasant addition to a well-used table.§r",
+  "icon": {
+    "item": "lilis_pottery:black_vase"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:black_vase",
+          "icon": {
+            "item": "lilis_pottery:black_vase"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:black_vase",
+          "icon": {
+            "item": "lilis_pottery:black_vase"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:black_vase"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_firing",
+      "icon": {
+        "item": "lilis_pottery:kiln"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:black_vase",
+          "icon": {
+            "item": "lilis_pottery:black_vase"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:black_vase",
+          "icon": {
+            "item": "lilis_pottery:black_vase"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:black_vase"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "lilis_pottery:black_vase"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

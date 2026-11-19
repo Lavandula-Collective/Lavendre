@@ -1,0 +1,57 @@
+{
+  "title": "Something to Write With",
+  "sort_order": 384,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Prepare a §3Letter and Quill§r. You can write a brief greeting, leave directions, or simply ask how someone is doing.\n\n§8§oA letter need not be long to be welcome.§r",
+  "description_completed": "You've prepared a §3Letter and Quill§r for your correspondence.\n\n§8§oA letter need not be long to be welcome.§r",
+  "icon": {
+    "item": "envelope:letter_and_quill"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-a_place_in_the_post",
+      "icon": {
+        "item": "envelope:letter_and_quill"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:letter_and_quill",
+          "icon": {
+            "item": "envelope:letter_and_quill"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:letter_and_quill",
+          "icon": {
+            "item": "envelope:letter_and_quill"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:letter_and_quill"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

@@ -1,0 +1,54 @@
+{
+  "title": "A Clearer View",
+  "sort_order": 4,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "hide_when_completed": true,
+  "description": "There is more to discover beyond ordinary metals. Upgrade your §6Gold Fishing Rod§r into a §dCrystal Fishing Rod§r and explore the possibilities of this unusual material.\n\n§8§oLike sunlight passing through clear waters, crystal holds a beauty all its own.§r",
+  "icon": {
+    "item": "tide:crystal_fishing_rod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-the_golden_cast",
+      "icon": {
+        "item": "tide:golden_fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "icon": "tide:crystal_fishing_rod",
+      "item": "tide:crystal_fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 10,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:magnetic_bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:amethyst_bobber"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 210,
+  "right_panel_width": 240
+}

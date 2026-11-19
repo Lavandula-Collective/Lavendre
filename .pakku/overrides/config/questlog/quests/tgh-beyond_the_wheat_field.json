@@ -1,0 +1,452 @@
+{
+  "title": "Beyond the Wheat Field",
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "There is more to a field than familiar rows of wheat. Find a §3Modded Crop or its Planting Material§r to begin exploring what this pack adds to the garden. The following paths cover different crops, soil, irrigation, and farm equipment; there is no need to build every machine first.\n\n§8§oA few different rows make the garden interesting.§r",
+  "description_completed": "You've found the beginning of a different harvest. Your farm can grow beyond its familiar crops.\n\n§8§oA few different rows make the garden interesting.§r",
+  "icon": {
+    "item": "farmersdelight:tomato_seeds"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:wheat",
+          "icon": {
+            "item": "minecraft:wheat"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:carrot",
+          "icon": {
+            "item": "minecraft:carrot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:potato",
+          "icon": {
+            "item": "minecraft:potato"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:tomato_seeds",
+          "icon": {
+            "item": "farmersdelight:tomato_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage_seeds",
+          "icon": {
+            "item": "farmersdelight:cabbage_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:onion",
+          "icon": {
+            "item": "farmersdelight:onion"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:kernels",
+          "icon": {
+            "item": "farm_and_charm:kernels"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:oat_seeds",
+          "icon": {
+            "item": "farm_and_charm:oat_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:barley_seeds",
+          "icon": {
+            "item": "farm_and_charm:barley_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:lettuce_seeds",
+          "icon": {
+            "item": "farm_and_charm:lettuce_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:strawberry_seeds",
+          "icon": {
+            "item": "farm_and_charm:strawberry_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ube",
+          "icon": {
+            "item": "ubesdelight:ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:garlic",
+          "icon": {
+            "item": "ubesdelight:garlic"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ginger",
+          "icon": {
+            "item": "ubesdelight:ginger"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:lemongrass_seeds",
+          "icon": {
+            "item": "ubesdelight:lemongrass_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:cotton_seeds",
+          "icon": {
+            "item": "rusticdelight:cotton_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:bell_pepper_seeds",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:coffee_beans",
+          "icon": {
+            "item": "rusticdelight:coffee_beans"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:grapevine",
+          "icon": {
+            "item": "kaleidoscope_tavern:grapevine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:tea_blossom",
+          "icon": {
+            "item": "herbalbrews:tea_blossom"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:tomato_seeds",
+          "icon": {
+            "item": "farmersdelight:tomato_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:tomato_seeds",
+          "icon": {
+            "item": "farmersdelight:tomato_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage_seeds",
+          "icon": {
+            "item": "farmersdelight:cabbage_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cabbage_seeds",
+          "icon": {
+            "item": "farmersdelight:cabbage_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:onion",
+          "icon": {
+            "item": "farmersdelight:onion"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:onion",
+          "icon": {
+            "item": "farmersdelight:onion"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:kernels",
+          "icon": {
+            "item": "farm_and_charm:kernels"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:kernels",
+          "icon": {
+            "item": "farm_and_charm:kernels"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:oat_seeds",
+          "icon": {
+            "item": "farm_and_charm:oat_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:oat_seeds",
+          "icon": {
+            "item": "farm_and_charm:oat_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:barley_seeds",
+          "icon": {
+            "item": "farm_and_charm:barley_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:barley_seeds",
+          "icon": {
+            "item": "farm_and_charm:barley_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:lettuce_seeds",
+          "icon": {
+            "item": "farm_and_charm:lettuce_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:lettuce_seeds",
+          "icon": {
+            "item": "farm_and_charm:lettuce_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:strawberry_seeds",
+          "icon": {
+            "item": "farm_and_charm:strawberry_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:strawberry_seeds",
+          "icon": {
+            "item": "farm_and_charm:strawberry_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ube",
+          "icon": {
+            "item": "ubesdelight:ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:ube",
+          "icon": {
+            "item": "ubesdelight:ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:garlic",
+          "icon": {
+            "item": "ubesdelight:garlic"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:garlic",
+          "icon": {
+            "item": "ubesdelight:garlic"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ginger",
+          "icon": {
+            "item": "ubesdelight:ginger"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:ginger",
+          "icon": {
+            "item": "ubesdelight:ginger"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:lemongrass_seeds",
+          "icon": {
+            "item": "ubesdelight:lemongrass_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:lemongrass_seeds",
+          "icon": {
+            "item": "ubesdelight:lemongrass_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:cotton_seeds",
+          "icon": {
+            "item": "rusticdelight:cotton_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:cotton_seeds",
+          "icon": {
+            "item": "rusticdelight:cotton_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:bell_pepper_seeds",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:bell_pepper_seeds",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:coffee_beans",
+          "icon": {
+            "item": "rusticdelight:coffee_beans"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:coffee_beans",
+          "icon": {
+            "item": "rusticdelight:coffee_beans"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:grapevine",
+          "icon": {
+            "item": "kaleidoscope_tavern:grapevine"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:grapevine",
+          "icon": {
+            "item": "kaleidoscope_tavern:grapevine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:tea_blossom",
+          "icon": {
+            "item": "herbalbrews:tea_blossom"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:tea_blossom",
+          "icon": {
+            "item": "herbalbrews:tea_blossom"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:flint_knife"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_meal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "sort_order": 0,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

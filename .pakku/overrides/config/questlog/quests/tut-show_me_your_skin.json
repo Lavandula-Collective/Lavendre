@@ -1,0 +1,35 @@
+{
+  "title": "Your Chosen Appearance",
+  "sort_order": 14,
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "Sometimes the best armor is the kind you choose to show. The §3Equipment Appearance§r menu lets you customize how armor, Elytra, shields, enchantment glint, and player name tags appear.\n\nPress §3L§r to open the customization screen. From there, you can adjust individual equipment pieces and other display options to suit your appearance. The keybind can be changed at any time through Minecraft's §3Key Binds§r settings.",
+  "icon": {
+    "item": "minecraft:painting"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": true,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-show_me_your_skin",
+      "icon": {
+        "item": "minecraft:painting"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 5
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 280
+}

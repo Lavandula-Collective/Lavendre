@@ -1,0 +1,67 @@
+{
+  "title": "A Humble Fishing Rod",
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "hide_when_completed": true,
+  "description": "Not every adventure begins with grand ambitions. Sometimes, all it takes is a simple rod, a quiet stretch of water, and a little patience.\n\nCraft your first §3Fishing Rod§r and see what the waters have to offer\n\n§8§oYou never know what might be waiting beneath the surface.",
+  "icon": {
+    "item": "minecraft:fishing_rod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "prerequisites": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:string",
+      "required_amount": 2,
+      "icon": {
+        "item": "minecraft:string"
+      }
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:stick",
+      "required_amount": 3,
+      "icon": {
+        "item": "minecraft:stick"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "minecraft:fishing_rod",
+      "icon": "minecraft:fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 2,
+      "icon": "minecraft:experience_bottle",
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:angling_table"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishing_journal"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishing_hook"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishing_line"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 240,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "sort_order": 0,
+  "right_panel_width": 210
+}

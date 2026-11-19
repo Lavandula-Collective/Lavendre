@@ -1,0 +1,35 @@
+{
+  "title": "Third Person Shoulder",
+  "sort_order": 13,
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "See the world from a new angle. Press §3F5§r three times to enter the third-person camera mode, giving you a more flexible view of your character and surroundings.\n\nPress §3Tab§r to cycle between §3right§r, §3left§r, and §3overhead§r perspectives. Use the §3Arrow Keys§r to adjust the camera's height and panning to find the view that suits you best.",
+  "icon": {
+    "item": "exposure:camera"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": true,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-third_person_shoulder",
+      "icon": {
+        "item": "exposure:camera"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270
+}

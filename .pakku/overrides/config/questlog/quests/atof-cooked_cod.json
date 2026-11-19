@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Cod",
+  "sort_order": 27,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cooked Cod§r, a mild fish cooked with little fuss. Its gentle flavor suits a simple meal.\n\n§8§oFreshly cooked fish needs very little ceremony.§r",
+  "icon": {
+    "item": "minecraft:cooked_cod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:cooked_cod",
+          "icon": {
+            "item": "minecraft:cooked_cod"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:cooked_cod",
+          "icon": {
+            "item": "minecraft:cooked_cod"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:cooked_cod"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:cooked_cod",
+          "icon": {
+            "item": "minecraft:cooked_cod"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:cooked_cod",
+          "icon": {
+            "item": "minecraft:cooked_cod"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:cooked_cod"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:cooked_cod"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

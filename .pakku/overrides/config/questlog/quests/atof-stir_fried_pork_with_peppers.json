@@ -1,0 +1,83 @@
+{
+  "title": "Stir-fried Pork with Peppers",
+  "sort_order": 191,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Stir-fried Pork with Peppers§r, a savory mixture of meat and vegetables. The peppers give the pork a lively accompaniment.\n\n§8§oA colorful pan makes supper look inviting.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 200
+}

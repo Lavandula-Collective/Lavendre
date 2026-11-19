@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Rice",
+  "sort_order": 126,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cooked Rice§r, a plain bowl of soft grain. It's a simple meal on its own and a familiar accompaniment to many other dishes.\n\n§8§oNot every bowl needs something extra.§r",
+  "icon": {
+    "item": "farmersdelight:cooked_rice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_rice",
+          "icon": {
+            "item": "farmersdelight:cooked_rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_rice",
+          "icon": {
+            "item": "farmersdelight:cooked_rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_rice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_rice",
+          "icon": {
+            "item": "farmersdelight:cooked_rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_rice",
+          "icon": {
+            "item": "farmersdelight:cooked_rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_rice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

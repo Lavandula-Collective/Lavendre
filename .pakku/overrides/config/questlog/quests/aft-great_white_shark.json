@@ -1,0 +1,89 @@
+{
+  "title": "Great White Shark",
+  "sort_order": 77,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Great White Shark§r, a large coastal predator with a powerful swimming form.\n\n§8§oA quiet moment between casts is part of the pleasure.§r",
+  "icon": {
+    "item": "tide:great_white_shark"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:great_white_shark",
+          "icon": {
+            "item": "tide:great_white_shark"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:great_white_shark",
+          "icon": {
+            "item": "tide:great_white_shark"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:great_white_shark"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:great_white_shark",
+          "icon": {
+            "item": "tide:great_white_shark"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:great_white_shark",
+          "icon": {
+            "item": "tide:great_white_shark"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:great_white_shark"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 6
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 16
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

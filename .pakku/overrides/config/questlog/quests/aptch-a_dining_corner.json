@@ -1,0 +1,49 @@
+{
+  "title": "A Dining Corner",
+  "sort_order": 11,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Prepare a table and seating through their quests in this chapter. Choose a place to share a meal and arrange the dining corner as you please.\n\n§8§oThere is room to sit down for supper.§r",
+  "description_completed": "You've prepared a table and seating for your dining plans.\n\n§8§oThere is room to sit down for supper.§r",
+  "icon": {
+    "item": "handcrafted:oak_table"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-a_table_to_gather_round",
+      "icon": {
+        "item": "handcrafted:oak_table"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-pull_up_a_chair",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 125,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Dried Oolong Tea",
+  "sort_order": 136,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've prepared §3Dried Oolong Tea§r by drying green tea a second time. It has a place in oolong recipes, while another drying step prepares black tea.\n\n§8§oA little time gives the tea shelf another choice.§r",
+  "icon": {
+    "item": "herbalbrews:dried_oolong_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:dried_oolong_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:dried_oolong_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "herbalbrews:dried_oolong_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 320,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

@@ -1,0 +1,74 @@
+{
+  "title": "A Recipe to Keep",
+  "sort_order": 18,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Recipe Record§r keeps a Wok or Stockpot preparation handy. Use it on the cookware to record its ingredients. For another batch, the cookware must be empty, open, and ready, with the correct base already prepared.\n\nThe record helps add ingredients for a repeated recipe. Keep the required ingredients in your inventory and continue tending the dish as usual.\n\n§8§oSome recipes soon become part of the household routine.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:recipe_item"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:recipe_item",
+          "icon": {
+            "item": "kaleidoscope_cookery:recipe_item"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:recipe_item",
+          "icon": {
+            "item": "kaleidoscope_cookery:recipe_item"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:recipe_item"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:recipe_item",
+          "icon": {
+            "item": "kaleidoscope_cookery:recipe_item"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:recipe_item",
+          "icon": {
+            "item": "kaleidoscope_cookery:recipe_item"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:recipe_item"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 240,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 220
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Mutton Wrap",
+  "sort_order": 93,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §3Mutton Wrap§r, a folded meal with a savory meat filling. The wrapping keeps the mutton gathered into a handy portion.\n\n§8§oA little care with the folding saves a few crumbs.§r",
+  "icon": {
+    "item": "farmersdelight:mutton_wrap"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:mutton_wrap",
+          "icon": {
+            "item": "farmersdelight:mutton_wrap"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:mutton_wrap",
+          "icon": {
+            "item": "farmersdelight:mutton_wrap"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:mutton_wrap"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:mutton_wrap",
+          "icon": {
+            "item": "farmersdelight:mutton_wrap"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:mutton_wrap",
+          "icon": {
+            "item": "farmersdelight:mutton_wrap"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:mutton_wrap"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:mutton_wrap"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

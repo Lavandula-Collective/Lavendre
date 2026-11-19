@@ -1,0 +1,83 @@
+{
+  "title": "Ginger Cookie",
+  "sort_order": 55,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've obtained a §3Ginger Cookie§r, a biscuit with the warm flavor of ginger. It makes a pleasant change among the kitchen's sweeter treats.\n\n§8§oA good companion to a cup of tea.§r",
+  "icon": {
+    "item": "ubesdelight:cookie_ginger"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:cookie_ginger",
+          "icon": {
+            "item": "ubesdelight:cookie_ginger"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:cookie_ginger",
+          "icon": {
+            "item": "ubesdelight:cookie_ginger"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:cookie_ginger"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-a_place_for_dough",
+      "icon": {
+        "item": "ubesdelight:baking_mat_bamboo"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:cookie_ginger",
+          "icon": {
+            "item": "ubesdelight:cookie_ginger"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:cookie_ginger",
+          "icon": {
+            "item": "ubesdelight:cookie_ginger"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:cookie_ginger"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:cookie_ginger"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

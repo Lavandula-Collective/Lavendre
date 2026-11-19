@@ -1,0 +1,294 @@
+{
+  "title": "Between Two Supports",
+  "sort_order": 1,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Prepare §3Hammock Cloth§r and §3Rope and Nail§r. Hang the cloth between a pair of suitable supports when you want a place to rest during the day. Any cloth color counts.\n\n§8§oAn afternoon can include a little rest.§r",
+  "description_completed": "You've prepared the cloth and fittings for a §3Hammock§r.\n\n§8§oAn afternoon can include a little rest.§r",
+  "icon": {
+    "item": "comforts:hammock_white"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-beyond_the_gate",
+      "icon": {
+        "item": "backpacked:backpack"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_black",
+          "icon": {
+            "item": "comforts:hammock_black"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_black",
+          "icon": {
+            "item": "comforts:hammock_black"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_blue",
+          "icon": {
+            "item": "comforts:hammock_blue"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_blue",
+          "icon": {
+            "item": "comforts:hammock_blue"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_brown",
+          "icon": {
+            "item": "comforts:hammock_brown"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_brown",
+          "icon": {
+            "item": "comforts:hammock_brown"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_cyan",
+          "icon": {
+            "item": "comforts:hammock_cyan"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_cyan",
+          "icon": {
+            "item": "comforts:hammock_cyan"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_gray",
+          "icon": {
+            "item": "comforts:hammock_gray"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_gray",
+          "icon": {
+            "item": "comforts:hammock_gray"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_green",
+          "icon": {
+            "item": "comforts:hammock_green"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_green",
+          "icon": {
+            "item": "comforts:hammock_green"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_light_blue",
+          "icon": {
+            "item": "comforts:hammock_light_blue"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_light_blue",
+          "icon": {
+            "item": "comforts:hammock_light_blue"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_light_gray",
+          "icon": {
+            "item": "comforts:hammock_light_gray"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_light_gray",
+          "icon": {
+            "item": "comforts:hammock_light_gray"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_lime",
+          "icon": {
+            "item": "comforts:hammock_lime"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_lime",
+          "icon": {
+            "item": "comforts:hammock_lime"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_magenta",
+          "icon": {
+            "item": "comforts:hammock_magenta"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_magenta",
+          "icon": {
+            "item": "comforts:hammock_magenta"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_orange",
+          "icon": {
+            "item": "comforts:hammock_orange"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_orange",
+          "icon": {
+            "item": "comforts:hammock_orange"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_pink",
+          "icon": {
+            "item": "comforts:hammock_pink"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_pink",
+          "icon": {
+            "item": "comforts:hammock_pink"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_purple",
+          "icon": {
+            "item": "comforts:hammock_purple"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_purple",
+          "icon": {
+            "item": "comforts:hammock_purple"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_red",
+          "icon": {
+            "item": "comforts:hammock_red"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_red",
+          "icon": {
+            "item": "comforts:hammock_red"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_white",
+          "icon": {
+            "item": "comforts:hammock_white"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_white",
+          "icon": {
+            "item": "comforts:hammock_white"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:hammock_yellow",
+          "icon": {
+            "item": "comforts:hammock_yellow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:hammock_yellow",
+          "icon": {
+            "item": "comforts:hammock_yellow"
+          }
+        }
+      ],
+      "icon": {
+        "item": "comforts:hammock_black"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "comforts:rope_and_nail",
+          "icon": {
+            "item": "comforts:rope_and_nail"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "comforts:rope_and_nail",
+          "icon": {
+            "item": "comforts:rope_and_nail"
+          }
+        }
+      ],
+      "icon": {
+        "item": "comforts:rope_and_nail"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:string",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 240
+}

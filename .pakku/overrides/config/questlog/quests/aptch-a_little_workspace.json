@@ -1,0 +1,197 @@
+{
+  "title": "A Little Workspace",
+  "sort_order": 8,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Place or use a §3Desk§r. Letters, journals, and plans can each have their own corner of the house.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §3Desk§r for a small workspace.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "icon": {
+    "item": "handcrafted:oak_desk"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:acacia_desk",
+          "icon": {
+            "item": "handcrafted:acacia_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:acacia_desk",
+          "icon": {
+            "item": "handcrafted:acacia_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:bamboo_desk",
+          "icon": {
+            "item": "handcrafted:bamboo_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:bamboo_desk",
+          "icon": {
+            "item": "handcrafted:bamboo_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:birch_desk",
+          "icon": {
+            "item": "handcrafted:birch_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:birch_desk",
+          "icon": {
+            "item": "handcrafted:birch_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:cherry_desk",
+          "icon": {
+            "item": "handcrafted:cherry_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:cherry_desk",
+          "icon": {
+            "item": "handcrafted:cherry_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:crimson_desk",
+          "icon": {
+            "item": "handcrafted:crimson_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:crimson_desk",
+          "icon": {
+            "item": "handcrafted:crimson_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:dark_oak_desk",
+          "icon": {
+            "item": "handcrafted:dark_oak_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:dark_oak_desk",
+          "icon": {
+            "item": "handcrafted:dark_oak_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:jungle_desk",
+          "icon": {
+            "item": "handcrafted:jungle_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:jungle_desk",
+          "icon": {
+            "item": "handcrafted:jungle_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:mangrove_desk",
+          "icon": {
+            "item": "handcrafted:mangrove_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:mangrove_desk",
+          "icon": {
+            "item": "handcrafted:mangrove_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:oak_desk",
+          "icon": {
+            "item": "handcrafted:oak_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:oak_desk",
+          "icon": {
+            "item": "handcrafted:oak_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:spruce_desk",
+          "icon": {
+            "item": "handcrafted:spruce_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:spruce_desk",
+          "icon": {
+            "item": "handcrafted:spruce_desk"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:warped_desk",
+          "icon": {
+            "item": "handcrafted:warped_desk"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:warped_desk",
+          "icon": {
+            "item": "handcrafted:warped_desk"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_desk"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

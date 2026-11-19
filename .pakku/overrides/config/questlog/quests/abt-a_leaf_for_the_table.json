@@ -1,0 +1,240 @@
+{
+  "title": "A Leaf for the Table",
+  "sort_order": 8,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "A leaf feast is a simple way to set out food for company. Arrange a finished bake or rolls using its §3Leaf Feast§r recipe. Whole and half servings make room for different-sized meals.\n\n§8§oA shared meal need not have a formal setting.§r",
+  "description_completed": "You've arranged a §3Leaf Feast§r for serving.\n\n§8§oA shared meal need not have a formal setting.§r",
+  "icon": {
+    "item": "ubesdelight:leaf_feast"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-a_place_for_dough",
+      "icon": {
+        "item": "ubesdelight:baking_mat_bamboo"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast",
+          "icon": {
+            "item": "ubesdelight:leaf_feast"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:leaf_feast"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:lumpia_feast",
+          "icon": {
+            "item": "ubesdelight:lumpia_feast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:lumpia_feast",
+          "icon": {
+            "item": "ubesdelight:lumpia_feast"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_ensaymada",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_ensaymada",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_ensaymada_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_ensaymada_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada_half"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_ensaymada_ube",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_ensaymada_ube",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada_ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_ensaymada_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada_ube_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_ensaymada_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_ensaymada_ube_half"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_pandesal",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_pandesal",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_pandesal_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_pandesal_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_half"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_pandesal_ube",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_pandesal_ube",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_pandesal_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_ube_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_pandesal_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_ube_half"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_hopia_munggo",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_munggo"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_hopia_munggo",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_munggo"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_hopia_munggo_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_munggo_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_hopia_munggo_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_munggo_half"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_hopia_ube",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_hopia_ube",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_hopia_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_hopia_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube_half"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:lumpia_feast"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 240
+}

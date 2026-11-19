@@ -1,0 +1,83 @@
+{
+  "title": "Cabbage Rolls",
+  "sort_order": 67,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cabbage Rolls§r, cabbage leaves folded around a savory filling. The leaves are part of the meal as well as its wrapping.\n\n§8§oA useful way to make a few leaves into something filling.§r",
+  "icon": {
+    "item": "farmersdelight:cabbage_rolls"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage_rolls",
+          "icon": {
+            "item": "farmersdelight:cabbage_rolls"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cabbage_rolls",
+          "icon": {
+            "item": "farmersdelight:cabbage_rolls"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cabbage_rolls"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage_rolls",
+          "icon": {
+            "item": "farmersdelight:cabbage_rolls"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cabbage_rolls",
+          "icon": {
+            "item": "farmersdelight:cabbage_rolls"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cabbage_rolls"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cabbage_rolls"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

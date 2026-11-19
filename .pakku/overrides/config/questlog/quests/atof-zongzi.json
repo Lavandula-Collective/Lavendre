@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Zongzi",
+  "sort_order": 65,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Cooked Zongzi§r, rice gathered into a wrapped parcel. The wrapping holds the portion together until it's opened.\n\n§8§oThere is a small pleasure in unwrapping a meal.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:zongzi"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:zongzi",
+          "icon": {
+            "item": "kaleidoscope_cookery:zongzi"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:zongzi",
+          "icon": {
+            "item": "kaleidoscope_cookery:zongzi"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:zongzi"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:zongzi",
+          "icon": {
+            "item": "kaleidoscope_cookery:zongzi"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:zongzi",
+          "icon": {
+            "item": "kaleidoscope_cookery:zongzi"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:zongzi"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:zongzi"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

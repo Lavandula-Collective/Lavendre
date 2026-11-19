@@ -1,0 +1,42 @@
+{
+  "title": "A Parcel Packed",
+  "sort_order": 389,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Create a §3Package§r with your chosen contents. This milestone records creating the package itself; addressing and delivery can follow when you have a destination.\n\n§8§oIt is nice to have something ready for the next courier.§r",
+  "description_completed": "You've created a §3Package§r with something inside to send.\n\n§8§oIt is nice to have something ready for the next courier.§r",
+  "icon": {
+    "item": "envelope:package"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-room_for_a_parcel",
+      "icon": {
+        "item": "envelope:paper_box"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "envelope:packages_created",
+      "icon": {
+        "item": "envelope:package"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

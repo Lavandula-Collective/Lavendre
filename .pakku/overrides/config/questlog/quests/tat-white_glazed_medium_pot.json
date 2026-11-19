@@ -1,0 +1,83 @@
+{
+  "title": "White Glazed Medium Pot",
+  "sort_order": 210,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3White Glazed Medium Pot§r, a piece of pottery for a simple table or shelf.\n\n§8§oA little pottery makes a table feel thoughtfully set.§r",
+  "icon": {
+    "item": "handcrafted:white_glazed_medium_pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:white_glazed_medium_pot",
+          "icon": {
+            "item": "handcrafted:white_glazed_medium_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:white_glazed_medium_pot",
+          "icon": {
+            "item": "handcrafted:white_glazed_medium_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:white_glazed_medium_pot"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-color_at_the_crafting_table",
+      "icon": {
+        "item": "handcrafted:white_glazed_thin_pot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:white_glazed_medium_pot",
+          "icon": {
+            "item": "handcrafted:white_glazed_medium_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:white_glazed_medium_pot",
+          "icon": {
+            "item": "handcrafted:white_glazed_medium_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:white_glazed_medium_pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "handcrafted:white_glazed_medium_pot"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

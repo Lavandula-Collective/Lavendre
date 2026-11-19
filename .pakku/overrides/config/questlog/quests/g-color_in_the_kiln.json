@@ -1,0 +1,44 @@
+{
+  "title": "Color in the Kiln",
+  "sort_order": 29,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Kiln§r colors suitable pots and vases. Place the pottery in its base slot and the desired dye in the dye slot, then supply the fuel needed for firing. A painted pot can be glazed by using §3Honeycomb§r on it.\n\nTerracotta dishes and their matching decorations use Crafting Table recipes for their colored and glazed variants. The recipe for a piece shows which method it needs.\n\n§8§oIt is pleasant to choose a color for something you made.§r",
+  "icon": {
+    "item": "lilis_pottery:kiln"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "lilis_pottery:kiln",
+      "icon": {
+        "item": "lilis_pottery:kiln"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "lilis_pottery:kiln",
+      "icon": {
+        "item": "lilis_pottery:kiln"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 240,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

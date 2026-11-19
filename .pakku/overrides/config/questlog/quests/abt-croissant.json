@@ -1,0 +1,83 @@
+{
+  "title": "Croissant",
+  "sort_order": 11,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Croissant§r, a flaky pastry folded into a crescent. The layers give this small bake a light, delicate texture.\n\n§8§oA quiet breakfast is a good time for something freshly baked.§r",
+  "icon": {
+    "item": "bakery:croissant"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:croissant",
+          "icon": {
+            "item": "bakery:croissant"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:croissant",
+          "icon": {
+            "item": "bakery:croissant"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:croissant"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:croissant",
+          "icon": {
+            "item": "bakery:croissant"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:croissant",
+          "icon": {
+            "item": "bakery:croissant"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:croissant"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:croissant"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

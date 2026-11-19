@@ -1,0 +1,85 @@
+{
+  "title": "A Bearing to Follow",
+  "sort_order": 3,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Prepare a §3Compass§r or a §3Map§r to carry on your outings. Choose the navigation aid that suits you and keep track of useful places as your routes grow.\n\n§8§oFinding the way back is part of a good outing.§r",
+  "description_completed": "You've prepared a navigation aid for your travels.\n\n§8§oFinding the way back is part of a good outing.§r",
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-beyond_the_gate",
+      "icon": {
+        "item": "backpacked:backpack"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:compass",
+          "icon": {
+            "item": "minecraft:compass"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:compass",
+          "icon": {
+            "item": "minecraft:compass"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:map",
+          "icon": {
+            "item": "minecraft:map"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:map",
+          "icon": {
+            "item": "minecraft:map"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:filled_map",
+          "icon": {
+            "item": "minecraft:filled_map"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:filled_map",
+          "icon": {
+            "item": "minecraft:filled_map"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:compass"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 240
+}

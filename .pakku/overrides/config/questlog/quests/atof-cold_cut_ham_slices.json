@@ -1,0 +1,83 @@
+{
+  "title": "Cold Cut Ham Slices",
+  "sort_order": 248,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cold Cut Ham Slices§r, thin portions of ham served cold. It's a simple way to put together a savory plate.\n\n§8§oA little sliced ham makes an easy lunch.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:cold_cut_ham_slices",
+          "icon": {
+            "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:cold_cut_ham_slices",
+          "icon": {
+            "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:cold_cut_ham_slices",
+          "icon": {
+            "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:cold_cut_ham_slices",
+          "icon": {
+            "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:cold_cut_ham_slices"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

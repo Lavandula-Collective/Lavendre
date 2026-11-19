@@ -1,0 +1,83 @@
+{
+  "title": "Potato with Roast Meat",
+  "sort_order": 170,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Potato with Roast Meat§r, a straightforward combination of a humble vegetable and savory meat. The two make a substantial, familiar meal.\n\n§8§oA simple plate can be plenty after a long day.§r",
+  "icon": {
+    "item": "farm_and_charm:potato_with_roast_meat"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:potato_with_roast_meat",
+          "icon": {
+            "item": "farm_and_charm:potato_with_roast_meat"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:potato_with_roast_meat",
+          "icon": {
+            "item": "farm_and_charm:potato_with_roast_meat"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:potato_with_roast_meat"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:potato_with_roast_meat",
+          "icon": {
+            "item": "farm_and_charm:potato_with_roast_meat"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:potato_with_roast_meat",
+          "icon": {
+            "item": "farm_and_charm:potato_with_roast_meat"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:potato_with_roast_meat"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:potato_with_roast_meat"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

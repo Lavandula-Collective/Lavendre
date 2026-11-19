@@ -1,0 +1,83 @@
+{
+  "title": "Green Tea",
+  "sort_order": 94,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Green Tea§r, a familiar leaf tea with a lighter character than black tea. It makes a simple drink without needing much added sweetness.\n\n§8§oA quiet cup fits comfortably into an ordinary afternoon.§r",
+  "icon": {
+    "item": "herbalbrews:green_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:green_tea",
+          "icon": {
+            "item": "herbalbrews:green_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:green_tea",
+          "icon": {
+            "item": "herbalbrews:green_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:green_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:green_tea",
+          "icon": {
+            "item": "herbalbrews:green_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:green_tea",
+          "icon": {
+            "item": "herbalbrews:green_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:green_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "herbalbrews:green_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

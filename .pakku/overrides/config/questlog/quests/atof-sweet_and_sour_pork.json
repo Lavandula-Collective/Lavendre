@@ -1,0 +1,83 @@
+{
+  "title": "Sweet and Sour Pork",
+  "sort_order": 193,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've found §3Sweet and Sour Pork§r, a pork dish that brings two contrasting flavors together. Sweetness and tartness give the meat a lively finish.\n\n§8§oA change of flavor can be a welcome part of supper.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:sweet_and_sour_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:sweet_and_sour_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:sweet_and_sour_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:sweet_and_sour_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:sweet_and_sour_pork"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

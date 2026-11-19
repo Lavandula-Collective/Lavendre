@@ -1,0 +1,83 @@
+{
+  "title": "Pasta with Cheese",
+  "sort_order": 175,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Pasta with Cheese§r, a familiar pairing of soft pasta and rich cheese. It's a simple, satisfying bowl.\n\n§8§oA comfortable favorite for an ordinary evening.§r",
+  "icon": {
+    "item": "brewinandchewin:cheesy_pasta"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:cheesy_pasta",
+          "icon": {
+            "item": "brewinandchewin:cheesy_pasta"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:cheesy_pasta",
+          "icon": {
+            "item": "brewinandchewin:cheesy_pasta"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:cheesy_pasta"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:cheesy_pasta",
+          "icon": {
+            "item": "brewinandchewin:cheesy_pasta"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:cheesy_pasta",
+          "icon": {
+            "item": "brewinandchewin:cheesy_pasta"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:cheesy_pasta"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:cheesy_pasta"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Whiskey",
+  "sort_order": 60,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Whiskey§r, a spirit with a familiar name. This version begins with wheat, offering a grain-based alternative to the fruit brews.\n\n§8§oA small serving suits an evening without hurry.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:whiskey"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:whiskey",
+          "icon": {
+            "item": "kaleidoscope_tavern:whiskey"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:whiskey",
+          "icon": {
+            "item": "kaleidoscope_tavern:whiskey"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:whiskey"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-from_vine_to_bottle",
+      "icon": {
+        "item": "kaleidoscope_tavern:barrel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:whiskey",
+          "icon": {
+            "item": "kaleidoscope_tavern:whiskey"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:whiskey",
+          "icon": {
+            "item": "kaleidoscope_tavern:whiskey"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:whiskey"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:whiskey"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

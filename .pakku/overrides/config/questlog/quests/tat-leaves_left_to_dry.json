@@ -1,0 +1,107 @@
+{
+  "title": "Leaves Left to Dry",
+  "sort_order": 5,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Prepare §3Dried Green Tea§r from fresh §3Green Tea Leaves§r. Lay the leaves on a sheltered §3Bamboo Tray§r or load a §3Wooden or Copper Silo§r, then collect the dried green leaves. One fresh leaf gives one dried leaf.\n\nGreen tea is the first stage in this preparation. Continuing with another drying step makes oolong; drying oolong once more makes black tea. Keep the kind your next drink needs. On the Bamboo Tray, each step takes about a minute and a half.\n\n§8§oThe first prepared leaves are enough for a quiet cup.§r",
+  "description_completed": "You've prepared §3Dried Green Tea§r, ready for a drink or another drying stage.\n\n§8§oThe first prepared leaves are enough for a quiet cup.§r",
+  "icon": {
+    "item": "herbalbrews:dried_green_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "icon": {
+        "item": "herbalbrews:green_tea_leaf"
+      },
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:green_tea_leaf",
+          "icon": {
+            "item": "herbalbrews:green_tea_leaf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:green_tea_leaf",
+          "icon": {
+            "item": "herbalbrews:green_tea_leaf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:dried_green_tea",
+          "icon": {
+            "item": "herbalbrews:dried_green_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:dried_green_tea",
+          "icon": {
+            "item": "herbalbrews:dried_green_tea"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:dried_oolong_tea",
+          "icon": {
+            "item": "herbalbrews:dried_oolong_tea"
+          }
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "icon": {
+        "item": "herbalbrews:dried_green_tea"
+      },
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:dried_green_tea",
+          "icon": {
+            "item": "herbalbrews:dried_green_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:dried_green_tea",
+          "icon": {
+            "item": "herbalbrews:dried_green_tea"
+          }
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 320,
+  "right_panel_width": 280,
+  "panel_height": 280
+}

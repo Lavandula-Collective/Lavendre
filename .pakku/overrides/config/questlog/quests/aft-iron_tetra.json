@@ -1,0 +1,83 @@
+{
+  "title": "Iron Tetra",
+  "sort_order": 85,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Iron Tetra§r, a fish with a protective metallic frame.\n\n§8§oThe water is quiet beneath the stone.§r",
+  "icon": {
+    "item": "tide:iron_tetra"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:iron_tetra",
+          "icon": {
+            "item": "tide:iron_tetra"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:iron_tetra",
+          "icon": {
+            "item": "tide:iron_tetra"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:iron_tetra"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:iron_tetra",
+          "icon": {
+            "item": "tide:iron_tetra"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:iron_tetra",
+          "icon": {
+            "item": "tide:iron_tetra"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:iron_tetra"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:iron_tetra"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

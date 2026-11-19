@@ -1,0 +1,83 @@
+{
+  "title": "Urn",
+  "sort_order": 149,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained an §3Urn§r, a decorative pottery urn. Its plain appearance fits easily among other pottery.\n\n§8§oA quiet decorative touch for a corner of the house.§r",
+  "icon": {
+    "item": "lilis_pottery:urn"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:urn",
+          "icon": {
+            "item": "lilis_pottery:urn"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:urn",
+          "icon": {
+            "item": "lilis_pottery:urn"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:urn"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-hands_in_clay",
+      "icon": {
+        "item": "lilis_pottery:pottery_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:urn",
+          "icon": {
+            "item": "lilis_pottery:urn"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:urn",
+          "icon": {
+            "item": "lilis_pottery:urn"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:urn"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "lilis_pottery:urn"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

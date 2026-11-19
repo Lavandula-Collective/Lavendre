@@ -1,0 +1,83 @@
+{
+  "title": "Polaris Sweet White",
+  "sort_order": 45,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Polaris Sweet White§r, a specialty wine prepared with ice-grape juice and packed ice. It's a different approach from the cellar's ordinary grape brews.\n\n§8§oSomething different for a slow evening at the table.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:polaris_sweet_white"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:polaris_sweet_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:polaris_sweet_white"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:polaris_sweet_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:polaris_sweet_white"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:polaris_sweet_white"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-from_vine_to_bottle",
+      "icon": {
+        "item": "kaleidoscope_tavern:barrel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:polaris_sweet_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:polaris_sweet_white"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:polaris_sweet_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:polaris_sweet_white"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:polaris_sweet_white"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:polaris_sweet_white"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

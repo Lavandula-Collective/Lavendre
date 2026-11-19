@@ -1,0 +1,359 @@
+{
+  "title": "Caravel",
+  "sort_order": 17,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "You've obtained a §3Caravel§r. Its rigging makes a fine addition to a busy waterfront. Any wood variant counts toward this discovery.\n\n§8§oThere is time to plan the first voyage.§r",
+  "icon": {
+    "item": "smallships:oak_caravel"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-down_at_the_dockyard",
+      "icon": {
+        "item": "smallships:dockyard"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_caravel",
+          "icon": {
+            "item": "smallships:acacia_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_caravel",
+          "icon": {
+            "item": "smallships:acacia_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_caravel",
+          "icon": {
+            "item": "smallships:bamboo_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_caravel",
+          "icon": {
+            "item": "smallships:bamboo_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_caravel",
+          "icon": {
+            "item": "smallships:birch_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_caravel",
+          "icon": {
+            "item": "smallships:birch_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_caravel",
+          "icon": {
+            "item": "smallships:cherry_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_caravel",
+          "icon": {
+            "item": "smallships:cherry_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_caravel",
+          "icon": {
+            "item": "smallships:crimson_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_caravel",
+          "icon": {
+            "item": "smallships:crimson_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_caravel",
+          "icon": {
+            "item": "smallships:dark_oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_caravel",
+          "icon": {
+            "item": "smallships:dark_oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_caravel",
+          "icon": {
+            "item": "smallships:jungle_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_caravel",
+          "icon": {
+            "item": "smallships:jungle_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_caravel",
+          "icon": {
+            "item": "smallships:mangrove_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_caravel",
+          "icon": {
+            "item": "smallships:mangrove_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_caravel",
+          "icon": {
+            "item": "smallships:oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_caravel",
+          "icon": {
+            "item": "smallships:oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_caravel",
+          "icon": {
+            "item": "smallships:spruce_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_caravel",
+          "icon": {
+            "item": "smallships:spruce_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_caravel",
+          "icon": {
+            "item": "smallships:warped_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_caravel",
+          "icon": {
+            "item": "smallships:warped_caravel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_caravel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_caravel",
+          "icon": {
+            "item": "smallships:acacia_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_caravel",
+          "icon": {
+            "item": "smallships:acacia_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_caravel",
+          "icon": {
+            "item": "smallships:bamboo_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_caravel",
+          "icon": {
+            "item": "smallships:bamboo_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_caravel",
+          "icon": {
+            "item": "smallships:birch_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_caravel",
+          "icon": {
+            "item": "smallships:birch_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_caravel",
+          "icon": {
+            "item": "smallships:cherry_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_caravel",
+          "icon": {
+            "item": "smallships:cherry_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_caravel",
+          "icon": {
+            "item": "smallships:crimson_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_caravel",
+          "icon": {
+            "item": "smallships:crimson_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_caravel",
+          "icon": {
+            "item": "smallships:dark_oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_caravel",
+          "icon": {
+            "item": "smallships:dark_oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_caravel",
+          "icon": {
+            "item": "smallships:jungle_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_caravel",
+          "icon": {
+            "item": "smallships:jungle_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_caravel",
+          "icon": {
+            "item": "smallships:mangrove_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_caravel",
+          "icon": {
+            "item": "smallships:mangrove_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_caravel",
+          "icon": {
+            "item": "smallships:oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_caravel",
+          "icon": {
+            "item": "smallships:oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_caravel",
+          "icon": {
+            "item": "smallships:spruce_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_caravel",
+          "icon": {
+            "item": "smallships:spruce_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_caravel",
+          "icon": {
+            "item": "smallships:warped_caravel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_caravel",
+          "icon": {
+            "item": "smallships:warped_caravel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_caravel"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 240
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Among the Trees",
+  "sort_order": 8,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Visit a forest during your travels. Take whatever route suits you; this milestone follows where you go.\n\n§8§oThere is no need to see everything in one trip.§r",
+  "description_completed": "You've spent part of your journey in a forest.\n\n§8§oThere is no need to see everything in one trip.§r",
+  "icon": {
+    "item": "minecraft:oak_sapling"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-beyond_the_gate",
+      "icon": {
+        "item": "backpacked:backpack"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_biome",
+      "biome": "#minecraft:is_forest",
+      "icon": {
+        "item": "minecraft:oak_sapling"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

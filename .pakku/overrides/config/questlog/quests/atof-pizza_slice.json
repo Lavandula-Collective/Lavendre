@@ -1,0 +1,83 @@
+{
+  "title": "Pizza Slice",
+  "sort_order": 95,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §3Pizza Slice§r, a wedge cut from the larger bake. It keeps the filling and a bit of crust together in one portion.\n\n§8§oA single slice makes an easy lunch.§r",
+  "icon": {
+    "item": "brewinandchewin:pizza_slice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pizza_slice",
+          "icon": {
+            "item": "brewinandchewin:pizza_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pizza_slice",
+          "icon": {
+            "item": "brewinandchewin:pizza_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pizza_slice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pizza_slice",
+          "icon": {
+            "item": "brewinandchewin:pizza_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pizza_slice",
+          "icon": {
+            "item": "brewinandchewin:pizza_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pizza_slice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:pizza_slice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

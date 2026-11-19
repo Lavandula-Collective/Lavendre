@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Bacon",
+  "sort_order": 21,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cooked Bacon§r, savory strips with a rich flavor. It's a familiar addition to breakfast, though it fits just as well into a simple lunch.\n\n§8§oThe kitchen smells especially inviting this morning.§r",
+  "icon": {
+    "item": "farmersdelight:cooked_bacon"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_bacon",
+          "icon": {
+            "item": "farmersdelight:cooked_bacon"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_bacon",
+          "icon": {
+            "item": "farmersdelight:cooked_bacon"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_bacon"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_bacon",
+          "icon": {
+            "item": "farmersdelight:cooked_bacon"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_bacon",
+          "icon": {
+            "item": "farmersdelight:cooked_bacon"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_bacon"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cooked_bacon"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

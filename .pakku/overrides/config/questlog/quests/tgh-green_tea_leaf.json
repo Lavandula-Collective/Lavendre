@@ -1,0 +1,83 @@
+{
+  "title": "Green Tea Leaf",
+  "sort_order": 132,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered a §3Green Tea Leaf§r, the fresh beginning of the tea-drying sequence. A Bamboo Tray or Wooden or Copper Silo can prepare it as dried green tea.\n\n§8§oA few fresh leaves leave something to look forward to.§r",
+  "icon": {
+    "item": "herbalbrews:green_tea_leaf"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:green_tea_leaf",
+          "icon": {
+            "item": "herbalbrews:green_tea_leaf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:green_tea_leaf",
+          "icon": {
+            "item": "herbalbrews:green_tea_leaf"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:green_tea_leaf"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:green_tea_leaf",
+          "icon": {
+            "item": "herbalbrews:green_tea_leaf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:green_tea_leaf",
+          "icon": {
+            "item": "herbalbrews:green_tea_leaf"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:green_tea_leaf"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "herbalbrews:green_tea_leaf"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 320,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

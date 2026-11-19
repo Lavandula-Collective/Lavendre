@@ -1,0 +1,83 @@
+{
+  "title": "Unripe Flaxen Cheese Wheel",
+  "sort_order": 124,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained an §3Unripe Flaxen Cheese Wheel§r, a cheese at an early stage of its preparation. The whole wheel has a different place in the pantry from a cut, finished serving.\n\n§8§oSome good things in the kitchen take a little time.§r",
+  "icon": {
+    "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:unripe_flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:unripe_flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_wheel_of_your_own",
+      "icon": {
+        "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:unripe_flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:unripe_flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 200
+}

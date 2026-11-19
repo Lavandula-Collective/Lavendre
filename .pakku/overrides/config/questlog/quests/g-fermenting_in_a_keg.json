@@ -1,0 +1,44 @@
+{
+  "title": "Fermenting in a Keg",
+  "sort_order": 30,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Keg§r ferments drinks and food. Its recipes specify ingredients, fluid, and a temperature range. Supply what the recipe calls for and let the batch ferment.\n\nBeer is only one use for the Keg: cheese, jerky, and pickled foods also have recipes here. If a batch is not progressing, check its fluid and temperature before changing the ingredients.\n\n§8§oSome pantry work is mostly a matter of waiting.§r",
+  "icon": {
+    "item": "brewinandchewin:keg"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "brewinandchewin:keg",
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "brewinandchewin:keg",
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

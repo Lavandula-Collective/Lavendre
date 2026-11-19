@@ -1,0 +1,83 @@
+{
+  "title": "Sleepy Carp",
+  "sort_order": 98,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Sleepy Carp§r, a quiet, slow-moving fish from the void fishing grounds.\n\n§8§oA curious catch to remember on the journey home.§r",
+  "icon": {
+    "item": "tide:sleepy_carp"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:sleepy_carp",
+          "icon": {
+            "item": "tide:sleepy_carp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:sleepy_carp",
+          "icon": {
+            "item": "tide:sleepy_carp"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:sleepy_carp"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:sleepy_carp",
+          "icon": {
+            "item": "tide:sleepy_carp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:sleepy_carp",
+          "icon": {
+            "item": "tide:sleepy_carp"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:sleepy_carp"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:sleepy_carp"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

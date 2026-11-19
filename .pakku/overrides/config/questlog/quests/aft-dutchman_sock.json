@@ -1,0 +1,89 @@
+{
+  "title": "Flying Dutchman's Sock",
+  "sort_order": 126,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Flying Dutchman's Sock§r, an unusual growth whose shape is easily mistaken for a sock.\n\n§8§oAn unusual place for a quiet fishing trip.§r",
+  "icon": {
+    "item": "tide:dutchman_sock"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:dutchman_sock",
+          "icon": {
+            "item": "tide:dutchman_sock"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:dutchman_sock",
+          "icon": {
+            "item": "tide:dutchman_sock"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:dutchman_sock"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:dutchman_sock",
+          "icon": {
+            "item": "tide:dutchman_sock"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:dutchman_sock",
+          "icon": {
+            "item": "tide:dutchman_sock"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:dutchman_sock"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "White Bud Vase",
+  "sort_order": 171,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3White Bud Vase§r, a small pottery vase suited to a modest flower arrangement. The white finish gives it a simple, clean appearance.\n\n§8§oSmall arrangements can make a room feel welcoming.§r",
+  "icon": {
+    "item": "lilis_pottery:white_bud_vase"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:white_bud_vase",
+          "icon": {
+            "item": "lilis_pottery:white_bud_vase"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:white_bud_vase",
+          "icon": {
+            "item": "lilis_pottery:white_bud_vase"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:white_bud_vase"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_firing",
+      "icon": {
+        "item": "lilis_pottery:kiln"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:white_bud_vase",
+          "icon": {
+            "item": "lilis_pottery:white_bud_vase"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:white_bud_vase",
+          "icon": {
+            "item": "lilis_pottery:white_bud_vase"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:white_bud_vase"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "lilis_pottery:white_bud_vase"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

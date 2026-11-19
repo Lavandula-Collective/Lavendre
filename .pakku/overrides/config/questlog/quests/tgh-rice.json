@@ -1,0 +1,83 @@
+{
+  "title": "Rice",
+  "sort_order": 129,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Rice§r, rice grain that also serves as planting material for a shallow paddy.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "icon": {
+    "item": "farmersdelight:rice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:rice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:rice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:rice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

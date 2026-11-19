@@ -1,0 +1,83 @@
+{
+  "title": "Borscht",
+  "sort_order": 209,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Borscht§r, a hearty soup made with beef and tomatoes. This version has a rich, savory base and plenty of tomato flavor.\n\n§8§oSoup is a good reason to stay at the table a little longer.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:borscht"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:borscht",
+          "icon": {
+            "item": "kaleidoscope_cookery:borscht"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:borscht",
+          "icon": {
+            "item": "kaleidoscope_cookery:borscht"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:borscht"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:borscht",
+          "icon": {
+            "item": "kaleidoscope_cookery:borscht"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:borscht",
+          "icon": {
+            "item": "kaleidoscope_cookery:borscht"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:borscht"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:borscht"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

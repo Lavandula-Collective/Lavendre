@@ -1,0 +1,197 @@
+{
+  "title": "Within Easy Reach",
+  "sort_order": 4,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Place or use a §3Shelf§r. Give frequently used things or a few favorite decorations a convenient place in the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §3Shelf§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "icon": {
+    "item": "handcrafted:oak_shelf"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:acacia_shelf",
+          "icon": {
+            "item": "handcrafted:acacia_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:acacia_shelf",
+          "icon": {
+            "item": "handcrafted:acacia_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:bamboo_shelf",
+          "icon": {
+            "item": "handcrafted:bamboo_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:bamboo_shelf",
+          "icon": {
+            "item": "handcrafted:bamboo_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:birch_shelf",
+          "icon": {
+            "item": "handcrafted:birch_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:birch_shelf",
+          "icon": {
+            "item": "handcrafted:birch_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:cherry_shelf",
+          "icon": {
+            "item": "handcrafted:cherry_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:cherry_shelf",
+          "icon": {
+            "item": "handcrafted:cherry_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:crimson_shelf",
+          "icon": {
+            "item": "handcrafted:crimson_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:crimson_shelf",
+          "icon": {
+            "item": "handcrafted:crimson_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:dark_oak_shelf",
+          "icon": {
+            "item": "handcrafted:dark_oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:dark_oak_shelf",
+          "icon": {
+            "item": "handcrafted:dark_oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:jungle_shelf",
+          "icon": {
+            "item": "handcrafted:jungle_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:jungle_shelf",
+          "icon": {
+            "item": "handcrafted:jungle_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:mangrove_shelf",
+          "icon": {
+            "item": "handcrafted:mangrove_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:mangrove_shelf",
+          "icon": {
+            "item": "handcrafted:mangrove_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:oak_shelf",
+          "icon": {
+            "item": "handcrafted:oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:oak_shelf",
+          "icon": {
+            "item": "handcrafted:oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:spruce_shelf",
+          "icon": {
+            "item": "handcrafted:spruce_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:spruce_shelf",
+          "icon": {
+            "item": "handcrafted:spruce_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:warped_shelf",
+          "icon": {
+            "item": "handcrafted:warped_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:warped_shelf",
+          "icon": {
+            "item": "handcrafted:warped_shelf"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_shelf"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 240
+}

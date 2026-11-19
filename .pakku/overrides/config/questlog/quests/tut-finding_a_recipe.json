@@ -1,0 +1,37 @@
+{
+  "title": "Finding a Recipe",
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "The §3Recipe Browser§r helps you check what an item needs and where it is made. With your inventory or a container open, point at an item and press §3R§r to view its available recipes. Press §3U§r to see recipes that use it.\n\nFollow ingredients through their own recipes when a preparation has several steps. Pay attention to the workstation shown: similar-looking foods may use different cookware. These shortcuts apply while browsing items in a menu.\n\n§8§oA quick look at the recipe can save a trip back to the pantry.§r",
+  "icon": {
+    "item": "minecraft:crafting_table"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-finding_a_recipe",
+      "name": "Read this tip",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:crafting_table"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "right_panel_width": 240,
+  "panel_height": 250,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "sort_order": 2
+}

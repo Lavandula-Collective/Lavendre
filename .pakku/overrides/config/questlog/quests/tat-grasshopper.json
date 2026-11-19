@@ -1,0 +1,83 @@
+{
+  "title": "Grasshopper",
+  "sort_order": 69,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered a §3Grasshopper§r, a cocktail mixed in the shaker. It's a small serving made with a little more preparation than a plain poured drink.\n\n§8§oA carefully served drink makes a welcoming pause.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:grasshopper"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:grasshopper",
+          "icon": {
+            "item": "kaleidoscope_tavern:grasshopper"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:grasshopper",
+          "icon": {
+            "item": "kaleidoscope_tavern:grasshopper"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:grasshopper"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_well_mixed_glass",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:grasshopper",
+          "icon": {
+            "item": "kaleidoscope_tavern:grasshopper"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:grasshopper",
+          "icon": {
+            "item": "kaleidoscope_tavern:grasshopper"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:grasshopper"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:grasshopper"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

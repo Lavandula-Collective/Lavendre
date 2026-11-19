@@ -1,0 +1,64 @@
+{
+  "title": "Where the Lavender Blooms",
+  "sort_order": 1,
+  "chapter": "main",
+  "translatable": true,
+  "description": "Every journey begins somewhere, though the place you now find yourself in remains unfamiliar. Beyond your first steps lies a vast world filled with distant lands, hidden wonders, and stories yet to be uncovered.\n\n§8§oThere is much to discover, and perhaps, somewhere along the way, you will find where the lavender blooms.",
+  "icon": {
+    "item": "herbalbrews:lavender_blossom"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.7",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": true,
+  "prerequisites": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:play_time",
+      "icon": {
+        "item": "herbalbrews:lavender_blossom"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:play_time",
+      "icon": {
+        "item": "herbalbrews:lavender_blossom"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:spyglass"
+    },
+    {
+      "type": "questlog:item",
+      "item": "backpacked:backpack"
+    },
+    {
+      "type": "questlog:item",
+      "name": "Sleeping Bag",
+      "translatable": true,
+      "item": "comforts:sleeping_bag_white"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:bread",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "name": "Stagecoach",
+      "translatable": true,
+      "item": "stagecoach:oak_stagecoach"
+    }
+  ],
+  "panel_height": 240,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200
+}

@@ -1,0 +1,71 @@
+{
+  "title": "A Place for the Flock",
+  "sort_order": 20,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "A §3Chicken Coop§r adds a dedicated shelter and egg collection point to the farm. Prepare a nest and the coop using their recipes, then work with the coop's own chicken-handling features.\n\n§8§oA little shelter makes an animal area feel well kept.§r",
+  "description_completed": "You've set up or inspected a §3Chicken Coop§r.\n\n§8§oA little shelter makes an animal area feel well kept.§r",
+  "icon": {
+    "item": "farm_and_charm:chicken_coop"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:chicken_coop",
+          "icon": {
+            "item": "farm_and_charm:chicken_coop"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:chicken_coop",
+          "icon": {
+            "item": "farm_and_charm:chicken_coop"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "farm_and_charm:chicken_coop",
+          "icon": {
+            "item": "farm_and_charm:chicken_coop"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:chicken_coop",
+          "icon": {
+            "item": "farm_and_charm:chicken_coop"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:chicken_coop"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

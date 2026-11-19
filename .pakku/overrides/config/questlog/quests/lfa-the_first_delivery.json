@@ -1,0 +1,42 @@
+{
+  "title": "The First Delivery",
+  "sort_order": 391,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Arrange a mail delivery when you have a recipient. Put addressed mail and seeds in your connected Mailbox for a nearby pigeon to carry. This milestone follows your recorded §3Mail Deliveries§r.\n\n§8§oThere is something pleasant about mail arriving.§r",
+  "description_completed": "Your first recorded mail delivery has been made.\n\n§8§oThere is something pleasant about mail arriving.§r",
+  "icon": {
+    "item": "envelope:mailbox"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-an_address_to_share",
+      "icon": {
+        "item": "envelope:address_tag"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "envelope:mail_deliveries",
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

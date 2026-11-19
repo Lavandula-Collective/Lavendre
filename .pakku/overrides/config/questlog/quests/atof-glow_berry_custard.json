@@ -1,0 +1,83 @@
+{
+  "title": "Glow Berry Custard",
+  "sort_order": 79,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Glow Berry Custard§r, a smooth dessert paired with glow berries. The fruit gives the soft custard a little contrast.\n\n§8§oA small bowl of custard is a pleasant finish to supper.§r",
+  "icon": {
+    "item": "farmersdelight:glow_berry_custard"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:glow_berry_custard",
+          "icon": {
+            "item": "farmersdelight:glow_berry_custard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:glow_berry_custard",
+          "icon": {
+            "item": "farmersdelight:glow_berry_custard"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:glow_berry_custard"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:glow_berry_custard",
+          "icon": {
+            "item": "farmersdelight:glow_berry_custard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:glow_berry_custard",
+          "icon": {
+            "item": "farmersdelight:glow_berry_custard"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:glow_berry_custard"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:glow_berry_custard"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

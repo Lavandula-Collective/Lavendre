@@ -1,0 +1,83 @@
+{
+  "title": "Fish Slice",
+  "sort_order": 31,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Fish Slice§r, a neat portion cut from a larger fish. It's still uncooked, showing one of the steps between a whole catch and a meal.\n\n§8§oA sharp knife makes the work a little tidier.§r",
+  "icon": {
+    "item": "tide:fish_slice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:fish_slice",
+          "icon": {
+            "item": "tide:fish_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:fish_slice",
+          "icon": {
+            "item": "tide:fish_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:fish_slice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:fish_slice",
+          "icon": {
+            "item": "tide:fish_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:fish_slice",
+          "icon": {
+            "item": "tide:fish_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:fish_slice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fish_slice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Treasures Below Embers",
+  "sort_order": 11,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "Even the ever burning lava holds secrets beneath its hostile depths. Cast your line into lava and see if you can reel in and open an §0Obsidian Crate§r.\n\n§8§oSome treasures survive even where little else can endure.§r",
+  "icon": {
+    "item": "tide:obsidian_crate"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "name": "Fish and open an Obsidian Crate",
+      "translatable": true,
+      "icon": "tide:obsidian_crate",
+      "block": "tide:obsidian_crate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 50
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 2
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 270
+}

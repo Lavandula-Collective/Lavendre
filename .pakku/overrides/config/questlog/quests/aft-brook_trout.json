@@ -1,0 +1,83 @@
+{
+  "title": "Brook Trout",
+  "sort_order": 36,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Brook Trout§r, a smaller trout associated with shaded streams.\n\n§8§oThere is time for a short rest before the next cast.§r",
+  "icon": {
+    "item": "tide:brook_trout"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:brook_trout",
+          "icon": {
+            "item": "tide:brook_trout"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:brook_trout",
+          "icon": {
+            "item": "tide:brook_trout"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:brook_trout"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:brook_trout",
+          "icon": {
+            "item": "tide:brook_trout"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:brook_trout",
+          "icon": {
+            "item": "tide:brook_trout"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:brook_trout"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:brook_trout"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

@@ -1,0 +1,62 @@
+{
+  "title": "The Turning Stone",
+  "sort_order": 11,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Some ingredients need a little more preparation before they can be put to use. The §3Millstone§r grinds materials through steady rotation, allowing you to process various resources for cooking and other purposes.\n\nCraft a §3Millstone§r to discover what a little effort and a turning stone can accomplish.\n\n§8§oEven the simplest tools can reveal something useful beneath the surface.§r",
+  "description_completed": "You've crafted a §3Millstone§r, opening up new possibilities for processing materials. Whether grinding ingredients or breaking down other resources, this humble machine proves that preparation is just as important as cooking itself.\n\n§8§oGreat things often begin with the slow turning of something small.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:millstone"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-let_them_cook_now",
+      "icon": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    },
+    {
+      "type": "questlog:item_use",
+      "item": "farmersdelight:steak_and_potatoes",
+      "icon": {
+        "item": "farmersdelight:steak_and_potatoes"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "kaleidoscope_cookery:millstone",
+      "icon": "kaleidoscope_cookery:millstone"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:wheat",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:rice_panicle",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 220
+}

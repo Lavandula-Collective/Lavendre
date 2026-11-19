@@ -1,0 +1,83 @@
+{
+  "title": "Fish Flavored Shredded Pork",
+  "sort_order": 196,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Fish Flavored Shredded Pork§r, a savory pork dish served in thin strips. The smaller pieces give it a different texture from a whole chop.\n\n§8§oA little knife work can change a familiar meal.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:fish_flavored_shredded_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:fish_flavored_shredded_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:fish_flavored_shredded_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:fish_flavored_shredded_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:fish_flavored_shredded_pork"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 200
+}

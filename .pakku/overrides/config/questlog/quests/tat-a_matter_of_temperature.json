@@ -1,0 +1,126 @@
+{
+  "title": "A Matter of Temperature",
+  "sort_order": 16,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Some keg recipes need more warmth, while others need cooling. Set up a §3Heating Cask or Ice Crate§r and use the temperature required by your chosen recipe.\n\n§8§oA small adjustment can make a recipe possible.§r",
+  "description_completed": "You've added temperature control to your fermentation supplies.\n\n§8§oA small adjustment can make a recipe possible.§r",
+  "icon": {
+    "item": "brewinandchewin:heating_cask"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tat-a_little_brewing",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tat-a_wheel_of_your_own",
+          "icon": {
+            "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tat-a_savory_supply",
+          "icon": {
+            "item": "brewinandchewin:jerky"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tat-something_for_the_cabbage",
+          "icon": {
+            "item": "brewinandchewin:kimchi"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tat-a_little_pickling",
+          "icon": {
+            "item": "brewinandchewin:pickled_pickles"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:heating_cask",
+          "icon": {
+            "item": "brewinandchewin:heating_cask"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:heating_cask",
+          "icon": {
+            "item": "brewinandchewin:heating_cask"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:heating_cask",
+          "icon": {
+            "item": "brewinandchewin:heating_cask"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:ice_crate",
+          "icon": {
+            "item": "brewinandchewin:ice_crate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:ice_crate",
+          "icon": {
+            "item": "brewinandchewin:ice_crate"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:ice_crate",
+          "icon": {
+            "item": "brewinandchewin:ice_crate"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:heating_cask"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

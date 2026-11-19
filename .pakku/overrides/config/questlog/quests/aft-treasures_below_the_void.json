@@ -1,0 +1,51 @@
+{
+  "title": "Treasures Below The Void",
+  "sort_order": 12,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "The End is a strange place, and its waters are stranger still. Cast your line into its depths and search for a §5Purpur Crate§r, if you dare.\n\n§8§oEven at the edge of the world, something remains undiscovered.§r",
+  "icon": {
+    "item": "tide:purpur_crate"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    },
+    {
+      "type": "questlog:visit_dimension",
+      "dimension": "minecraft:end",
+      "icon": {
+        "item": "tide:purpur_crate"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "name": "Fish and open an Purpur Crate",
+      "translatable": true,
+      "icon": "tide:purpur_crate",
+      "block": "tide:purpur_crate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 50
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 2
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 270
+}

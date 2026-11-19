@@ -1,0 +1,359 @@
+{
+  "title": "Drakkar",
+  "sort_order": 15,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "You've obtained a §3Drakkar§r. The longship shape makes a striking sight beside the dock. Any wood variant counts toward this discovery.\n\n§8§oThere is time to plan the first voyage.§r",
+  "icon": {
+    "item": "smallships:oak_drakkar"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-down_at_the_dockyard",
+      "icon": {
+        "item": "smallships:dockyard"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_drakkar",
+          "icon": {
+            "item": "smallships:acacia_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_drakkar",
+          "icon": {
+            "item": "smallships:acacia_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_drakkar",
+          "icon": {
+            "item": "smallships:bamboo_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_drakkar",
+          "icon": {
+            "item": "smallships:bamboo_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_drakkar",
+          "icon": {
+            "item": "smallships:birch_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_drakkar",
+          "icon": {
+            "item": "smallships:birch_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_drakkar",
+          "icon": {
+            "item": "smallships:cherry_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_drakkar",
+          "icon": {
+            "item": "smallships:cherry_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_drakkar",
+          "icon": {
+            "item": "smallships:crimson_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_drakkar",
+          "icon": {
+            "item": "smallships:crimson_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_drakkar",
+          "icon": {
+            "item": "smallships:dark_oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_drakkar",
+          "icon": {
+            "item": "smallships:dark_oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_drakkar",
+          "icon": {
+            "item": "smallships:jungle_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_drakkar",
+          "icon": {
+            "item": "smallships:jungle_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_drakkar",
+          "icon": {
+            "item": "smallships:mangrove_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_drakkar",
+          "icon": {
+            "item": "smallships:mangrove_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_drakkar",
+          "icon": {
+            "item": "smallships:oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_drakkar",
+          "icon": {
+            "item": "smallships:oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_drakkar",
+          "icon": {
+            "item": "smallships:spruce_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_drakkar",
+          "icon": {
+            "item": "smallships:spruce_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_drakkar",
+          "icon": {
+            "item": "smallships:warped_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_drakkar",
+          "icon": {
+            "item": "smallships:warped_drakkar"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_drakkar"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_drakkar",
+          "icon": {
+            "item": "smallships:acacia_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_drakkar",
+          "icon": {
+            "item": "smallships:acacia_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_drakkar",
+          "icon": {
+            "item": "smallships:bamboo_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_drakkar",
+          "icon": {
+            "item": "smallships:bamboo_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_drakkar",
+          "icon": {
+            "item": "smallships:birch_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_drakkar",
+          "icon": {
+            "item": "smallships:birch_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_drakkar",
+          "icon": {
+            "item": "smallships:cherry_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_drakkar",
+          "icon": {
+            "item": "smallships:cherry_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_drakkar",
+          "icon": {
+            "item": "smallships:crimson_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_drakkar",
+          "icon": {
+            "item": "smallships:crimson_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_drakkar",
+          "icon": {
+            "item": "smallships:dark_oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_drakkar",
+          "icon": {
+            "item": "smallships:dark_oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_drakkar",
+          "icon": {
+            "item": "smallships:jungle_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_drakkar",
+          "icon": {
+            "item": "smallships:jungle_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_drakkar",
+          "icon": {
+            "item": "smallships:mangrove_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_drakkar",
+          "icon": {
+            "item": "smallships:mangrove_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_drakkar",
+          "icon": {
+            "item": "smallships:oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_drakkar",
+          "icon": {
+            "item": "smallships:oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_drakkar",
+          "icon": {
+            "item": "smallships:spruce_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_drakkar",
+          "icon": {
+            "item": "smallships:spruce_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_drakkar",
+          "icon": {
+            "item": "smallships:warped_drakkar"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_drakkar",
+          "icon": {
+            "item": "smallships:warped_drakkar"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_drakkar"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

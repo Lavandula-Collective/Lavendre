@@ -1,0 +1,83 @@
+{
+  "title": "Smallmouth Bass",
+  "sort_order": 38,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Smallmouth Bass§r, a bass that favors cooler, calmer freshwater.\n\n§8§oA good catch is worth a moment of appreciation.§r",
+  "icon": {
+    "item": "tide:smallmouth_bass"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:smallmouth_bass",
+          "icon": {
+            "item": "tide:smallmouth_bass"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:smallmouth_bass",
+          "icon": {
+            "item": "tide:smallmouth_bass"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:smallmouth_bass"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:smallmouth_bass",
+          "icon": {
+            "item": "tide:smallmouth_bass"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:smallmouth_bass",
+          "icon": {
+            "item": "tide:smallmouth_bass"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:smallmouth_bass"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:smallmouth_bass"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

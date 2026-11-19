@@ -1,0 +1,106 @@
+{
+  "title": "A Savory Supply",
+  "sort_order": 12,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "A few portions of meat can become a different sort of snack. Use a §3Keg§r to prepare §3Jerky§r from suitable meat. Its fermentation recipe needs warm conditions.\n\n§8§oA handy bite for a long afternoon.§r",
+  "description_completed": "You've prepared §3Jerky§r, a savory addition to the foods kept for later.\n\n§8§oA handy bite for a long afternoon.§r",
+  "icon": {
+    "item": "brewinandchewin:jerky"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "#brewinandchewin:foods/jerky_meat",
+          "icon": {
+            "item": "minecraft:rotten_flesh"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:rotten_flesh"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:jerky",
+          "icon": {
+            "item": "brewinandchewin:jerky"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:jerky",
+          "icon": {
+            "item": "brewinandchewin:jerky"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:jerky"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:glass_bottle",
+      "count": 2
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 240
+}

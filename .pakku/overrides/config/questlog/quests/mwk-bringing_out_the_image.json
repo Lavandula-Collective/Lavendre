@@ -1,0 +1,71 @@
+{
+  "title": "Bringing Out the Image",
+  "sort_order": 4,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "Develop an exposed roll of film. Follow the developing steps shown on the roll; the required materials depend on the film. Keep the §3Developed Film§r for printing.\n\n§8§oIt is pleasant to see how an outing turned out.§r",
+  "description_completed": "You've obtained §3Developed Film§r, ready to choose which frames to print.\n\n§8§oIt is pleasant to see how an outing turned out.§r",
+  "icon": {
+    "item": "exposure:developed_black_and_white_film"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-the_first_frame",
+      "icon": {
+        "item": "exposure:camera"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:developed_black_and_white_film",
+          "icon": {
+            "item": "exposure:developed_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:developed_black_and_white_film",
+          "icon": {
+            "item": "exposure:developed_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:developed_color_film",
+          "icon": {
+            "item": "exposure:developed_color_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:developed_color_film",
+          "icon": {
+            "item": "exposure:developed_color_film"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:developed_black_and_white_film"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 240
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Venison",
+  "sort_order": 39,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Venison§r, an uncooked cut of deer meat. This game ingredient has a place of its own among the kitchen's meats.\n\n§8§oThere is care in preparing a meal from the beginning.§r",
+  "icon": {
+    "item": "naturalist:venison"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:venison",
+          "icon": {
+            "item": "naturalist:venison"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:venison",
+          "icon": {
+            "item": "naturalist:venison"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:venison"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:venison",
+          "icon": {
+            "item": "naturalist:venison"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:venison",
+          "icon": {
+            "item": "naturalist:venison"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:venison"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "naturalist:venison"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

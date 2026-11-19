@@ -1,0 +1,83 @@
+{
+  "title": "White Lady",
+  "sort_order": 65,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered a §3White Lady§r, a cocktail prepared in the shaker. A few ingredients have become a carefully mixed serving.\n\n§8§oA quiet seat at the counter is a pleasant place for a break.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:white_lady"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:white_lady",
+          "icon": {
+            "item": "kaleidoscope_tavern:white_lady"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:white_lady",
+          "icon": {
+            "item": "kaleidoscope_tavern:white_lady"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:white_lady"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_well_mixed_glass",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:white_lady",
+          "icon": {
+            "item": "kaleidoscope_tavern:white_lady"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:white_lady",
+          "icon": {
+            "item": "kaleidoscope_tavern:white_lady"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:white_lady"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:white_lady"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

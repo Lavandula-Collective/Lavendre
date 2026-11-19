@@ -1,0 +1,83 @@
+{
+  "title": "Vegetable Soup",
+  "sort_order": 117,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Vegetable Soup§r, bringing several garden ingredients together in broth. It's a simple way to make a meal from a mixed harvest.\n\n§8§oA little of this and a little of that can fill a pot nicely.§r",
+  "icon": {
+    "item": "farmersdelight:vegetable_soup"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:vegetable_soup",
+          "icon": {
+            "item": "farmersdelight:vegetable_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:vegetable_soup",
+          "icon": {
+            "item": "farmersdelight:vegetable_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:vegetable_soup"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:vegetable_soup",
+          "icon": {
+            "item": "farmersdelight:vegetable_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:vegetable_soup",
+          "icon": {
+            "item": "farmersdelight:vegetable_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:vegetable_soup"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:vegetable_soup"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

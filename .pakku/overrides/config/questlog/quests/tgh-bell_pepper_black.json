@@ -1,0 +1,83 @@
+{
+  "title": "Black Bell Pepper",
+  "sort_order": 69,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Black Bell Pepper§r, one of the garden's colorful bell pepper varieties.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "icon": {
+    "item": "rusticdelight:bell_pepper_black"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:bell_pepper_black",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_black"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:bell_pepper_black",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_black"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:bell_pepper_black"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:bell_pepper_black",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_black"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:bell_pepper_black",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_black"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:bell_pepper_black"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:bell_pepper_black"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

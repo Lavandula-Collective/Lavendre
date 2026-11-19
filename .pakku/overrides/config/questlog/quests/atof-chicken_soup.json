@@ -1,0 +1,83 @@
+{
+  "title": "Chicken Soup",
+  "sort_order": 116,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Chicken Soup§r, a gentle soup with a familiar poultry flavor. It's a simple, warming meal.\n\n§8§oA quiet favorite for a cold or rainy day.§r",
+  "icon": {
+    "item": "farmersdelight:chicken_soup"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:chicken_soup",
+          "icon": {
+            "item": "farmersdelight:chicken_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:chicken_soup",
+          "icon": {
+            "item": "farmersdelight:chicken_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:chicken_soup",
+          "icon": {
+            "item": "farmersdelight:chicken_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:chicken_soup",
+          "icon": {
+            "item": "farmersdelight:chicken_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:chicken_soup"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:chicken_soup"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

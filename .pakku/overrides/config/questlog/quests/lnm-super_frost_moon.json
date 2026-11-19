@@ -1,0 +1,44 @@
+{
+  "title": "Super Frost Moon",
+  "sort_order": 8,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've experienced the §3Super Frost Moon§r. The usual spawning of monsters fell still, and a measure of resistance accompanied the cold calm. Canon's protection was felt more strongly through the night.\n\n§8§oThe quietest night in Canon's stories came after the stores were filled and the last travelers had reached shelter. The watchers remained at their posts, but the darkness gave them little cause to raise an alarm. Near dawn, those indoors found them still waiting beneath the pale moon. This was the endurance people remembered in her name: keeping a place for others through the long hours, until there was light enough for everyone to go on.§r\n\n§8§oIn one account, the silence under Canon's brightest light was broken by wolves calling beyond the fields. The watchers listened and let them pass. Her calm had stilled the dangers that hunted the sleeping settlement, but the living world kept its own voices: an owl in the branches, water beneath the ice, livestock shifting in a barn. The people remembered her protection without asking the whole night to become empty. There was room beneath her moon for lives other than their own.§r\n\n§8§o“Listen beyond the gate. The wolves are calling to one another, and water still moves beneath the ice. I have quieted what would come for you; the rest of the night belongs to lives that need no permission to remain. Let them keep their voices while you rest.”\n— Attributed to Canon§r",
+  "icon": {
+    "item": "minecraft:blue_ice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

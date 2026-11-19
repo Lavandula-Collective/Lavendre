@@ -1,0 +1,83 @@
+{
+  "title": "Allium Garden",
+  "sort_order": 72,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained an §3Allium Garden§r, a cocktail with a floral name. It's another carefully mixed choice from the tavern's selection.\n\n§8§oA fresh drink looks inviting on a plain table.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:allium_garden"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:allium_garden",
+          "icon": {
+            "item": "kaleidoscope_tavern:allium_garden"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:allium_garden",
+          "icon": {
+            "item": "kaleidoscope_tavern:allium_garden"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:allium_garden"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_well_mixed_glass",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:allium_garden",
+          "icon": {
+            "item": "kaleidoscope_tavern:allium_garden"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:allium_garden",
+          "icon": {
+            "item": "kaleidoscope_tavern:allium_garden"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:allium_garden"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:allium_garden"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

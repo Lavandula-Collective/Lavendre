@@ -1,0 +1,83 @@
+{
+  "title": "Judgment Fish",
+  "sort_order": 100,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Judgment Fish§r, a wide-eyed fish alert to movement around it.\n\n§8§oEven here, there is time to watch the line.§r",
+  "icon": {
+    "item": "tide:judgment_fish"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:judgment_fish",
+          "icon": {
+            "item": "tide:judgment_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:judgment_fish",
+          "icon": {
+            "item": "tide:judgment_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:judgment_fish"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:judgment_fish",
+          "icon": {
+            "item": "tide:judgment_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:judgment_fish",
+          "icon": {
+            "item": "tide:judgment_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:judgment_fish"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:judgment_fish"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

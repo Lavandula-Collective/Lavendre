@@ -1,0 +1,83 @@
+{
+  "title": "Kimchi",
+  "sort_order": 129,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Kimchi§r, a fermented vegetable preparation. Cabbage and other vegetables make a savory change from a fresh salad.\n\n§8§oA patient kitchen finds more than one way to enjoy the harvest.§r",
+  "icon": {
+    "item": "brewinandchewin:kimchi"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:kimchi",
+          "icon": {
+            "item": "brewinandchewin:kimchi"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:kimchi",
+          "icon": {
+            "item": "brewinandchewin:kimchi"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:kimchi"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-something_for_the_cabbage",
+      "icon": {
+        "item": "brewinandchewin:kimchi"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:kimchi",
+          "icon": {
+            "item": "brewinandchewin:kimchi"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:kimchi",
+          "icon": {
+            "item": "brewinandchewin:kimchi"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:kimchi"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:kimchi"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

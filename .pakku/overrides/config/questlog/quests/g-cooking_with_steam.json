@@ -1,0 +1,44 @@
+{
+  "title": "Cooking with Steam",
+  "sort_order": 24,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Steamer§r prepares food in stacked layers. Up to eight layers can be used together. Load a suitable steaming recipe and §3sneak while using the Steamer§r to start the process.\n\nCheck the recipe for the ingredients and preparation it needs before filling the layers.\n\n§8§oThere is room for another helping in the layer above.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:steamer"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:steamer",
+      "icon": {
+        "item": "kaleidoscope_cookery:steamer"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:steamer",
+      "icon": {
+        "item": "kaleidoscope_cookery:steamer"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 220
+}

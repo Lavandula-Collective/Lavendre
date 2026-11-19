@@ -1,0 +1,52 @@
+{
+  "title": "A Bountiful Haul: I",
+  "sort_order": 7,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "Your fishing journey has only just begun. Keep your line in the water and gather a plentiful haul of fish.\n\n§8§oThe waters are generous to those willing to wait.§r",
+  "icon": {
+    "item": "minecraft:cod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "name": "Catch any 5 fish",
+      "translatable": true,
+      "icon": "minecraft:cod",
+      "required_amount": 5,
+      "stat": "minecraft:fish_caught",
+      "retroactive": false
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 5,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:incandescent_bait",
+      "count": 16
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 220
+}

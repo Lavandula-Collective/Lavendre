@@ -1,0 +1,35 @@
+{
+  "title": "CIT Ledger",
+  "sort_order": 11,
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "Some things are easier to find when every detail has its place. The §3CIT Ledger§r gathers the many appearances an item may take, letting you browse the textures hidden within your collection.\n\nPress §3G§r to open the ledger. Its keybind can be changed at any time through Minecraft's §3Key Binds§r settings.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": true,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-cit_ledger",
+      "icon": {
+        "item": "minecraft:book"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 5
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 210
+}

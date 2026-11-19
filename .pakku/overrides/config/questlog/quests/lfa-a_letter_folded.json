@@ -1,0 +1,42 @@
+{
+  "title": "A Letter Folded",
+  "sort_order": 385,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Write and fold a §3Letter§r. This milestone records folding a letter, including any you folded earlier. An Address Tag helps choose where it will go.\n\n§8§oA few words can travel a long way.§r",
+  "description_completed": "You've folded a §3Letter§r, ready to prepare for its recipient.\n\n§8§oA few words can travel a long way.§r",
+  "icon": {
+    "item": "envelope:letter"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-something_to_write_with",
+      "icon": {
+        "item": "envelope:letter_and_quill"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "envelope:letters_folded",
+      "icon": {
+        "item": "envelope:letter"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Pumpkin Pie",
+  "sort_order": 44,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered §3Pumpkin Pie§r, a familiar bake with a soft pumpkin filling. It's a simple dessert with a comforting, homely appeal.\n\n§8§oA pleasant way to enjoy the pumpkin harvest.§r",
+  "icon": {
+    "item": "minecraft:pumpkin_pie"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:pumpkin_pie",
+          "icon": {
+            "item": "minecraft:pumpkin_pie"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:pumpkin_pie",
+          "icon": {
+            "item": "minecraft:pumpkin_pie"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:pumpkin_pie"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:pumpkin_pie",
+          "icon": {
+            "item": "minecraft:pumpkin_pie"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:pumpkin_pie",
+          "icon": {
+            "item": "minecraft:pumpkin_pie"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:pumpkin_pie"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:pumpkin_pie"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

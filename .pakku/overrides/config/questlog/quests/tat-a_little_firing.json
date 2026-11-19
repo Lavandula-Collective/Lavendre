@@ -1,0 +1,69 @@
+{
+  "title": "A Little Firing",
+  "sort_order": 19,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Set up a §3Kiln§r to color suitable clay pottery with dye. Terracotta decorations use a separate Crafting Table recipe for their colored and glazed variants; check the piece you want to finish.\n\n§8§oA touch of color makes a familiar shape feel different.§r",
+  "description_completed": "Your §3Kiln§r is ready for coloring suitable clay pottery.\n\n§8§oA touch of color makes a familiar shape feel different.§r",
+  "icon": {
+    "item": "lilis_pottery:kiln"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_shape_of_your_own",
+      "icon": {
+        "item": "lilis_pottery:planter"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:kiln",
+          "icon": {
+            "item": "lilis_pottery:kiln"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:kiln",
+          "icon": {
+            "item": "lilis_pottery:kiln"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "lilis_pottery:kiln",
+          "icon": {
+            "item": "lilis_pottery:kiln"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:kiln"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 210
+}

@@ -1,0 +1,91 @@
+{
+  "title": "Alpha Fish",
+  "sort_order": 26,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Alpha Fish§r, a familiar-looking fish that is especially elusive in the Overworld's void fishing grounds. A particularly rare find for your fishing collection.\n\n§8§oA familiar shape, found in a rather unfamiliar place.§r",
+  "icon": {
+    "item": "tide:alpha_fish"
+  },
+  "completed_sound": "minecraft:ui.toast.challenge_complete",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:alpha_fish",
+          "icon": {
+            "item": "tide:alpha_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:alpha_fish",
+          "icon": {
+            "item": "tide:alpha_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:alpha_fish"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:alpha_fish",
+          "icon": {
+            "item": "tide:alpha_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:alpha_fish",
+          "icon": {
+            "item": "tide:alpha_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:alpha_fish"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 35,
+      "levels": true,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 32
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 210
+}

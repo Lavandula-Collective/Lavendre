@@ -1,0 +1,83 @@
+{
+  "title": "Pizza",
+  "sort_order": 94,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Pizza§r, a broad savory bake made for cutting into slices. It's an easy dish to set in the middle of a shared table.\n\n§8§oEveryone has a favorite slice.§r",
+  "icon": {
+    "item": "brewinandchewin:pizza"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pizza",
+          "icon": {
+            "item": "brewinandchewin:pizza"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pizza",
+          "icon": {
+            "item": "brewinandchewin:pizza"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pizza"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pizza",
+          "icon": {
+            "item": "brewinandchewin:pizza"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pizza",
+          "icon": {
+            "item": "brewinandchewin:pizza"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pizza"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:pizza"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

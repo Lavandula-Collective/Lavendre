@@ -1,0 +1,197 @@
+{
+  "title": "A Room for Rest",
+  "sort_order": 7,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Place or use a §3Fancy Bed§r. Choose whichever wood and room arrangement suits your home.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §3Fancy Bed§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "icon": {
+    "item": "handcrafted:oak_fancy_bed"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:acacia_fancy_bed",
+          "icon": {
+            "item": "handcrafted:acacia_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:acacia_fancy_bed",
+          "icon": {
+            "item": "handcrafted:acacia_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:bamboo_fancy_bed",
+          "icon": {
+            "item": "handcrafted:bamboo_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:bamboo_fancy_bed",
+          "icon": {
+            "item": "handcrafted:bamboo_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:birch_fancy_bed",
+          "icon": {
+            "item": "handcrafted:birch_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:birch_fancy_bed",
+          "icon": {
+            "item": "handcrafted:birch_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:cherry_fancy_bed",
+          "icon": {
+            "item": "handcrafted:cherry_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:cherry_fancy_bed",
+          "icon": {
+            "item": "handcrafted:cherry_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:crimson_fancy_bed",
+          "icon": {
+            "item": "handcrafted:crimson_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:crimson_fancy_bed",
+          "icon": {
+            "item": "handcrafted:crimson_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:dark_oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:dark_oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:dark_oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:dark_oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:jungle_fancy_bed",
+          "icon": {
+            "item": "handcrafted:jungle_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:jungle_fancy_bed",
+          "icon": {
+            "item": "handcrafted:jungle_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:mangrove_fancy_bed",
+          "icon": {
+            "item": "handcrafted:mangrove_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:mangrove_fancy_bed",
+          "icon": {
+            "item": "handcrafted:mangrove_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:spruce_fancy_bed",
+          "icon": {
+            "item": "handcrafted:spruce_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:spruce_fancy_bed",
+          "icon": {
+            "item": "handcrafted:spruce_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:warped_fancy_bed",
+          "icon": {
+            "item": "handcrafted:warped_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:warped_fancy_bed",
+          "icon": {
+            "item": "handcrafted:warped_fancy_bed"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_fancy_bed"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 240
+}

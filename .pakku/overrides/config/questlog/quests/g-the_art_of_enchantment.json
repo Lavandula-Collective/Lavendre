@@ -1,0 +1,44 @@
+{
+  "title": "The Art of Enchantment",
+  "sort_order": 9,
+  "chapter": "main",
+  "translatable": true,
+  "description": "An Enchanting Table gives form to knowledge that would otherwise remain hidden. Its possibilities, however, must be uncovered.\n\nEnchantments can be selected directly using experience and Lapis Lazuli. The available choices depend on the knowledge surrounding the table. Bookshelves expand its possibilities, while some enchantments require further study before they can be discovered.\n\n§8§oGather knowledge and build your enchanting setup to uncover what the table has to offer.",
+  "icon": {
+    "item": "minecraft:enchanting_table"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "minecraft:enchanting_table",
+      "icon": {
+        "item": "minecraft:enchanting_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "minecraft:enchanting_table",
+      "icon": {
+        "item": "minecraft:enchanting_table"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 260
+}

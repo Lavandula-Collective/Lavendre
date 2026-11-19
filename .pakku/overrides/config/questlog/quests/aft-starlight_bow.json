@@ -1,0 +1,44 @@
+{
+  "title": "Starlight Bow",
+  "sort_order": 29,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You discovered the §eStarlight Bow§r, a weapon unlike any other. Its celestial glow hints at an origin far removed from the ordinary world.\n\n§8§oPerhaps it was crafted beneath a sky where the stars shine brighter than anywhere else.§r",
+  "icon": {
+    "item": "tide:starlight_bow"
+  },
+  "completed_sound": "minecraft:ui.toast.challenge_complete",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tide:starlight_bow",
+      "icon": {
+        "item": "tide:starlight_bow"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tide:starlight_bow",
+      "icon": {
+        "item": "tide:starlight_bow"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 30,
+      "levels": true
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 210
+}

@@ -1,0 +1,59 @@
+{
+  "title": "From Panicle to Grain",
+  "sort_order": 6,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Process rice panicles into §3Rice Grain§r and gather four grains. Keep some for the kitchen and some to plant when you want to extend the paddy.\n\n§8§oA useful harvest leaves something for the next planting.§r",
+  "description_completed": "You've gathered §3Rice Grain§r for planting or the pantry.\n\n§8§oA useful harvest leaves something for the next planting.§r",
+  "icon": {
+    "item": "farmersdelight:rice_panicle"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-a_shallow_paddy",
+      "icon": {
+        "item": "farmersdelight:rice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "required_amount": 4,
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:rice",
+          "required_amount": 4,
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:rice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

@@ -1,0 +1,44 @@
+{
+  "title": "The Millstone",
+  "sort_order": 19,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Millstone§r grinds ingredients, including wheat into §3Flour§r for the kitchen. It is driven by an animal: bring a suitable animal onto the top of the millstone so it can be harnessed to turn it.\n\nCheck the grinding recipes for other ingredients it can process. The flour can then be taken to a §3Crafting Bowl§r for dough.\n\n§8§oA sack of flour gives the baker a useful start.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:millstone"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:millstone",
+      "icon": {
+        "item": "kaleidoscope_cookery:millstone"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:millstone",
+      "icon": {
+        "item": "kaleidoscope_cookery:millstone"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 220
+}

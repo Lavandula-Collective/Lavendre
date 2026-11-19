@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Blobfish",
+  "sort_order": 47,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Cooked Blobfish§r, one of the less familiar fish in your collection of meals. Its plain preparation keeps this unusual dish simple.\n\n§8§oThere are still surprises to be found in the water.§r",
+  "icon": {
+    "item": "naturalist:cooked_blobfish"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_blobfish",
+          "icon": {
+            "item": "naturalist:cooked_blobfish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_blobfish",
+          "icon": {
+            "item": "naturalist:cooked_blobfish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_blobfish"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_blobfish",
+          "icon": {
+            "item": "naturalist:cooked_blobfish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_blobfish",
+          "icon": {
+            "item": "naturalist:cooked_blobfish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_blobfish"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "naturalist:cooked_blobfish"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

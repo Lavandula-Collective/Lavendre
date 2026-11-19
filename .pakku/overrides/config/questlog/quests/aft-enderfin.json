@@ -1,0 +1,83 @@
+{
+  "title": "Enderfin",
+  "sort_order": 120,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Enderfin§r, a blue fish with a metallic-looking skin.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
+  "icon": {
+    "item": "tide:enderfin"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:enderfin",
+          "icon": {
+            "item": "tide:enderfin"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:enderfin",
+          "icon": {
+            "item": "tide:enderfin"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:enderfin"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:enderfin",
+          "icon": {
+            "item": "tide:enderfin"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:enderfin",
+          "icon": {
+            "item": "tide:enderfin"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:enderfin"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:enderfin"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

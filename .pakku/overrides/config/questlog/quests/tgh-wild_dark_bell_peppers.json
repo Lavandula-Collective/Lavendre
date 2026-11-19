@@ -1,0 +1,83 @@
+{
+  "title": "Wild Dark Bell Peppers",
+  "sort_order": 88,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Wild Dark Bell Peppers§r, a wild plant found beyond the planted rows.\n\n§8§oA little variety makes a field worth tending.§r",
+  "icon": {
+    "item": "rusticdelight:wild_dark_bell_peppers"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_dark_bell_peppers",
+          "icon": {
+            "item": "rusticdelight:wild_dark_bell_peppers"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:wild_dark_bell_peppers",
+          "icon": {
+            "item": "rusticdelight:wild_dark_bell_peppers"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:wild_dark_bell_peppers"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_dark_bell_peppers",
+          "icon": {
+            "item": "rusticdelight:wild_dark_bell_peppers"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:wild_dark_bell_peppers",
+          "icon": {
+            "item": "rusticdelight:wild_dark_bell_peppers"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:wild_dark_bell_peppers"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:wild_dark_bell_peppers"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

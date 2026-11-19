@@ -1,0 +1,295 @@
+{
+  "title": "A Seal of Your Own",
+  "sort_order": 386,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Prepare a §3Seal Stamp§r. Colored stamps can give your correspondence a familiar finishing detail; any of the ordinary stamp colors counts.\n\n§8§oA familiar seal is a pleasant thing to recognize.§r",
+  "description_completed": "You've prepared a §3Seal Stamp§r for letters and parcels.\n\n§8§oA familiar seal is a pleasant thing to recognize.§r",
+  "icon": {
+    "item": "envelope:seal_stamp"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-a_letter_folded",
+      "icon": {
+        "item": "envelope:letter"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:black_seal_stamp",
+          "icon": {
+            "item": "envelope:black_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:black_seal_stamp",
+          "icon": {
+            "item": "envelope:black_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:blue_seal_stamp",
+          "icon": {
+            "item": "envelope:blue_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:blue_seal_stamp",
+          "icon": {
+            "item": "envelope:blue_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:brown_seal_stamp",
+          "icon": {
+            "item": "envelope:brown_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:brown_seal_stamp",
+          "icon": {
+            "item": "envelope:brown_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:cyan_seal_stamp",
+          "icon": {
+            "item": "envelope:cyan_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:cyan_seal_stamp",
+          "icon": {
+            "item": "envelope:cyan_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:gray_seal_stamp",
+          "icon": {
+            "item": "envelope:gray_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:gray_seal_stamp",
+          "icon": {
+            "item": "envelope:gray_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:green_seal_stamp",
+          "icon": {
+            "item": "envelope:green_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:green_seal_stamp",
+          "icon": {
+            "item": "envelope:green_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:light_blue_seal_stamp",
+          "icon": {
+            "item": "envelope:light_blue_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:light_blue_seal_stamp",
+          "icon": {
+            "item": "envelope:light_blue_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:light_gray_seal_stamp",
+          "icon": {
+            "item": "envelope:light_gray_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:light_gray_seal_stamp",
+          "icon": {
+            "item": "envelope:light_gray_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:lime_seal_stamp",
+          "icon": {
+            "item": "envelope:lime_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:lime_seal_stamp",
+          "icon": {
+            "item": "envelope:lime_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:magenta_seal_stamp",
+          "icon": {
+            "item": "envelope:magenta_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:magenta_seal_stamp",
+          "icon": {
+            "item": "envelope:magenta_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:orange_seal_stamp",
+          "icon": {
+            "item": "envelope:orange_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:orange_seal_stamp",
+          "icon": {
+            "item": "envelope:orange_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:pink_seal_stamp",
+          "icon": {
+            "item": "envelope:pink_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:pink_seal_stamp",
+          "icon": {
+            "item": "envelope:pink_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:purple_seal_stamp",
+          "icon": {
+            "item": "envelope:purple_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:purple_seal_stamp",
+          "icon": {
+            "item": "envelope:purple_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:red_seal_stamp",
+          "icon": {
+            "item": "envelope:red_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:red_seal_stamp",
+          "icon": {
+            "item": "envelope:red_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:seal_stamp",
+          "icon": {
+            "item": "envelope:seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:seal_stamp",
+          "icon": {
+            "item": "envelope:seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:soulbound_seal_stamp",
+          "icon": {
+            "item": "envelope:soulbound_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:soulbound_seal_stamp",
+          "icon": {
+            "item": "envelope:soulbound_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:white_seal_stamp",
+          "icon": {
+            "item": "envelope:white_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:white_seal_stamp",
+          "icon": {
+            "item": "envelope:white_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:yellow_seal_stamp",
+          "icon": {
+            "item": "envelope:yellow_seal_stamp"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:yellow_seal_stamp",
+          "icon": {
+            "item": "envelope:yellow_seal_stamp"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:black_seal_stamp"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

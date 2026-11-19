@@ -1,0 +1,83 @@
+{
+  "title": "Oat Pancake",
+  "sort_order": 167,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained an §3Oat Pancake§r, a simple pancake made with oats. It gives the familiar grain another place at breakfast.\n\n§8§oA warm pancake makes a pleasant start to the morning.§r",
+  "icon": {
+    "item": "farm_and_charm:oat_pancake"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:oat_pancake",
+          "icon": {
+            "item": "farm_and_charm:oat_pancake"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:oat_pancake",
+          "icon": {
+            "item": "farm_and_charm:oat_pancake"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:oat_pancake"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:oat_pancake",
+          "icon": {
+            "item": "farm_and_charm:oat_pancake"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:oat_pancake",
+          "icon": {
+            "item": "farm_and_charm:oat_pancake"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:oat_pancake"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:oat_pancake"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

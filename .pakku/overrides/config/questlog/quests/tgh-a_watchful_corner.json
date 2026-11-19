@@ -1,0 +1,72 @@
+{
+  "title": "A Watchful Corner",
+  "sort_order": 19,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "If you have found a §3Scarecrow§r, set it out or inspect one already in the field. Its selectable modes offer different ways to tend the area. This is an optional field feature, not a gate for the rest of the farm.\n\n§8§oA familiar figure beside the rows.§r",
+  "description_completed": "You've placed or inspected a §3Scarecrow§r.\n\n§8§oA familiar figure beside the rows.§r",
+  "icon": {
+    "item": "farm_and_charm:scarecrow"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:scarecrow",
+          "icon": {
+            "item": "farm_and_charm:scarecrow"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:scarecrow"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "farm_and_charm:scarecrow",
+          "icon": {
+            "item": "farm_and_charm:scarecrow"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:scarecrow",
+          "icon": {
+            "item": "farm_and_charm:scarecrow"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:scarecrow"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

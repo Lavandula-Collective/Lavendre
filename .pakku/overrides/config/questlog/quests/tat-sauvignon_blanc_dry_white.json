@@ -1,0 +1,83 @@
+{
+  "title": "Sauvignon Blanc Dry White",
+  "sort_order": 52,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Sauvignon Blanc Dry White§r, a green-grape brew made with sugar and sugar cane. This version adds another white wine to the cellar's range.\n\n§8§oA new choice for the next shared supper.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-from_vine_to_bottle",
+      "icon": {
+        "item": "kaleidoscope_tavern:barrel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

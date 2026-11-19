@@ -1,0 +1,83 @@
+{
+  "title": "Vegetable Omelet",
+  "sort_order": 173,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Vegetable Omelet§r, a soft egg dish with garden ingredients folded in. The vegetables add color and variety to a familiar meal.\n\n§8§oA good way to make breakfast a little more colorful.§r",
+  "icon": {
+    "item": "brewinandchewin:vegetable_omelet"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:vegetable_omelet",
+          "icon": {
+            "item": "brewinandchewin:vegetable_omelet"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:vegetable_omelet",
+          "icon": {
+            "item": "brewinandchewin:vegetable_omelet"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:vegetable_omelet"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:vegetable_omelet",
+          "icon": {
+            "item": "brewinandchewin:vegetable_omelet"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:vegetable_omelet",
+          "icon": {
+            "item": "brewinandchewin:vegetable_omelet"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:vegetable_omelet"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:vegetable_omelet"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

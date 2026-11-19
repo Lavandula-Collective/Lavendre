@@ -1,0 +1,57 @@
+{
+  "title": "A Mailbox at Home",
+  "sort_order": 382,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Place or use a §3Mailbox§r. Assign it an address with an Address Tag, then connect it to the mail network for §3three experience levels§r when you are ready. This milestone records placing or using the Mailbox.\n\n§8§oA mailbox gives a distant friend somewhere to write.§r",
+  "description_completed": "You've placed or used a §3Mailbox§r. An address and a network connection prepare it for correspondence.\n\n§8§oA mailbox gives a distant friend somewhere to write.§r",
+  "icon": {
+    "item": "envelope:mailbox"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-a_place_in_the_post",
+      "icon": {
+        "item": "envelope:letter_and_quill"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "envelope:mailbox",
+          "icon": {
+            "item": "envelope:mailbox"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "envelope:mailbox",
+          "icon": {
+            "item": "envelope:mailbox"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Cod Slice",
+  "sort_order": 33,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Cooked Cod Slice§r, a smaller portion of mild, cooked cod. It's an easy way to serve a little fish alongside the rest of a meal.\n\n§8§oThere's room on the plate for a few favorite things.§r",
+  "icon": {
+    "item": "farmersdelight:cooked_cod_slice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_cod_slice",
+          "icon": {
+            "item": "farmersdelight:cooked_cod_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_cod_slice",
+          "icon": {
+            "item": "farmersdelight:cooked_cod_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_cod_slice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_cod_slice",
+          "icon": {
+            "item": "farmersdelight:cooked_cod_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_cod_slice",
+          "icon": {
+            "item": "farmersdelight:cooked_cod_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_cod_slice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cooked_cod_slice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

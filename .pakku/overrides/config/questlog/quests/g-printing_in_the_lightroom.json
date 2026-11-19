@@ -1,0 +1,44 @@
+{
+  "title": "Printing in the Lightroom",
+  "sort_order": 42,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Lightroom§r prints photographs from §3Developed Film§r. Develop the roll first, then choose a frame at the station and supply the materials shown for printing.\n\nThe Lightroom needs enough light to work. If printing is unavailable, check the light around the station as well as its supplies. Finished photographs can be displayed or kept in an album.\n\n§8§oIt is nice to have a photograph to bring home.§r",
+  "icon": {
+    "item": "exposure:lightroom"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "exposure:lightroom",
+      "icon": {
+        "item": "exposure:lightroom"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "exposure:lightroom",
+      "icon": {
+        "item": "exposure:lightroom"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 230
+}

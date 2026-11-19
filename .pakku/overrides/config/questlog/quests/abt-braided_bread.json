@@ -1,0 +1,83 @@
+{
+  "title": "Braided Bread",
+  "sort_order": 17,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've obtained §3Braided Bread§r, with strands of dough worked into a patterned loaf. The braid gives a plain staple a carefully finished appearance.\n\n§8§oA little shaping makes the loaf look especially inviting.§r",
+  "icon": {
+    "item": "bakery:braided_bread"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:braided_bread",
+          "icon": {
+            "item": "bakery:braided_bread"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:braided_bread",
+          "icon": {
+            "item": "bakery:braided_bread"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:braided_bread"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:braided_bread",
+          "icon": {
+            "item": "bakery:braided_bread"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:braided_bread",
+          "icon": {
+            "item": "bakery:braided_bread"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:braided_bread"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:braided_bread"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

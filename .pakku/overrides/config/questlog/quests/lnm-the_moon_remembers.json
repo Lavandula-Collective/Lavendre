@@ -1,0 +1,50 @@
+{
+  "title": "The Moon Remembers",
+  "sort_order": 1,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "An ancient codex containing extensive research into the Three Lunar Sisters and the mysteries surrounding their existence.\n\nAs you open its pages, a strange power suddenly stirs within you. An unfamiliar presence seems to answer the knowledge held within the codex, as though something long dormant has finally awakened.\n\n§8§oThe writings reveal only fragments of a forgotten age, but perhaps they are enough to begin understanding what once was.",
+  "icon": {
+    "item": "ancient_remnants:monolith_codex"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_complete": false,
+  "requirements": [
+    {
+      "type": "questlog:item_use",
+      "item": "ancient_remnants:monolith_codex",
+      "icon": {
+        "item": "ancient_remnants:monolith_codex"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_use",
+      "item": "ancient_remnants:monolith_codex",
+      "icon": {
+        "item": "ancient_remnants:monolith_codex"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:command",
+      "command": "/effect give @s minecraft:luck 180",
+      "name": "Luck",
+      "translatable": true,
+      "auto_claim": true
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle",
+      "levels": true
+    }
+  ],
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 240,
+  "details_open_by_default": false,
+  "disable_details_button": false
+}

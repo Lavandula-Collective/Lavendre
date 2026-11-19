@@ -1,0 +1,71 @@
+{
+  "title": "A Well Nearby",
+  "sort_order": 15,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "A §3Timber Well§r gives the farm another way to work with water. Set one up near the work area and inspect its water access. It is a separate addition, not a mandatory part of every sprinkler setup.\n\n§8§oUseful things are pleasant to have close to hand.§r",
+  "description_completed": "You've added or inspected a §3Timber Well§r on the farm.\n\n§8§oUseful things are pleasant to have close to hand.§r",
+  "icon": {
+    "item": "farm_and_charm:timber_well"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-water_for_the_rows",
+      "icon": {
+        "item": "farm_and_charm:water_sprinkler"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:timber_well",
+          "icon": {
+            "item": "farm_and_charm:timber_well"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:timber_well",
+          "icon": {
+            "item": "farm_and_charm:timber_well"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "farm_and_charm:timber_well",
+          "icon": {
+            "item": "farm_and_charm:timber_well"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:timber_well",
+          "icon": {
+            "item": "farm_and_charm:timber_well"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:timber_well"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 240
+}

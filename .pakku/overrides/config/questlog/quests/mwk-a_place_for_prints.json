@@ -1,0 +1,87 @@
+{
+  "title": "A Place for Prints",
+  "sort_order": 5,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "Prepare a §3Lightroom§r for printing developed frames. You can obtain the station or use one already placed. Keep its surroundings bright enough and bring the printing materials shown in its interface.\n\n§8§oA small workspace is enough for a growing collection.§r",
+  "description_completed": "A §3Lightroom§r is available for turning developed frames into photographs.\n\n§8§oA small workspace is enough for a growing collection.§r",
+  "icon": {
+    "item": "exposure:lightroom"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-bringing_out_the_image",
+      "icon": {
+        "item": "exposure:developed_black_and_white_film"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "exposure:lightroom",
+              "icon": {
+                "item": "exposure:lightroom"
+              }
+            },
+            {
+              "type": "questlog:item_craft",
+              "item": "exposure:lightroom",
+              "icon": {
+                "item": "exposure:lightroom"
+              }
+            }
+          ],
+          "icon": {
+            "item": "exposure:lightroom"
+          }
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:block_place",
+              "block": "exposure:lightroom",
+              "icon": {
+                "item": "exposure:lightroom"
+              }
+            },
+            {
+              "type": "questlog:block_interact",
+              "block": "exposure:lightroom",
+              "icon": {
+                "item": "exposure:lightroom"
+              }
+            }
+          ],
+          "icon": {
+            "item": "exposure:lightroom"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:lightroom"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

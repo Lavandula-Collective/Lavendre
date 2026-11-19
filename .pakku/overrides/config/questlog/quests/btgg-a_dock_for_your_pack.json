@@ -1,0 +1,42 @@
+{
+  "title": "Unpacking at the Dock",
+  "sort_order": 2,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Try a §3Backpack Dock§r to work with your pack's contents without wearing it. Unequip the backpack and put it into the open compartment at the front. With the pack docked, right-click the body of the dock to open its inventory. Hoppers can insert or extract items through the dock, letting you load supplies or unload a trip's finds. Use the front compartment again to remove the pack. Backpack Shelves are for storage and display.\n\n§8§oA little sorting makes the next departure easier.§r",
+  "description_completed": "You've tried a §3Backpack Dock§r, where a docked pack's inventory can be opened or connected to hoppers.\n\n§8§oA little sorting makes the next departure easier.§r",
+  "icon": {
+    "item": "backpacked:backpack_dock"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-beyond_the_gate",
+      "icon": {
+        "item": "backpacked:backpack"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "block": "backpacked:backpack_dock",
+      "icon": {
+        "item": "backpacked:backpack_dock"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "right_panel_width": 250,
+  "panel_height": 230,
+  "details_open_by_default": true,
+  "disable_details_button": false
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Frames for Your Prints",
+  "sort_order": 11,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "You've prepared a §3Photograph Frame§r. A favorite print can now have a place among the things you see every day.\n\n§8§oThere is room on the wall for a good memory.§r",
+  "icon": {
+    "item": "exposure:photograph_frame"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-a_print_to_hold",
+      "icon": {
+        "item": "exposure:photograph"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:photograph_frame"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:photograph_frame"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 240
+}

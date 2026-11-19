@@ -1,0 +1,83 @@
+{
+  "title": "Spicy Blood Stew",
+  "sort_order": 252,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've found §3Spicy Blood Stew§r, a savory stew made with an unusual central ingredient. The spicy preparation gives it a bold flavor.\n\n§8§oA different sort of supper from the usual meat stew.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:spicy_blood_stew"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:spicy_blood_stew",
+          "icon": {
+            "item": "kaleidoscope_cookery:spicy_blood_stew"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:spicy_blood_stew",
+          "icon": {
+            "item": "kaleidoscope_cookery:spicy_blood_stew"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:spicy_blood_stew"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:spicy_blood_stew",
+          "icon": {
+            "item": "kaleidoscope_cookery:spicy_blood_stew"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:spicy_blood_stew",
+          "icon": {
+            "item": "kaleidoscope_cookery:spicy_blood_stew"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:spicy_blood_stew"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:spicy_blood_stew"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

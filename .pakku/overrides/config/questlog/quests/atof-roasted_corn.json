@@ -1,0 +1,83 @@
+{
+  "title": "Roasted Corn",
+  "sort_order": 161,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Roasted Corn§r, a field crop cooked as a simple dish. Roasting gives the corn a savory finish while keeping it easy to recognize.\n\n§8§oA little corn is a welcome addition to supper.§r",
+  "icon": {
+    "item": "farm_and_charm:roasted_corn"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:roasted_corn",
+          "icon": {
+            "item": "farm_and_charm:roasted_corn"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:roasted_corn",
+          "icon": {
+            "item": "farm_and_charm:roasted_corn"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:roasted_corn"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:roasted_corn",
+          "icon": {
+            "item": "farm_and_charm:roasted_corn"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:roasted_corn",
+          "icon": {
+            "item": "farm_and_charm:roasted_corn"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:roasted_corn"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:roasted_corn"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

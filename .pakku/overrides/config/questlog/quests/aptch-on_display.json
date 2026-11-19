@@ -1,0 +1,219 @@
+{
+  "title": "On Display",
+  "sort_order": 16,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "You've prepared a food display or fruit basket. It can have a place near the kitchen or wherever you like to serve a meal.\n\n§8§oThe table can be set before anyone is hungry.§r",
+  "icon": {
+    "item": "bakery:cake_stand"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:breadbox",
+          "icon": {
+            "item": "bakery:breadbox"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:breadbox",
+          "icon": {
+            "item": "bakery:breadbox"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cake_display",
+          "icon": {
+            "item": "bakery:cake_display"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cake_display",
+          "icon": {
+            "item": "bakery:cake_display"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cake_stand",
+          "icon": {
+            "item": "bakery:cake_stand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cake_stand",
+          "icon": {
+            "item": "bakery:cake_stand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cupcake_display",
+          "icon": {
+            "item": "bakery:cupcake_display"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cupcake_display",
+          "icon": {
+            "item": "bakery:cupcake_display"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:wall_display",
+          "icon": {
+            "item": "bakery:wall_display"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:wall_display",
+          "icon": {
+            "item": "bakery:wall_display"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:fruit_basket",
+          "icon": {
+            "item": "kaleidoscope_cookery:fruit_basket"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:fruit_basket",
+          "icon": {
+            "item": "kaleidoscope_cookery:fruit_basket"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:breadbox"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:breadbox",
+          "icon": {
+            "item": "bakery:breadbox"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:breadbox",
+          "icon": {
+            "item": "bakery:breadbox"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cake_display",
+          "icon": {
+            "item": "bakery:cake_display"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cake_display",
+          "icon": {
+            "item": "bakery:cake_display"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cake_stand",
+          "icon": {
+            "item": "bakery:cake_stand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cake_stand",
+          "icon": {
+            "item": "bakery:cake_stand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cupcake_display",
+          "icon": {
+            "item": "bakery:cupcake_display"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cupcake_display",
+          "icon": {
+            "item": "bakery:cupcake_display"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:wall_display",
+          "icon": {
+            "item": "bakery:wall_display"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:wall_display",
+          "icon": {
+            "item": "bakery:wall_display"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:fruit_basket",
+          "icon": {
+            "item": "kaleidoscope_cookery:fruit_basket"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:fruit_basket",
+          "icon": {
+            "item": "kaleidoscope_cookery:fruit_basket"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:breadbox"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 240
+}

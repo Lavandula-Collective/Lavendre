@@ -1,0 +1,83 @@
+{
+  "title": "Godfather",
+  "sort_order": 68,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Godfather§r, a mixed cocktail from the tavern's menu. It brings another combination to the drinks you've found.\n\n§8§oSomething to enjoy while the conversation carries on.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:godfather"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:godfather",
+          "icon": {
+            "item": "kaleidoscope_tavern:godfather"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:godfather",
+          "icon": {
+            "item": "kaleidoscope_tavern:godfather"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:godfather"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_well_mixed_glass",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:godfather",
+          "icon": {
+            "item": "kaleidoscope_tavern:godfather"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:godfather",
+          "icon": {
+            "item": "kaleidoscope_tavern:godfather"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:godfather"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:godfather"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

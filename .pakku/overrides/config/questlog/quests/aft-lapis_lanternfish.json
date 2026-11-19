@@ -1,0 +1,83 @@
+{
+  "title": "Lapis Lanternfish",
+  "sort_order": 86,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Lapis Lanternfish§r, a small, blue mineral-like fish with a lively swimming pattern.\n\n§8§oA small pool can hold something worth noticing.§r",
+  "icon": {
+    "item": "tide:lapis_lanternfish"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:lapis_lanternfish",
+          "icon": {
+            "item": "tide:lapis_lanternfish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:lapis_lanternfish",
+          "icon": {
+            "item": "tide:lapis_lanternfish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:lapis_lanternfish"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:lapis_lanternfish",
+          "icon": {
+            "item": "tide:lapis_lanternfish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:lapis_lanternfish",
+          "icon": {
+            "item": "tide:lapis_lanternfish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:lapis_lanternfish"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lapis_lanternfish"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

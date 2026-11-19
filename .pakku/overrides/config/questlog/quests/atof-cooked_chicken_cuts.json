@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Chicken Cuts",
+  "sort_order": 14,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Cooked Chicken Cuts§r, smaller pieces of cooked poultry that are easy to portion. They make a simple meal on their own or a useful part of a larger plate.\n\n§8§oSmall portions leave room for a little of everything.§r",
+  "icon": {
+    "item": "farmersdelight:cooked_chicken_cuts"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_chicken_cuts",
+          "icon": {
+            "item": "farmersdelight:cooked_chicken_cuts"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_chicken_cuts",
+          "icon": {
+            "item": "farmersdelight:cooked_chicken_cuts"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_chicken_cuts"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_chicken_cuts",
+          "icon": {
+            "item": "farmersdelight:cooked_chicken_cuts"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_chicken_cuts",
+          "icon": {
+            "item": "farmersdelight:cooked_chicken_cuts"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_chicken_cuts"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cooked_chicken_cuts"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Slice of Cake",
+  "sort_order": 20,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Slice of Cake§r, a portion cut from a larger cake. A single serving makes it easy to enjoy a little dessert.\n\n§8§oThere's no need for a special occasion to have a slice.§r",
+  "icon": {
+    "item": "farmersdelight:cake_slice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cake_slice",
+          "icon": {
+            "item": "farmersdelight:cake_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cake_slice",
+          "icon": {
+            "item": "farmersdelight:cake_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cake_slice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cake_slice",
+          "icon": {
+            "item": "farmersdelight:cake_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cake_slice",
+          "icon": {
+            "item": "farmersdelight:cake_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cake_slice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cake_slice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

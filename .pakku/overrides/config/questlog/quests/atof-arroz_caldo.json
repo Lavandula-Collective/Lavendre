@@ -1,0 +1,83 @@
+{
+  "title": "Arroz Caldo",
+  "sort_order": 109,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Arroz Caldo§r, a soft chicken-and-grain dish flavored with ginger and garlic. Its gentle texture makes it especially comforting to eat by the spoonful.\n\n§8§oA warm bowl and a quiet seat are a pleasant combination.§r",
+  "icon": {
+    "item": "ubesdelight:arroz_caldo"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:arroz_caldo",
+          "icon": {
+            "item": "ubesdelight:arroz_caldo"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:arroz_caldo",
+          "icon": {
+            "item": "ubesdelight:arroz_caldo"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:arroz_caldo"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:arroz_caldo",
+          "icon": {
+            "item": "ubesdelight:arroz_caldo"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:arroz_caldo",
+          "icon": {
+            "item": "ubesdelight:arroz_caldo"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:arroz_caldo"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:arroz_caldo"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

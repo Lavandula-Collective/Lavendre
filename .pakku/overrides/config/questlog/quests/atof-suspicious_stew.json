@@ -1,0 +1,83 @@
+{
+  "title": "Suspicious Stew",
+  "sort_order": 106,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Suspicious Stew§r. It looks much like an ordinary mushroom stew, though its name suggests there's something more to it.\n\n§8§oAn interesting bowl to find among the usual meals.§r",
+  "icon": {
+    "item": "minecraft:suspicious_stew"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:suspicious_stew",
+          "icon": {
+            "item": "minecraft:suspicious_stew"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:suspicious_stew",
+          "icon": {
+            "item": "minecraft:suspicious_stew"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:suspicious_stew"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:suspicious_stew",
+          "icon": {
+            "item": "minecraft:suspicious_stew"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:suspicious_stew",
+          "icon": {
+            "item": "minecraft:suspicious_stew"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:suspicious_stew"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:suspicious_stew"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

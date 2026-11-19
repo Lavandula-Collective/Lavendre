@@ -1,0 +1,83 @@
+{
+  "title": "Smoked Ham",
+  "sort_order": 20,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Smoked Ham§r. Smoking gives the ham a distinctive savory flavor that sets it apart from simply cooked pork.\n\n§8§oThe smoky aroma is part of the pleasure.§r",
+  "icon": {
+    "item": "farmersdelight:smoked_ham"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:smoked_ham",
+          "icon": {
+            "item": "farmersdelight:smoked_ham"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:smoked_ham",
+          "icon": {
+            "item": "farmersdelight:smoked_ham"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:smoked_ham"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:smoked_ham",
+          "icon": {
+            "item": "farmersdelight:smoked_ham"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:smoked_ham",
+          "icon": {
+            "item": "farmersdelight:smoked_ham"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:smoked_ham"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:smoked_ham"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Bowl of Stuffed Pumpkin",
+  "sort_order": 140,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §3Bowl of Stuffed Pumpkin§r, a smaller serving of the filled pumpkin dish. It's a comfortable portion of a generous harvest meal.\n\n§8§oA warm helping is just as welcome in a small bowl.§r",
+  "icon": {
+    "item": "farmersdelight:stuffed_pumpkin"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:stuffed_pumpkin",
+          "icon": {
+            "item": "farmersdelight:stuffed_pumpkin"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:stuffed_pumpkin",
+          "icon": {
+            "item": "farmersdelight:stuffed_pumpkin"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:stuffed_pumpkin"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:stuffed_pumpkin",
+          "icon": {
+            "item": "farmersdelight:stuffed_pumpkin"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:stuffed_pumpkin",
+          "icon": {
+            "item": "farmersdelight:stuffed_pumpkin"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:stuffed_pumpkin"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:stuffed_pumpkin"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 200
+}

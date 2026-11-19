@@ -1,0 +1,83 @@
+{
+  "title": "Strawberry Cupcake",
+  "sort_order": 60,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Strawberry Cupcake§r, a small cake with a familiar fruit flavor. Its individual size makes serving simple.\n\n§8§oOne little cake, with no need to cut a slice.§r",
+  "icon": {
+    "item": "bakery:strawberry_cupcake"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:strawberry_cupcake",
+          "icon": {
+            "item": "bakery:strawberry_cupcake"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:strawberry_cupcake",
+          "icon": {
+            "item": "bakery:strawberry_cupcake"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:strawberry_cupcake"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:strawberry_cupcake",
+          "icon": {
+            "item": "bakery:strawberry_cupcake"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:strawberry_cupcake",
+          "icon": {
+            "item": "bakery:strawberry_cupcake"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:strawberry_cupcake"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:strawberry_cupcake"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

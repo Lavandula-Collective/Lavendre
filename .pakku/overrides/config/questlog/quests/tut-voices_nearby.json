@@ -1,0 +1,37 @@
+{
+  "title": "Voices Nearby",
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "When playing on a server with voice chat enabled, press §3V§r to open the voice menu. Choose the microphone and speakers you want to use, and check your input before talking with others.\n\nNearby players can hear you through proximity voice chat. Its settings let you choose voice activation or push-to-talk; if you choose push-to-talk, assign a key for it. Speaking is optional, and ordinary text chat remains available.\n\n§8§oA familiar voice can make a shared world feel more like home.§r",
+  "icon": {
+    "item": "minecraft:note_block"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-voices_nearby",
+      "name": "Read this tip",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:note_block"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "right_panel_width": 240,
+  "panel_height": 250,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "sort_order": 9
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Red Square Pot",
+  "sort_order": 156,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Red Square Pot§r, a pottery pot with straight sides and a square shape. The red finish adds a warm touch of color.\n\n§8§oA change of shape adds variety to a row of pots.§r",
+  "icon": {
+    "item": "lilis_pottery:red_square_pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:red_square_pot",
+          "icon": {
+            "item": "lilis_pottery:red_square_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:red_square_pot",
+          "icon": {
+            "item": "lilis_pottery:red_square_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:red_square_pot"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_firing",
+      "icon": {
+        "item": "lilis_pottery:kiln"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:red_square_pot",
+          "icon": {
+            "item": "lilis_pottery:red_square_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:red_square_pot",
+          "icon": {
+            "item": "lilis_pottery:red_square_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:red_square_pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "lilis_pottery:red_square_pot"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

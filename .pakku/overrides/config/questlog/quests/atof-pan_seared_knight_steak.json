@@ -1,0 +1,83 @@
+{
+  "title": "Pan-Seared Knight Steak",
+  "sort_order": 228,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Pan-Seared Knight Steak§r, a pan-prepared beef dish made with sweet berries. The fruit gives this hearty steak an unusual accompaniment.\n\n§8§oA substantial supper on an ordinary plate.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:pan_seared_knight_steak",
+          "icon": {
+            "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:pan_seared_knight_steak",
+          "icon": {
+            "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:pan_seared_knight_steak",
+          "icon": {
+            "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:pan_seared_knight_steak",
+          "icon": {
+            "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:pan_seared_knight_steak"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Quiche Slice",
+  "sort_order": 97,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §3Quiche Slice§r, a portion of the larger egg-filled pastry. The cut leaves the soft filling and its crust easy to see.\n\n§8§oA small slice is a good excuse to take a break.§r",
+  "icon": {
+    "item": "brewinandchewin:quiche_slice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:quiche_slice",
+          "icon": {
+            "item": "brewinandchewin:quiche_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:quiche_slice",
+          "icon": {
+            "item": "brewinandchewin:quiche_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:quiche_slice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:quiche_slice",
+          "icon": {
+            "item": "brewinandchewin:quiche_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:quiche_slice",
+          "icon": {
+            "item": "brewinandchewin:quiche_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:quiche_slice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:quiche_slice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Squid Ink Pasta",
+  "sort_order": 135,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Squid Ink Pasta§r, a pasta dish distinguished by its dark color. Squid ink gives the familiar strands a striking appearance.\n\n§8§oAn unusual-looking plate can still make a comforting supper.§r",
+  "icon": {
+    "item": "farmersdelight:squid_ink_pasta"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:squid_ink_pasta",
+          "icon": {
+            "item": "farmersdelight:squid_ink_pasta"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:squid_ink_pasta",
+          "icon": {
+            "item": "farmersdelight:squid_ink_pasta"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:squid_ink_pasta"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:squid_ink_pasta",
+          "icon": {
+            "item": "farmersdelight:squid_ink_pasta"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:squid_ink_pasta",
+          "icon": {
+            "item": "farmersdelight:squid_ink_pasta"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:squid_ink_pasta"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:squid_ink_pasta"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

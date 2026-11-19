@@ -1,0 +1,83 @@
+{
+  "title": "Milk Coffee",
+  "sort_order": 122,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Milk Coffee§r, softening a familiar brew with milk. The addition makes a mellow change from a plain cup of coffee.\n\n§8§oA warm cup is welcome on an early morning.§r",
+  "icon": {
+    "item": "herbalbrews:milk_coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:milk_coffee",
+          "icon": {
+            "item": "herbalbrews:milk_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:milk_coffee",
+          "icon": {
+            "item": "herbalbrews:milk_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:milk_coffee"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-the_smell_of_coffee",
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:milk_coffee",
+          "icon": {
+            "item": "herbalbrews:milk_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:milk_coffee",
+          "icon": {
+            "item": "herbalbrews:milk_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:milk_coffee"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "herbalbrews:milk_coffee"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

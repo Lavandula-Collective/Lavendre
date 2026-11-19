@@ -1,0 +1,83 @@
+{
+  "title": "Beer",
+  "sort_order": 23,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Beer§r, a fermented grain drink. Wheat gives this familiar brew a different base from the kitchen's fruit drinks.\n\n§8§oA shared table and an easy conversation suit a simple brew.§r",
+  "icon": {
+    "item": "brewinandchewin:beer"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:beer",
+          "icon": {
+            "item": "brewinandchewin:beer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:beer",
+          "icon": {
+            "item": "brewinandchewin:beer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:beer"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_brewing",
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:beer",
+          "icon": {
+            "item": "brewinandchewin:beer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:beer",
+          "icon": {
+            "item": "brewinandchewin:beer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:beer"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:beer"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Ice Grape",
+  "sort_order": 33,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Ice Grape§r, a distinctive variety of grape.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:ice_grape"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:ice_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:ice_grape"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:ice_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:ice_grape"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:ice_grape"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:ice_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:ice_grape"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:ice_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:ice_grape"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:ice_grape"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:ice_grape"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

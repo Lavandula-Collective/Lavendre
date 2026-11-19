@@ -1,0 +1,57 @@
+{
+  "title": "A Glider for the Hills",
+  "sort_order": 5,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Prepare a §3Glider§r for outings over uneven country. Choose a clear place to try it and leave yourself room to land. This milestone asks for the glider; where you take it is up to you.\n\n§8§oA good landing place is worth noticing before you leave.§r",
+  "description_completed": "You've prepared a §3Glider§r for another way across the landscape.\n\n§8§oA good landing place is worth noticing before you leave.§r",
+  "icon": {
+    "item": "reliable_gliders:glider"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-beyond_the_gate",
+      "icon": {
+        "item": "backpacked:backpack"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "reliable_gliders:glider",
+          "icon": {
+            "item": "reliable_gliders:glider"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "reliable_gliders:glider",
+          "icon": {
+            "item": "reliable_gliders:glider"
+          }
+        }
+      ],
+      "icon": {
+        "item": "reliable_gliders:glider"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

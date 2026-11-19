@@ -1,0 +1,50 @@
+{
+  "title": "Let Them Cook Now!",
+  "sort_order": 3,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Now that your kitchen is taking shape, it's time to put your cooking skills to the test. Gather the ingredients for §3Steak and Potatoes§r and prepare a hearty meal using your Cooking Pot.\n\nA proper dish takes more effort than simply roasting food over a fire, but the results are well worth it.\n\n§8§oA little patience can turn an ordinary meal into something worth remembering.§r",
+  "description_completed": "You've prepared your first proper meal, a hearty serving of §3Steak and Potatoes§r. What began as a few simple ingredients has become something far more satisfying.\n\n§8§oA good meal has a way of making even an unfamiliar place feel like home.§r",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-a_pot_of_potsibilities",
+      "icon": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "farmersdelight:steak_and_potatoes",
+      "icon": "farmersdelight:steak_and_potatoes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:steak_and_potatoes",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:kitchenware_racks"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 220
+}

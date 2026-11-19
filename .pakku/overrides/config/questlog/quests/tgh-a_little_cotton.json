@@ -1,0 +1,86 @@
+{
+  "title": "A Little Cotton",
+  "sort_order": 9,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Not every harvest is for supper. Grow or gather §3Cotton§r and collect a boll. Its fiber has uses beyond the kitchen, making a cotton patch a useful addition to the farm.\n\n§8§oThere is room in the field for more than food.§r",
+  "description_completed": "You've gathered §3Cotton§r from a different kind of crop.\n\n§8§oThere is room in the field for more than food.§r",
+  "icon": {
+    "item": "rusticdelight:cotton_boll"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:cotton_seeds",
+          "icon": {
+            "item": "rusticdelight:cotton_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_cotton",
+          "icon": {
+            "item": "rusticdelight:wild_cotton"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:cotton_boll",
+          "icon": {
+            "item": "rusticdelight:cotton_boll"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:cotton_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:cotton_boll",
+          "icon": {
+            "item": "rusticdelight:cotton_boll"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:cotton_boll",
+          "icon": {
+            "item": "rusticdelight:cotton_boll"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:cotton_boll"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

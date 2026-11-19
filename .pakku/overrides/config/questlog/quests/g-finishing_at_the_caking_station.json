@@ -1,0 +1,44 @@
+{
+  "title": "The Caking Station",
+  "sort_order": 27,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Caking Station§r is for assembling and finishing baked treats. Bring the prepared components called for by its recipes, such as baked sheets or shells, along with their fillings and toppings.\n\nSome preparation happens at the Crafting Bowl and baking stove first. Check the finished treat's recipe to see which components to make.\n\n§8§oThe filling is often the part everyone has been waiting for.§r",
+  "icon": {
+    "item": "bakery:baker_station"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "bakery:baker_station",
+      "icon": {
+        "item": "bakery:baker_station"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "bakery:baker_station",
+      "icon": {
+        "item": "bakery:baker_station"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 250
+}

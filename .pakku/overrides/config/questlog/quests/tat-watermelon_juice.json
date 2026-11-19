@@ -1,0 +1,83 @@
+{
+  "title": "Watermelon Juice",
+  "sort_order": 85,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Watermelon Juice§r, a sweet fruit drink made from melon. It's a simple, refreshing change from the tavern's many brews.\n\n§8§oA cool glass is welcome on a warm afternoon.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:watermelon_juice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:watermelon_juice",
+          "icon": {
+            "item": "kaleidoscope_tavern:watermelon_juice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:watermelon_juice",
+          "icon": {
+            "item": "kaleidoscope_tavern:watermelon_juice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:watermelon_juice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_glass_from_the_harvest",
+      "icon": {
+        "item": "farmersdelight:melon_juice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:watermelon_juice",
+          "icon": {
+            "item": "kaleidoscope_tavern:watermelon_juice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:watermelon_juice",
+          "icon": {
+            "item": "kaleidoscope_tavern:watermelon_juice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:watermelon_juice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:watermelon_juice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

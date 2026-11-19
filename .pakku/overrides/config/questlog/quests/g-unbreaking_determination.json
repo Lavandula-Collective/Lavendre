@@ -1,0 +1,44 @@
+{
+  "title": "Unbreaking Determination",
+  "sort_order": 7,
+  "chapter": "main",
+  "translatable": true,
+  "description": "Some enchantments are not meant to make an item stronger, but to make its strength endure.\n\nUnbreaking grows beyond its familiar limits. Each level greatly extends an item's durability, until §3Unbreaking V§r makes it immune to ordinary wear.\n\n§8§oPerhaps some knowledge is better learned through patience than found in a book.",
+  "icon": {
+    "item": "minecraft:netherite_pickaxe"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:enchanted_book",
+      "icon": {
+        "item": "minecraft:enchanted_book"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:enchanted_book",
+      "icon": {
+        "item": "minecraft:enchanted_book"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 210
+}

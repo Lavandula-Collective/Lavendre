@@ -1,0 +1,83 @@
+{
+  "title": "Stuffed Potato",
+  "sort_order": 99,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §3Stuffed Potato§r, a humble vegetable made more substantial with a filling. It's a simple way to turn a potato into a meal.\n\n§8§oComfortable food for an ordinary evening.§r",
+  "icon": {
+    "item": "farmersdelight:stuffed_potato"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:stuffed_potato",
+          "icon": {
+            "item": "farmersdelight:stuffed_potato"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:stuffed_potato",
+          "icon": {
+            "item": "farmersdelight:stuffed_potato"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:stuffed_potato"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:stuffed_potato",
+          "icon": {
+            "item": "farmersdelight:stuffed_potato"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:stuffed_potato",
+          "icon": {
+            "item": "farmersdelight:stuffed_potato"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:stuffed_potato"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:stuffed_potato"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

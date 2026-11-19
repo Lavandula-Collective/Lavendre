@@ -1,0 +1,83 @@
+{
+  "title": "Dark Coffee",
+  "sort_order": 115,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Dark Coffee§r, a plain coffee with a full, roasted flavor. It makes a straightforward choice among the kitchen's sweeter drinks.\n\n§8§oA warm cup is a good reason to take a short rest.§r",
+  "icon": {
+    "item": "rusticdelight:dark_coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:dark_coffee",
+          "icon": {
+            "item": "rusticdelight:dark_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:dark_coffee",
+          "icon": {
+            "item": "rusticdelight:dark_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:dark_coffee"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-the_smell_of_coffee",
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:dark_coffee",
+          "icon": {
+            "item": "rusticdelight:dark_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:dark_coffee",
+          "icon": {
+            "item": "rusticdelight:dark_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:dark_coffee"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:dark_coffee"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Wild Coffee",
+  "sort_order": 89,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Wild Coffee§r, a wild plant found beyond the planted rows.\n\n§8§oThere is room in the garden for another small discovery.§r",
+  "icon": {
+    "item": "rusticdelight:wild_coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_coffee",
+          "icon": {
+            "item": "rusticdelight:wild_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:wild_coffee",
+          "icon": {
+            "item": "rusticdelight:wild_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:wild_coffee"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_coffee",
+          "icon": {
+            "item": "rusticdelight:wild_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:wild_coffee",
+          "icon": {
+            "item": "rusticdelight:wild_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:wild_coffee"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:wild_coffee"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

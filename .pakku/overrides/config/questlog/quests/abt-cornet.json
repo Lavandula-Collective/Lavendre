@@ -1,0 +1,83 @@
+{
+  "title": "Stuffed Cornet",
+  "sort_order": 64,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Stuffed Cornet§r, a shaped pastry with a filling tucked inside. The small cone makes a treat that's easy to serve on its own.\n\n§8§oA little pastry for a quiet moment at the table.§r",
+  "icon": {
+    "item": "bakery:cornet"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cornet",
+          "icon": {
+            "item": "bakery:cornet"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cornet",
+          "icon": {
+            "item": "bakery:cornet"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:cornet"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cornet",
+          "icon": {
+            "item": "bakery:cornet"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cornet",
+          "icon": {
+            "item": "bakery:cornet"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:cornet"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:cornet"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

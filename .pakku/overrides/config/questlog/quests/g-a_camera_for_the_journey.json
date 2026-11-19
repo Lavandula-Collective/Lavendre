@@ -1,0 +1,44 @@
+{
+  "title": "A Camera for the Journey",
+  "sort_order": 41,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Camera§r keeps photographs of the places and people you meet. Use it while §3sneaking§r to open its configuration and load a film roll. Film has a limited number of frames, so keep a spare roll for a long outing.\n\nAfter taking photographs, follow the film's developing instructions. A Lightroom can then print the developed frames.\n\n§8§oAn ordinary afternoon can be worth keeping.§r",
+  "icon": {
+    "item": "exposure:camera"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:stat",
+      "stat": "exposure:film_frames_exposed",
+      "icon": {
+        "item": "exposure:camera"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "exposure:film_frames_exposed",
+      "icon": {
+        "item": "exposure:camera"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 200
+}

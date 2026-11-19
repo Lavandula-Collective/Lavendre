@@ -1,0 +1,44 @@
+{
+  "title": "Mixing with a Shaker",
+  "sort_order": 34,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Shaker§r makes cocktails from brewed drinks and additional ingredients. Check the cocktail recipe for the base, additions, and serving glass it requires.\n\nThe drink used for shaking must have reached at least §3Fine§r quality, and there must be at least §3three drinks§r available. A little patience at the Brewing Barrel comes before mixing.\n\n§8§oA few good bottles leave plenty of choices for guests.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:shaker"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_tavern:shaker",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_tavern:shaker",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 210
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Take a Sit",
+  "sort_order": 12,
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "There is always time to rest after a long journey. Press §3X§r to sit down and take a moment to rest wherever you are.\n\nThe keybind can be changed at any time through Minecraft's §3Key Binds§r settings.",
+  "icon": {
+    "item": "handcrafted:birch_chair"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": true,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-take_a_sit",
+      "icon": {
+        "item": "handcrafted:birch_chair"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 5
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 200
+}

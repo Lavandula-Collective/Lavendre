@@ -1,0 +1,48 @@
+{
+  "title": "Eternal Might",
+  "sort_order": 11,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've received §3Eternal Might§r from the §3Eternal Monolith§r. Aria's strength carries a responsibility in the surviving stories: those able to stand firm had others depending on them.\n\n§8§oThe warriors who knelt at the Eternal Monolith were remembered for the people waiting behind them. Aria's strength could hold a road or defend the stores gathered from her fields, but it did not choose a worthy purpose for its bearer. That decision remained with the person who rose to carry it. The older tales linger on the weight of this duty, placing the warrior beside the grower and the hunter, all responsible for something another household needed.§r\n\n§8§oAnother account gives Aria's strength to someone with no weapon in hand. A crossing had fallen while people were still upon it, and one bearer of her blessing held the broken stone long enough for the others to reach the bank. No enemy was defeated there. The story was kept beside the warriors' accounts because the burden was the same: to remain standing while another life depended on it. Aria's name was carried home by those who had crossed, as well as the one who had borne the weight.§r\n\n§8§o“I have felt the weight of water rise against a shore. You will feel a smaller weight, and it may ask everything of you. Remember the faces beyond it. When the burden can finally be set down, I would know that someone was given room to pass.”\n— Attributed to Aria§r",
+  "icon": {
+    "item": "minecraft:iron_sword"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:effect_added",
+      "effect": "ancient_remnants:warrior_wrath",
+      "icon": {
+        "item": "minecraft:iron_sword"
+      },
+      "name": "Receive Eternal Might",
+      "translatable": false
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the blessing's account",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:iron_sword"
+      },
+      "quest": "questlog:lnm-eternal_might"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

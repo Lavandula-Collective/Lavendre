@@ -1,0 +1,83 @@
+{
+  "title": "Cave Eel",
+  "sort_order": 78,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Cave Eel§r, a slender eel suited to narrow spaces among rocks.\n\n§8§oA small pool can hold something worth noticing.§r",
+  "icon": {
+    "item": "tide:cave_eel"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:cave_eel",
+          "icon": {
+            "item": "tide:cave_eel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:cave_eel",
+          "icon": {
+            "item": "tide:cave_eel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:cave_eel"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:cave_eel",
+          "icon": {
+            "item": "tide:cave_eel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:cave_eel",
+          "icon": {
+            "item": "tide:cave_eel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:cave_eel"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:cave_eel"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

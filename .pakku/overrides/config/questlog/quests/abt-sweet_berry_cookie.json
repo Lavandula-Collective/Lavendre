@@ -1,0 +1,83 @@
+{
+  "title": "Sweet Berry Cookie",
+  "sort_order": 54,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Sweet Berry Cookie§r, adding fruit to a familiar small bake. Sweet berries give the cookie a change from plain chocolate.\n\n§8§oSomething sweet for a short afternoon break.§r",
+  "icon": {
+    "item": "farmersdelight:sweet_berry_cookie"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:sweet_berry_cookie",
+          "icon": {
+            "item": "farmersdelight:sweet_berry_cookie"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:sweet_berry_cookie",
+          "icon": {
+            "item": "farmersdelight:sweet_berry_cookie"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:sweet_berry_cookie"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:sweet_berry_cookie",
+          "icon": {
+            "item": "farmersdelight:sweet_berry_cookie"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:sweet_berry_cookie",
+          "icon": {
+            "item": "farmersdelight:sweet_berry_cookie"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:sweet_berry_cookie"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:sweet_berry_cookie"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

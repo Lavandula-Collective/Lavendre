@@ -1,0 +1,83 @@
+{
+  "title": "Lavender Tea",
+  "sort_order": 97,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Lavender Tea§r, a floral infusion with a familiar garden scent. Lavender gives this drink a distinctive place among the teas you've found.\n\n§8§oA pleasant drink for an evening spent quietly at home.§r",
+  "icon": {
+    "item": "herbalbrews:lavender_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:lavender_tea",
+          "icon": {
+            "item": "herbalbrews:lavender_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:lavender_tea",
+          "icon": {
+            "item": "herbalbrews:lavender_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:lavender_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:lavender_tea",
+          "icon": {
+            "item": "herbalbrews:lavender_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:lavender_tea",
+          "icon": {
+            "item": "herbalbrews:lavender_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:lavender_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "herbalbrews:lavender_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

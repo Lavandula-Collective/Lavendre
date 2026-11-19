@@ -1,0 +1,37 @@
+{
+  "title": "A Few Recipes to Keep",
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "Keep useful items close at hand in the recipe browser. Hover over an item and press §3F§r to add it to your §3Favorites§r; use the same shortcut to remove it when you are finished.\n\nFavorites appear beside the browsing area, making a small list for a building project, a meal, or supplies for the next trip. Press §3Ctrl + F§r to focus the search bar when you want to look something up. These are inventory-menu shortcuts.\n\n§8§oA short list is easier to carry in mind.§r",
+  "icon": {
+    "item": "minecraft:paper"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-a_few_recipes_to_keep",
+      "name": "Read this tip",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:paper"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "right_panel_width": 240,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "sort_order": 3
+}

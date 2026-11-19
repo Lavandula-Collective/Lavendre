@@ -1,0 +1,83 @@
+{
+  "title": "Bread",
+  "sort_order": 9,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered §3Bread§r, a plain loaf made from a familiar grain. It's a simple staple that fits beside almost any meal.\n\n§8§oFresh bread is a good reason to pause in the kitchen.§r",
+  "icon": {
+    "item": "minecraft:bread"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:bread",
+          "icon": {
+            "item": "minecraft:bread"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:bread",
+          "icon": {
+            "item": "minecraft:bread"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:bread"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:bread",
+          "icon": {
+            "item": "minecraft:bread"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:bread",
+          "icon": {
+            "item": "minecraft:bread"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:bread"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bread"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

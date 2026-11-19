@@ -1,0 +1,83 @@
+{
+  "title": "Blue Garden Pot",
+  "sort_order": 182,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Blue Garden Pot§r, a pottery vessel with a simple garden-pot design. The blue finish adds a cool touch of color.\n\n§8§oA few pots make a garden corner look cared for.§r",
+  "icon": {
+    "item": "lilis_pottery:blue_garden_pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:blue_garden_pot",
+          "icon": {
+            "item": "lilis_pottery:blue_garden_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:blue_garden_pot",
+          "icon": {
+            "item": "lilis_pottery:blue_garden_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:blue_garden_pot"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_firing",
+      "icon": {
+        "item": "lilis_pottery:kiln"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:blue_garden_pot",
+          "icon": {
+            "item": "lilis_pottery:blue_garden_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:blue_garden_pot",
+          "icon": {
+            "item": "lilis_pottery:blue_garden_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:blue_garden_pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "lilis_pottery:blue_garden_pot"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

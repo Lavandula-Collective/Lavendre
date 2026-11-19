@@ -1,0 +1,83 @@
+{
+  "title": "Stir-fried Pork with Peppers on Rice",
+  "sort_order": 192,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Stir-fried Pork with Peppers on Rice§r, serving the pork and peppers over plain rice. It's a straightforward way to turn the stir-fry into a full meal.\n\n§8§oA little rice makes room for the rest of supper.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl",
+          "icon": {
+            "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 200
+}

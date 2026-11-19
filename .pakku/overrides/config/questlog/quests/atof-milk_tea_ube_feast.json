@@ -1,0 +1,83 @@
+{
+  "title": "Bowl of Ube Milk Tea",
+  "sort_order": 80,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Bowl of Ube Milk Tea§r, a generous serving of milk tea made with ube. It brings a distinctive variation to a familiar creamy drink.\n\n§8§oSomething sweet to set out while everyone talks.§r",
+  "icon": {
+    "item": "ubesdelight:milk_tea_ube_feast"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:milk_tea_ube_feast",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube_feast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:milk_tea_ube_feast",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube_feast"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:milk_tea_ube_feast"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:milk_tea_ube_feast",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube_feast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:milk_tea_ube_feast",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube_feast"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:milk_tea_ube_feast"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:milk_tea_ube_feast"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

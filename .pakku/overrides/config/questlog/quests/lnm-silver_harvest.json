@@ -1,0 +1,48 @@
+{
+  "title": "Silver Harvest",
+  "sort_order": 15,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've received §3Silver Harvest§r from the §3Harvest Moon Monument§r. Its blessing recalls the forest settlements that counted their seasons beneath Aria's Eternal Moon.\n\n§8§oWhen the forest people raised their harvest monument, they remembered the years in which a little had needed to last. Aria's blessing helped them tend soil and livestock while making better use of what they gathered. Grain was saved for sowing, young animals were kept for the years ahead, and a portion remained for a visitor at the door. The monument carried those practices through seasons when the moon was less generous, preserving the care that had made its bounty useful.§r\n\n§8§oOne harvest account follows a family carrying seed away from a field they could no longer tend. They planted beside unfamiliar water, using the same careful portions their elders had taught them to save. When the crop took root, Aria's name was spoken there for the first time. The blessing had traveled in the grain and in the knowledge of how to keep it. Generations later, the new settlement still left a little seed untouched after every harvest, remembering the journey that had made its first field possible.§r\n\n§8§o“Take what you must carry, and leave enough to begin again. I have watched fields become forests and unfamiliar shores become home. When the first green rises beside your new doorway, you may wonder whether my blessing followed you. Remember who kept the seed through the journey.”\n— Attributed to Aria§r",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:effect_added",
+      "effect": "ancient_remnants:bountiful_harvest",
+      "icon": {
+        "item": "minecraft:wheat"
+      },
+      "name": "Receive Silver Harvest",
+      "translatable": false
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the blessing's account",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:wheat"
+      },
+      "quest": "questlog:lnm-silver_harvest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

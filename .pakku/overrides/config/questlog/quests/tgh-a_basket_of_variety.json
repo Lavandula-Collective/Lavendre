@@ -1,0 +1,200 @@
+{
+  "title": "A Basket of Variety",
+  "sort_order": 23,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Gather a varied supply: §3four grains, four leafy vegetables, four roots or bulbs, and four fruits§r, choosing one crop from each group. Variety is useful to the kitchen without turning the farm into a checklist of every seed.\n\n§8§oDifferent rows give the kitchen more to work with.§r",
+  "description_completed": "You've gathered a varied supply for the pantry.\n\n§8§oDifferent rows give the kitchen more to work with.§r",
+  "icon": {
+    "item": "farmersdelight:cabbage"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:wheat",
+          "required_amount": 4,
+          "icon": {
+            "item": "minecraft:wheat"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:oat",
+          "required_amount": 4,
+          "icon": {
+            "item": "farm_and_charm:oat"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:barley",
+          "required_amount": 4,
+          "icon": {
+            "item": "farm_and_charm:barley"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:corn",
+          "required_amount": 4,
+          "icon": {
+            "item": "farm_and_charm:corn"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "required_amount": 4,
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage",
+          "required_amount": 4,
+          "icon": {
+            "item": "farmersdelight:cabbage"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:lettuce",
+          "required_amount": 4,
+          "icon": {
+            "item": "farm_and_charm:lettuce"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cabbage"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:carrot",
+          "required_amount": 4,
+          "icon": {
+            "item": "minecraft:carrot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:potato",
+          "required_amount": 4,
+          "icon": {
+            "item": "minecraft:potato"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:onion",
+          "required_amount": 4,
+          "icon": {
+            "item": "farmersdelight:onion"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ube",
+          "required_amount": 4,
+          "icon": {
+            "item": "ubesdelight:ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ginger",
+          "required_amount": 4,
+          "icon": {
+            "item": "ubesdelight:ginger"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:carrot"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:strawberry",
+          "required_amount": 4,
+          "icon": {
+            "item": "farm_and_charm:strawberry"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:tomato",
+          "required_amount": 4,
+          "icon": {
+            "item": "farmersdelight:tomato"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:grape",
+          "required_amount": 4,
+          "icon": {
+            "item": "kaleidoscope_tavern:grape"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:sweet_berries",
+          "required_amount": 4,
+          "icon": {
+            "item": "minecraft:sweet_berries"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:strawberry"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_meal",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 240
+}

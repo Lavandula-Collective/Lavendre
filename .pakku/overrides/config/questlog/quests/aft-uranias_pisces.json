@@ -1,0 +1,89 @@
+{
+  "title": "Urania's Pisces",
+  "sort_order": 76,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Urania's Pisces§r, an unusual fish counted among the ocean's more elusive discoveries.\n\n§8§oThere is always something worth noticing along the shore.§r",
+  "icon": {
+    "item": "tide:uranias_pisces"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:uranias_pisces",
+          "icon": {
+            "item": "tide:uranias_pisces"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:uranias_pisces",
+          "icon": {
+            "item": "tide:uranias_pisces"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:uranias_pisces"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:uranias_pisces",
+          "icon": {
+            "item": "tide:uranias_pisces"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:uranias_pisces",
+          "icon": {
+            "item": "tide:uranias_pisces"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:uranias_pisces"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 6
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 16
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

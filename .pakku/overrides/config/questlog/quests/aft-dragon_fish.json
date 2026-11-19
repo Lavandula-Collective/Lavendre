@@ -1,0 +1,91 @@
+{
+  "title": "Dragon Fish",
+  "sort_order": 28,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Dragon Fish§r, a large, dragon-like fish from the End's void fishing grounds. A particularly rare find for your fishing collection.\n\n§8§oA remarkable catch to bring home from the End.§r",
+  "icon": {
+    "item": "tide:dragon_fish"
+  },
+  "completed_sound": "minecraft:ui.toast.challenge_complete",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:dragon_fish",
+          "icon": {
+            "item": "tide:dragon_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:dragon_fish",
+          "icon": {
+            "item": "tide:dragon_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:dragon_fish"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:dragon_fish",
+          "icon": {
+            "item": "tide:dragon_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:dragon_fish",
+          "icon": {
+            "item": "tide:dragon_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:dragon_fish"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 35,
+      "levels": true,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 32
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 210
+}

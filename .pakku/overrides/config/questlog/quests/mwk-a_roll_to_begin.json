@@ -1,0 +1,71 @@
+{
+  "title": "A Roll to Begin",
+  "sort_order": 2,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "Prepare a roll of §3Black and White Film§r or §3Color Film§r. Load it into your camera; the roll has a limited number of frames, so it is useful to have another ready for a longer trip.\n\n§8§oThere is no hurry to fill every frame.§r",
+  "description_completed": "You've prepared a roll of film for the camera.\n\n§8§oThere is no hurry to fill every frame.§r",
+  "icon": {
+    "item": "exposure:black_and_white_film"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-camera_in_hand",
+      "icon": {
+        "item": "exposure:camera"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:black_and_white_film",
+          "icon": {
+            "item": "exposure:black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:black_and_white_film",
+          "icon": {
+            "item": "exposure:black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:color_film",
+          "icon": {
+            "item": "exposure:color_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:color_film",
+          "icon": {
+            "item": "exposure:color_film"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:black_and_white_film"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

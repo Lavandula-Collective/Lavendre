@@ -1,0 +1,197 @@
+{
+  "title": "Room on the Counter",
+  "sort_order": 10,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Place or use a §3Counter§r. Arrange the kitchen around the stations you actually use, with room for its cupboards and displays.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §3Counter§r for the kitchen.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "icon": {
+    "item": "handcrafted:oak_counter"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:acacia_counter",
+          "icon": {
+            "item": "handcrafted:acacia_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:acacia_counter",
+          "icon": {
+            "item": "handcrafted:acacia_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:bamboo_counter",
+          "icon": {
+            "item": "handcrafted:bamboo_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:bamboo_counter",
+          "icon": {
+            "item": "handcrafted:bamboo_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:birch_counter",
+          "icon": {
+            "item": "handcrafted:birch_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:birch_counter",
+          "icon": {
+            "item": "handcrafted:birch_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:cherry_counter",
+          "icon": {
+            "item": "handcrafted:cherry_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:cherry_counter",
+          "icon": {
+            "item": "handcrafted:cherry_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:crimson_counter",
+          "icon": {
+            "item": "handcrafted:crimson_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:crimson_counter",
+          "icon": {
+            "item": "handcrafted:crimson_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:dark_oak_counter",
+          "icon": {
+            "item": "handcrafted:dark_oak_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:dark_oak_counter",
+          "icon": {
+            "item": "handcrafted:dark_oak_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:jungle_counter",
+          "icon": {
+            "item": "handcrafted:jungle_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:jungle_counter",
+          "icon": {
+            "item": "handcrafted:jungle_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:mangrove_counter",
+          "icon": {
+            "item": "handcrafted:mangrove_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:mangrove_counter",
+          "icon": {
+            "item": "handcrafted:mangrove_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:oak_counter",
+          "icon": {
+            "item": "handcrafted:oak_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:oak_counter",
+          "icon": {
+            "item": "handcrafted:oak_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:spruce_counter",
+          "icon": {
+            "item": "handcrafted:spruce_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:spruce_counter",
+          "icon": {
+            "item": "handcrafted:spruce_counter"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:warped_counter",
+          "icon": {
+            "item": "handcrafted:warped_counter"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:warped_counter",
+          "icon": {
+            "item": "handcrafted:warped_counter"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_counter"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 240
+}

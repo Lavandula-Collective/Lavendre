@@ -1,0 +1,154 @@
+{
+  "title": "Something Creamy",
+  "sort_order": 22,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Ube and condensed milk offer more than one kind of treat. Prepare §3Ube Milk Tea, Halo Halo, or Leche Flan§r using its own recipe. These drinks and desserts use different ingredients and do not all need the baking mat.\n\n§8§oA little sweetness suits a slow afternoon.§r",
+  "description_completed": "You've prepared a creamy drink or dessert for the table.\n\n§8§oA little sweetness suits a slow afternoon.§r",
+  "icon": {
+    "item": "ubesdelight:milk_tea_ube"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ube",
+          "icon": {
+            "item": "ubesdelight:ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:condensed_milk_bottle",
+          "icon": {
+            "item": "ubesdelight:condensed_milk_bottle"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:ube"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:milk_tea_ube",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:milk_tea_ube",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:halo_halo",
+          "icon": {
+            "item": "ubesdelight:halo_halo"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:halo_halo",
+          "icon": {
+            "item": "ubesdelight:halo_halo"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leche_flan",
+          "icon": {
+            "item": "ubesdelight:leche_flan"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leche_flan",
+          "icon": {
+            "item": "ubesdelight:leche_flan"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leche_flan_feast",
+          "icon": {
+            "item": "ubesdelight:leche_flan_feast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leche_flan_feast",
+          "icon": {
+            "item": "ubesdelight:leche_flan_feast"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:milk_tea_ube_feast",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube_feast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:milk_tea_ube_feast",
+          "icon": {
+            "item": "ubesdelight:milk_tea_ube_feast"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:halo_halo_feast",
+          "icon": {
+            "item": "ubesdelight:halo_halo_feast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:halo_halo_feast",
+          "icon": {
+            "item": "ubesdelight:halo_halo_feast"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:milk_tea_ube"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:sugar",
+      "count": 3
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

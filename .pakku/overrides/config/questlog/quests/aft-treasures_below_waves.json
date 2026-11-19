@@ -1,0 +1,48 @@
+{
+  "title": "Treasures Below Waves",
+  "sort_order": 10,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "Not everything beneath the water is alive. Cast your line and see if you can reel in and open a §6Wooden Crate§r. You never know what someone might have lost to the depths.\n\n§8§oSome forgotten belongings have a way of finding their way back to shore.§r",
+  "icon": {
+    "item": "tide:wooden_crate"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "name": "Fish and open a Wooden Crate",
+      "translatable": true,
+      "icon": "tide:wooden_crate",
+      "block": "tide:wooden_crate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 50
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 2
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:apple_bobber"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 260
+}

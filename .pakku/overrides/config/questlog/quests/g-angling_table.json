@@ -1,0 +1,44 @@
+{
+  "title": "Angling Table",
+  "sort_order": 11,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Angling Table§r is an essential workstation for any aspiring angler. Here, you can craft specialized fishing equipment and useful instruments to make the most of your time by the water. From tools that help you understand fishing conditions to equipment that reveals what lies beneath the surface, each offers a different way to improve your fishing experience.\n\n§8§oA well-prepared angler knows that there's more to fishing than the rod alone.§r",
+  "icon": {
+    "item": "tide:angling_table"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "tide:angling_table",
+      "icon": {
+        "item": "tide:angling_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "tide:angling_table",
+      "icon": {
+        "item": "tide:angling_table"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 240
+}

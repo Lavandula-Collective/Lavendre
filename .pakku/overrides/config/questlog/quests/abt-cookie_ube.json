@@ -1,0 +1,83 @@
+{
+  "title": "Ube Cookie",
+  "sort_order": 53,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've obtained an §3Ube Cookie§r, a small sweet flavored with ube. It brings a different ingredient to a familiar cookie shape.\n\n§8§oA little variety in the cookie tin is always welcome.§r",
+  "icon": {
+    "item": "ubesdelight:cookie_ube"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:cookie_ube",
+          "icon": {
+            "item": "ubesdelight:cookie_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:cookie_ube",
+          "icon": {
+            "item": "ubesdelight:cookie_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:cookie_ube"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-a_place_for_dough",
+      "icon": {
+        "item": "ubesdelight:baking_mat_bamboo"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:cookie_ube",
+          "icon": {
+            "item": "ubesdelight:cookie_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:cookie_ube",
+          "icon": {
+            "item": "ubesdelight:cookie_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:cookie_ube"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:cookie_ube"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

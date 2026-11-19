@@ -1,0 +1,83 @@
+{
+  "title": "Frost Lamb Chop",
+  "sort_order": 233,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've found a §3Frost Lamb Chop§r, a lamb dish prepared with blue ice. It's one of the less conventional combinations you've come across.\n\n§8§oNot the usual ingredients for a hot supper.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:frost_lamb_chop"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:frost_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:frost_lamb_chop"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:frost_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:frost_lamb_chop"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:frost_lamb_chop"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:frost_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:frost_lamb_chop"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:frost_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:frost_lamb_chop"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:frost_lamb_chop"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:frost_lamb_chop"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

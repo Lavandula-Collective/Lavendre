@@ -1,0 +1,89 @@
+{
+  "title": "Manta Ray",
+  "sort_order": 69,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Manta Ray§r, a wide-finned creature from warmer seas.\n\n§8§oA quiet moment between casts is part of the pleasure.§r",
+  "icon": {
+    "item": "tide:manta_ray"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:manta_ray",
+          "icon": {
+            "item": "tide:manta_ray"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:manta_ray",
+          "icon": {
+            "item": "tide:manta_ray"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:manta_ray"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:manta_ray",
+          "icon": {
+            "item": "tide:manta_ray"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:manta_ray",
+          "icon": {
+            "item": "tide:manta_ray"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:manta_ray"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

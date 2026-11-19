@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Catfish",
+  "sort_order": 44,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cooked Catfish§r, a freshwater fish prepared for the table. It's another way to enjoy the variety of a fishing catch.\n\n§8§oA quiet day by the water can lead to a good meal.§r",
+  "icon": {
+    "item": "naturalist:cooked_catfish"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_catfish",
+          "icon": {
+            "item": "naturalist:cooked_catfish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_catfish",
+          "icon": {
+            "item": "naturalist:cooked_catfish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_catfish"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_catfish",
+          "icon": {
+            "item": "naturalist:cooked_catfish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_catfish",
+          "icon": {
+            "item": "naturalist:cooked_catfish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_catfish"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "naturalist:cooked_catfish"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

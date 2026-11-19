@@ -1,0 +1,54 @@
+{
+  "title": "A Lasting Craft",
+  "sort_order": 5,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "hide_when_completed": true,
+  "description": "Take your craftsmanship further by upgrading your §dCrystal Fishing Rod§r into a §bDiamond Fishing Rod§r, made with one of the world's most enduring materials.\n\n§8§oSome things are worth the effort to perfect, and your fishing craft is no exception.§r",
+  "icon": {
+    "item": "tide:diamond_fishing_rod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_clearer_view",
+      "icon": {
+        "item": "tide:crystal_fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "icon": "tide:diamond_fishing_rod",
+      "item": "tide:diamond_fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 20,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:diamond_bobber"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 210,
+  "right_panel_width": 240
+}

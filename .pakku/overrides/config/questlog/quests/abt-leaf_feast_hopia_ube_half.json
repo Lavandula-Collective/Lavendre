@@ -1,0 +1,83 @@
+{
+  "title": "Hopia Ube Half Leaf Feast",
+  "sort_order": 84,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Hopia Ube Half Leaf Feast§r, a smaller leaf-lined serving of ube pastries. It's a comfortable amount for a quieter meal.\n\n§8§oA few pastries can make an ordinary afternoon feel pleasant.§r",
+  "icon": {
+    "item": "ubesdelight:leaf_feast_hopia_ube_half"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_hopia_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_hopia_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube_half"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:leaf_feast_hopia_ube_half"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-a_leaf_for_the_table",
+      "icon": {
+        "item": "ubesdelight:leaf_feast"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_hopia_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_hopia_ube_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_hopia_ube_half"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:leaf_feast_hopia_ube_half"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:leaf_feast_hopia_ube_half"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Dongpo Pork",
+  "sort_order": 222,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Dongpo Pork§r, a rich pork dish served in substantial pieces. It makes a hearty change from a plain porkchop.\n\n§8§oA generous dish is best enjoyed without rushing.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:dongpo_pork"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:dongpo_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:dongpo_pork"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:dongpo_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:dongpo_pork"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:dongpo_pork"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:dongpo_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:dongpo_pork"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:dongpo_pork",
+          "icon": {
+            "item": "kaleidoscope_cookery:dongpo_pork"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:dongpo_pork"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:dongpo_pork"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

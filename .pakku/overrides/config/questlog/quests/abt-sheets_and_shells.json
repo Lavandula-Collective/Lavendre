@@ -1,0 +1,76 @@
+{
+  "title": "Sheets and Shells",
+  "sort_order": 3,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "Some bakes begin with a separate component. Bake a §3Sponge Sheet or Cornet Shell§r in the Stove: cake dough and sugar make a sheet, while sweet dough and sugar make shells. They are prepared pieces for later recipes, not complete filled desserts.\n\n§8§oA few prepared pieces make the next recipe easier.§r",
+  "description_completed": "You've prepared a §3Sponge Sheet or Cornet Shell§r for another bake.\n\n§8§oA few prepared pieces make the next recipe easier.§r",
+  "icon": {
+    "item": "bakery:sponge_sheet"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-a_first_batch",
+      "icon": {
+        "item": "bakery:bread"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:sponge_sheet",
+          "icon": {
+            "item": "bakery:sponge_sheet"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:sponge_sheet",
+          "icon": {
+            "item": "bakery:sponge_sheet"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cornet_shell",
+          "icon": {
+            "item": "bakery:cornet_shell"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cornet_shell",
+          "icon": {
+            "item": "bakery:cornet_shell"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:sponge_sheet"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:sugar",
+      "count": 3
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 240
+}

@@ -1,0 +1,39 @@
+{
+  "title": "A Catch Worth Keeping",
+  "sort_order": 16,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "Some catches deserve more than a place in your inventory. Craft a §3Fish Display§r to give your favorite finds a place to be admired.\n\n§8§oNot every prized catch is meant to be eaten.§r",
+  "icon": {
+    "item": "tide:fish_display"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_bountiful_haul_2",
+      "icon": {
+        "item": "minecraft:salmon"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "tide:fish_display",
+      "icon": {
+        "item": "tide:fish_display"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 50
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 190
+}

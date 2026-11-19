@@ -1,0 +1,46 @@
+{
+  "title": "Mending by Hand",
+  "sort_order": 8,
+  "chapter": "main",
+  "translatable": true,
+  "include_in_main": false,
+  "description": "Tools and armor need not be discarded when wear begins to show. Damaged equipment can be repaired using the material it was made from, restoring its durability without the need for experience.\n\nBring the right material together with the damaged item to restore it. Wooden tools can be repaired with wood, iron equipment with iron, and so on.\n\n§8§oA little material is often enough to give a well-used tool another life.",
+  "icon": {
+    "item": "minecraft:anvil"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:interact_with_anvil",
+      "retroactive": false,
+      "icon": {
+        "item": "minecraft:anvil"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:interact_with_anvil",
+      "retroactive": false,
+      "icon": {
+        "item": "minecraft:anvil"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 200
+}

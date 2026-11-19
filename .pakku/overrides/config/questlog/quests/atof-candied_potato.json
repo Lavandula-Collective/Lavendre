@@ -1,0 +1,83 @@
+{
+  "title": "Candied Potatoes",
+  "sort_order": 239,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Candied Potatoes§r, giving a familiar root vegetable a sweet coating. It's a different way to enjoy an ingredient more often served with supper.\n\n§8§oEven a plain potato can make a pleasant little treat.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:candied_potato"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_potato",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_potato"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:candied_potato",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_potato"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:candied_potato"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_potato",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_potato"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:candied_potato",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_potato"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:candied_potato"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:candied_potato"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

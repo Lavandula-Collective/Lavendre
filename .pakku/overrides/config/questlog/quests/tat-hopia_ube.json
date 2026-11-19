@@ -1,0 +1,83 @@
+{
+  "title": "Hopia Ube",
+  "sort_order": 224,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Hopia Ube§r, a small pastry with an ube filling. The filling gives the bake a sweet center inside its crust.\n\n§8§oA neatly filled pastry is a welcoming thing to offer.§r",
+  "icon": {
+    "item": "ubesdelight:hopia_ube"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:hopia_ube",
+          "icon": {
+            "item": "ubesdelight:hopia_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:hopia_ube",
+          "icon": {
+            "item": "ubesdelight:hopia_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:hopia_ube"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-soft_dough_and_fillings",
+      "icon": {
+        "item": "ubesdelight:pandesal"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:hopia_ube",
+          "icon": {
+            "item": "ubesdelight:hopia_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:hopia_ube",
+          "icon": {
+            "item": "ubesdelight:hopia_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:hopia_ube"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:hopia_ube"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

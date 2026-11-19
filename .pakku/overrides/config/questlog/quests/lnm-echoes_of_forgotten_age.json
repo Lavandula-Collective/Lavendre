@@ -1,0 +1,43 @@
+{
+  "title": "Echoes of a Forgotten Age",
+  "sort_order": 2,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "Fragments of an ancient study, preserving scattered accounts and observations of the Three Lunar Sisters.\n\nTheir origins, influence, and eventual fate remain shrouded in mystery. Though incomplete, these scraps may hold pieces of a much larger truth. Seek out more fragments and piece together the knowledge left behind.\n\n§8§oThere is still much to uncover about the sisters and the age they once belonged to.",
+  "icon": {
+    "item": "ancient_remnants:research_scrap"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_complete": false,
+  "requirements": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "ancient_remnants:research_scrap",
+      "icon": {
+        "item": "ancient_remnants:research_scrap"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "ancient_remnants:research_scrap",
+      "icon": {
+        "item": "ancient_remnants:research_scrap"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle",
+      "levels": true
+    }
+  ],
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false
+}

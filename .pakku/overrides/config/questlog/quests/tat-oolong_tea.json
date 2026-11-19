@@ -1,0 +1,83 @@
+{
+  "title": "Oolong Tea",
+  "sort_order": 99,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Oolong Tea§r, another leaf tea among the drinks you've found. It brings a different preparation to a familiar daily habit.\n\n§8§oThere's time to let the conversation continue over tea.§r",
+  "icon": {
+    "item": "herbalbrews:oolong_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:oolong_tea",
+          "icon": {
+            "item": "herbalbrews:oolong_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:oolong_tea",
+          "icon": {
+            "item": "herbalbrews:oolong_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:oolong_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:oolong_tea",
+          "icon": {
+            "item": "herbalbrews:oolong_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:oolong_tea",
+          "icon": {
+            "item": "herbalbrews:oolong_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:oolong_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "herbalbrews:oolong_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

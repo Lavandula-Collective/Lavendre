@@ -1,0 +1,89 @@
+{
+  "title": "Warped Guppy",
+  "sort_order": 113,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Warped Guppy§r, a fish with a distinctive fungal covering.\n\n§8§oThere is plenty to notice before the next cast.§r",
+  "icon": {
+    "item": "tide:warped_guppy"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:warped_guppy",
+          "icon": {
+            "item": "tide:warped_guppy"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:warped_guppy",
+          "icon": {
+            "item": "tide:warped_guppy"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:warped_guppy"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:warped_guppy",
+          "icon": {
+            "item": "tide:warped_guppy"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:warped_guppy",
+          "icon": {
+            "item": "tide:warped_guppy"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:warped_guppy"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

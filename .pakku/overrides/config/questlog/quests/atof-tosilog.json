@@ -1,0 +1,83 @@
+{
+  "title": "Tosilog",
+  "sort_order": 101,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Tosilog§r, a plate of tocino, garlic rice, and egg. The three parts make a satisfying meal together.\n\n§8§oBreakfast is worth taking a little time over.§r",
+  "icon": {
+    "item": "ubesdelight:tosilog"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:tosilog",
+          "icon": {
+            "item": "ubesdelight:tosilog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:tosilog",
+          "icon": {
+            "item": "ubesdelight:tosilog"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:tosilog"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:tosilog",
+          "icon": {
+            "item": "ubesdelight:tosilog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:tosilog",
+          "icon": {
+            "item": "ubesdelight:tosilog"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:tosilog"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:tosilog"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Pandesal Half Leaf Feast",
+  "sort_order": 78,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Pandesal Half Leaf Feast§r, a smaller spread of familiar bread rolls. The plain leaf presentation keeps the meal simple.\n\n§8§oA little bread is always welcome at the table.§r",
+  "icon": {
+    "item": "ubesdelight:leaf_feast_pandesal_half"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_pandesal_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_pandesal_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_half"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:leaf_feast_pandesal_half"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-a_leaf_for_the_table",
+      "icon": {
+        "item": "ubesdelight:leaf_feast"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_pandesal_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_half"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_pandesal_half",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_pandesal_half"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:leaf_feast_pandesal_half"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:leaf_feast_pandesal_half"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 200
+}

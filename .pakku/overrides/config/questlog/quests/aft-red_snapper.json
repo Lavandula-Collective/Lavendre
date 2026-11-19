@@ -1,0 +1,83 @@
+{
+  "title": "Red Snapper",
+  "sort_order": 59,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Red Snapper§r, a coastal fish with a familiar red coloring.\n\n§8§oA good catch makes a day by the sea feel well spent.§r",
+  "icon": {
+    "item": "tide:red_snapper"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:red_snapper",
+          "icon": {
+            "item": "tide:red_snapper"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:red_snapper",
+          "icon": {
+            "item": "tide:red_snapper"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:red_snapper"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:red_snapper",
+          "icon": {
+            "item": "tide:red_snapper"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:red_snapper",
+          "icon": {
+            "item": "tide:red_snapper"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:red_snapper"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:red_snapper"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

@@ -1,0 +1,69 @@
+{
+  "title": "A Place for Roasting",
+  "sort_order": 7,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "A §3Roaster§r offers another way to prepare a meal. Set one up and look through its recipes when you want a change from the cooking pot.\n\n§8§oA warm roast is worth taking a little time over.§r",
+  "description_completed": "You've made room for a §3Roaster§r in the kitchen.\n\n§8§oA warm roast is worth taking a little time over.§r",
+  "icon": {
+    "item": "farm_and_charm:roaster"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-let_them_cook_now",
+      "icon": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:roaster",
+          "icon": {
+            "item": "farm_and_charm:roaster"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:roaster",
+          "icon": {
+            "item": "farm_and_charm:roaster"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:roaster",
+          "icon": {
+            "item": "farm_and_charm:roaster"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:roaster"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 210
+}

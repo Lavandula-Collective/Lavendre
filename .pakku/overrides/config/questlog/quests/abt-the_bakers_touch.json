@@ -1,0 +1,74 @@
+{
+  "title": "The Baker's Touch",
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "A place to bake is a good beginning. Set up a §3Stove§r with an oven for breads and other baking recipes. Dough preparation comes next; the Caking Station can wait until you are ready to assemble more elaborate bakes.\n\n§8§oFresh bread is a good reason to spend a little time in the kitchen.§r",
+  "description_completed": "You've set up a §3Stove§r for baking. There is room to begin with a simple loaf before moving on to cakes and pastries.\n\n§8§oFresh bread is a good reason to spend a little time in the kitchen.§r",
+  "icon": {
+    "item": "farm_and_charm:stove"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:stove",
+          "icon": {
+            "item": "farm_and_charm:stove"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:stove",
+          "icon": {
+            "item": "farm_and_charm:stove"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:stove",
+          "icon": {
+            "item": "farm_and_charm:stove"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:sugar",
+      "count": 6
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:wheat",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "sort_order": 0,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 210
+}

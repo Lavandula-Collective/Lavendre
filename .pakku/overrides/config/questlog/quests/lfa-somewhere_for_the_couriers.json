@@ -1,0 +1,202 @@
+{
+  "title": "Somewhere for the Couriers",
+  "sort_order": 390,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Prepare a §3Pigeonhole§r near your mail setup. Any wood variant counts. Pigeons also need a safe place around the Mailbox; keep their supplies and surroundings in mind.\n\n§8§oA courier benefits from a comfortable stop too.§r",
+  "description_completed": "You've prepared a §3Pigeonhole§r for your mail setup.\n\n§8§oA courier benefits from a comfortable stop too.§r",
+  "icon": {
+    "item": "envelope:oak_pigeonhole"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-a_mailbox_at_home",
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:acacia_pigeonhole",
+          "icon": {
+            "item": "envelope:acacia_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:acacia_pigeonhole",
+          "icon": {
+            "item": "envelope:acacia_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:bamboo_pigeonhole",
+          "icon": {
+            "item": "envelope:bamboo_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:bamboo_pigeonhole",
+          "icon": {
+            "item": "envelope:bamboo_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:birch_pigeonhole",
+          "icon": {
+            "item": "envelope:birch_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:birch_pigeonhole",
+          "icon": {
+            "item": "envelope:birch_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:cherry_pigeonhole",
+          "icon": {
+            "item": "envelope:cherry_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:cherry_pigeonhole",
+          "icon": {
+            "item": "envelope:cherry_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:crimson_pigeonhole",
+          "icon": {
+            "item": "envelope:crimson_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:crimson_pigeonhole",
+          "icon": {
+            "item": "envelope:crimson_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:dark_oak_pigeonhole",
+          "icon": {
+            "item": "envelope:dark_oak_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:dark_oak_pigeonhole",
+          "icon": {
+            "item": "envelope:dark_oak_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:jungle_pigeonhole",
+          "icon": {
+            "item": "envelope:jungle_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:jungle_pigeonhole",
+          "icon": {
+            "item": "envelope:jungle_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:mangrove_pigeonhole",
+          "icon": {
+            "item": "envelope:mangrove_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:mangrove_pigeonhole",
+          "icon": {
+            "item": "envelope:mangrove_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:oak_pigeonhole",
+          "icon": {
+            "item": "envelope:oak_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:oak_pigeonhole",
+          "icon": {
+            "item": "envelope:oak_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:spruce_pigeonhole",
+          "icon": {
+            "item": "envelope:spruce_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:spruce_pigeonhole",
+          "icon": {
+            "item": "envelope:spruce_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:warped_pigeonhole",
+          "icon": {
+            "item": "envelope:warped_pigeonhole"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:warped_pigeonhole",
+          "icon": {
+            "item": "envelope:warped_pigeonhole"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:acacia_pigeonhole"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:wheat_seeds",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

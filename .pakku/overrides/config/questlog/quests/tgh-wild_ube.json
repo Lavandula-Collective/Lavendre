@@ -1,0 +1,83 @@
+{
+  "title": "Wild Ube",
+  "sort_order": 102,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Wild Ube§r, a wild plant found beyond the planted rows.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "icon": {
+    "item": "ubesdelight:wild_ube"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:wild_ube",
+          "icon": {
+            "item": "ubesdelight:wild_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:wild_ube",
+          "icon": {
+            "item": "ubesdelight:wild_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:wild_ube"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:wild_ube",
+          "icon": {
+            "item": "ubesdelight:wild_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:wild_ube",
+          "icon": {
+            "item": "ubesdelight:wild_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:wild_ube"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:wild_ube"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

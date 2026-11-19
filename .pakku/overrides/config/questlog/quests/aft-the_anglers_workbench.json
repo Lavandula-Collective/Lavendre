@@ -1,0 +1,40 @@
+{
+  "title": "The Angler's Workbench",
+  "sort_order": 13,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "A good angler needs more than a fishing rod. Craft an §3Angling Table§r to prepare specialized fishing equipment and make the most of your time by the water.\n\n§8§oEvery seasoned angler has a place where their craft begins.§r",
+  "icon": {
+    "item": "tide:angling_table"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "tide:angling_table",
+      "icon": {
+        "item": "tide:angling_table"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 50
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 200
+}

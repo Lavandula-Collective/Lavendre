@@ -1,0 +1,83 @@
+{
+  "title": "Kelp Roll",
+  "sort_order": 70,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Kelp Roll§r, with kelp wrapped around its filling. The outer layer keeps the roll together for serving.\n\n§8§oSimple ingredients can take a little practice to roll neatly.§r",
+  "icon": {
+    "item": "farmersdelight:kelp_roll"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:kelp_roll",
+          "icon": {
+            "item": "farmersdelight:kelp_roll"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:kelp_roll",
+          "icon": {
+            "item": "farmersdelight:kelp_roll"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:kelp_roll"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:kelp_roll",
+          "icon": {
+            "item": "farmersdelight:kelp_roll"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:kelp_roll",
+          "icon": {
+            "item": "farmersdelight:kelp_roll"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:kelp_roll"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:kelp_roll"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

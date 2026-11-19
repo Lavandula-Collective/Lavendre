@@ -1,0 +1,90 @@
+{
+  "title": "A Place for Dough",
+  "sort_order": 6,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "Finding ube opens another side of baking. Set out a §3Bamboo Baking Mat§r and use a rolling pin with its recipes. It provides a place to prepare filled pastries, rolls, and other small treats.\n\n§8§oA small space on the counter can be enough to begin.§r",
+  "description_completed": "You've set out a §3Bamboo Baking Mat§r, ready for a little work with dough.\n\n§8§oA small space on the counter can be enough to begin.§r",
+  "icon": {
+    "item": "ubesdelight:baking_mat_bamboo"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ube",
+          "icon": {
+            "item": "ubesdelight:ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:wild_ube",
+          "icon": {
+            "item": "ubesdelight:wild_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:ube"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:baking_mat_bamboo",
+          "icon": {
+            "item": "ubesdelight:baking_mat_bamboo"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:baking_mat_bamboo",
+          "icon": {
+            "item": "ubesdelight:baking_mat_bamboo"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "ubesdelight:baking_mat_bamboo",
+          "icon": {
+            "item": "ubesdelight:baking_mat_bamboo"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:baking_mat_bamboo"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:rolling_pin"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 210
+}

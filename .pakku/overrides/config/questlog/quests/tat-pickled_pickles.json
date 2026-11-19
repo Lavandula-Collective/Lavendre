@@ -1,0 +1,83 @@
+{
+  "title": "Pickled Pickles",
+  "sort_order": 130,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Pickled Pickles§r, a preserved preparation made with sea pickles. It's a different choice from the kitchen's sweeter jars.\n\n§8§oA small savory addition can make lunch feel more varied.§r",
+  "icon": {
+    "item": "brewinandchewin:pickled_pickles"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pickled_pickles",
+          "icon": {
+            "item": "brewinandchewin:pickled_pickles"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pickled_pickles",
+          "icon": {
+            "item": "brewinandchewin:pickled_pickles"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pickled_pickles"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_pickling",
+      "icon": {
+        "item": "brewinandchewin:pickled_pickles"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pickled_pickles",
+          "icon": {
+            "item": "brewinandchewin:pickled_pickles"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pickled_pickles",
+          "icon": {
+            "item": "brewinandchewin:pickled_pickles"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pickled_pickles"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:pickled_pickles"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

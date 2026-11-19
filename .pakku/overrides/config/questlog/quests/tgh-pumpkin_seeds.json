@@ -1,0 +1,83 @@
+{
+  "title": "Pumpkin Seeds",
+  "sort_order": 124,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Pumpkin Seeds§r, planting material for another part of the garden.\n\n§8§oA little variety makes a field worth tending.§r",
+  "icon": {
+    "item": "minecraft:pumpkin_seeds"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:pumpkin_seeds",
+          "icon": {
+            "item": "minecraft:pumpkin_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:pumpkin_seeds",
+          "icon": {
+            "item": "minecraft:pumpkin_seeds"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:pumpkin_seeds"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:pumpkin_seeds",
+          "icon": {
+            "item": "minecraft:pumpkin_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:pumpkin_seeds",
+          "icon": {
+            "item": "minecraft:pumpkin_seeds"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:pumpkin_seeds"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:pumpkin_seeds"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

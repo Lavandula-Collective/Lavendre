@@ -1,0 +1,67 @@
+{
+  "title": "Fish Finder",
+  "sort_order": 21,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "Knowing where to cast your line can make all the difference. Craft a §3Fish Finder§r to help locate fish beneath the water and make the most of every fishing trip.\n\n§8§oSometimes, the best catches begin with knowing where to look.§r",
+  "icon": {
+    "item": "tide:fish_finder"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-weather_radio",
+      "icon": {
+        "item": "tide:weather_radio"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-lunar_calendar",
+      "icon": {
+        "item": "tide:lunar_calendar"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-climate_gauge",
+      "icon": {
+        "item": "tide:climate_gauge"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-depth_meter",
+      "icon": {
+        "item": "tide:depth_meter"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "tide:fish_finder",
+      "icon": {
+        "item": "tide:fish_finder"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 10,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 2
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 210
+}

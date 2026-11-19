@@ -1,0 +1,84 @@
+{
+  "title": "Enchanted Golden Apple",
+  "sort_order": 27,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Enchanted Golden Apple§r, a rare find rather than something grown in an ordinary field.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "icon": {
+    "item": "minecraft:enchanted_golden_apple"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:enchanted_golden_apple",
+          "icon": {
+            "item": "minecraft:enchanted_golden_apple"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:enchanted_golden_apple",
+          "icon": {
+            "item": "minecraft:enchanted_golden_apple"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:enchanted_golden_apple"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:enchanted_golden_apple",
+          "icon": {
+            "item": "minecraft:enchanted_golden_apple"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:enchanted_golden_apple",
+          "icon": {
+            "item": "minecraft:enchanted_golden_apple"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:enchanted_golden_apple"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_meal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

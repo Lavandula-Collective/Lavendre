@@ -1,0 +1,59 @@
+{
+  "title": "A Small Collection",
+  "sort_order": 8,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "Keep §3four Photographs§r in your inventory together. They might record a trip, a few friends, or the changes around your home. Any four prints count; choosing their subjects is up to you.\n\n§8§oA few prints are enough to start an album.§r",
+  "description_completed": "You've gathered four photographs for your collection.\n\n§8§oA few prints are enough to start an album.§r",
+  "icon": {
+    "item": "exposure:photograph"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-a_print_to_hold",
+      "icon": {
+        "item": "exposure:photograph"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:photograph",
+          "required_amount": 4,
+          "icon": {
+            "item": "exposure:photograph"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:photograph",
+          "required_amount": 4,
+          "icon": {
+            "item": "exposure:photograph"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:photograph"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

@@ -1,0 +1,140 @@
+{
+  "title": "The Smell of Coffee",
+  "sort_order": 9,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Coffee beans offer another kind of warm drink. Set up a §3Tea Kettle or Cooking Pot§r for the recipe you plan to use. Both have coffee preparations to explore; check the ingredients and station shown for the cup you want.\n\n§8§oA comfortable seat makes a coffee break even better.§r",
+  "description_completed": "Your §3Coffee§r preparation is ready. There are several ways to make a cup from the beans you've found.\n\n§8§oA comfortable seat makes a coffee break even better.§r",
+  "icon": {
+    "item": "herbalbrews:coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_coffee",
+          "icon": {
+            "item": "rusticdelight:wild_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:wild_coffee_plant",
+          "icon": {
+            "item": "herbalbrews:coffee"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:coffee_beans",
+          "icon": {
+            "item": "rusticdelight:coffee_beans"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:coffee_beans",
+          "icon": {
+            "item": "herbalbrews:coffee"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:golden_coffee_beans",
+          "icon": {
+            "item": "rusticdelight:golden_coffee_beans"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:roasted_coffee_beans",
+          "icon": {
+            "item": "rusticdelight:roasted_coffee_beans"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:wild_coffee"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:tea_kettle",
+          "icon": {
+            "item": "herbalbrews:tea_kettle"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:tea_kettle",
+          "icon": {
+            "item": "herbalbrews:tea_kettle"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "herbalbrews:tea_kettle",
+          "icon": {
+            "item": "herbalbrews:tea_kettle"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:glass_bottle",
+      "count": 3
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

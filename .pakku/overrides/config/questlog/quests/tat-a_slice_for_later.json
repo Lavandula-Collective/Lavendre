@@ -1,0 +1,71 @@
+{
+  "title": "A Slice for Later",
+  "sort_order": 15,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "A finished wheel is ready to share. Cut a §3Cheese Wheel§r with a knife on a cutting board to make smaller wedges.\n\n§8§oA little cheese goes nicely beside the bread.§r",
+  "description_completed": "You've portioned a §3Cheese Wheel§r into wedges, ready for a small snack or a larger meal.\n\n§8§oA little cheese goes nicely beside the bread.§r",
+  "icon": {
+    "item": "brewinandchewin:flaxen_cheese_wedge"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_wheel_of_your_own",
+      "icon": {
+        "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:flaxen_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wedge"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:flaxen_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wedge"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:scarlet_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:scarlet_cheese_wedge"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:scarlet_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:scarlet_cheese_wedge"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:flaxen_cheese_wedge"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

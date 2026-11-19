@@ -1,0 +1,42 @@
+{
+  "title": "Pigeons and Bats",
+  "sort_order": 394,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "For another delivery option, arrange for both a pigeon and a courier bat to deliver from the same Mailbox. Courier bats use Spider Eyes. This optional goal follows the corresponding delivery advancement.\n\n§8§oA useful route can have more than one courier.§r",
+  "description_completed": "Both a pigeon and a courier bat have delivered from the same Mailbox.\n\n§8§oA useful route can have more than one courier.§r",
+  "icon": {
+    "item": "envelope:mailbox"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-the_first_delivery",
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "envelope:adventure/pigeons_and_bats",
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

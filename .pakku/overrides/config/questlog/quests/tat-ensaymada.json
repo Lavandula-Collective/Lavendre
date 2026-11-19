@@ -1,0 +1,83 @@
+{
+  "title": "Ensaymada",
+  "sort_order": 221,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Ensaymada§r, a soft sweet bun. It's a simple bake to enjoy on its own alongside a warm drink.\n\n§8§oA quiet morning is a good time for a favorite bun.§r",
+  "icon": {
+    "item": "ubesdelight:ensaymada"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ensaymada",
+          "icon": {
+            "item": "ubesdelight:ensaymada"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:ensaymada",
+          "icon": {
+            "item": "ubesdelight:ensaymada"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:ensaymada"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-soft_dough_and_fillings",
+      "icon": {
+        "item": "ubesdelight:pandesal"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:ensaymada",
+          "icon": {
+            "item": "ubesdelight:ensaymada"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:ensaymada",
+          "icon": {
+            "item": "ubesdelight:ensaymada"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:ensaymada"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:ensaymada"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

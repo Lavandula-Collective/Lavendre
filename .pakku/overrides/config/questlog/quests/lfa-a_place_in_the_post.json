@@ -1,0 +1,99 @@
+{
+  "title": "A Place in the Post",
+  "sort_order": 381,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Letters and parcels give distant homes another way to stay in touch. Read this page to begin preparing an address, writing a letter, and arranging deliveries. Sending and trading goals can wait until you have a recipient.\n\n§8§oA short note is enough to begin.§r",
+  "description_completed": "You've opened a place for correspondence in your plans. Preparing the supplies is useful even before the first delivery.\n\n§8§oA short note is enough to begin.§r",
+  "icon": {
+    "item": "envelope:letter_and_quill"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:mailbox",
+          "icon": {
+            "item": "envelope:mailbox"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:mailbox",
+          "icon": {
+            "item": "envelope:mailbox"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:letter_and_quill",
+          "icon": {
+            "item": "envelope:letter_and_quill"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:letter_and_quill",
+          "icon": {
+            "item": "envelope:letter_and_quill"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:address_tag",
+          "icon": {
+            "item": "envelope:address_tag"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:address_tag",
+          "icon": {
+            "item": "envelope:address_tag"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:paper_box",
+          "icon": {
+            "item": "envelope:paper_box"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:paper_box",
+          "icon": {
+            "item": "envelope:paper_box"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "icon": {
+        "item": "envelope:letter_and_quill"
+      },
+      "quest": "questlog:lfa-a_place_in_the_post"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

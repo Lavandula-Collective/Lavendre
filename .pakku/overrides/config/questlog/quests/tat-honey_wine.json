@@ -1,0 +1,83 @@
+{
+  "title": "Honey Wine",
+  "sort_order": 49,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Honey Wine§r, bringing honeycomb together with golden-grape juice. Honey gives the familiar idea of a fruit brew a sweeter variation.\n\n§8§oA little sweetness suits a relaxed evening.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:honey_wine"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:honey_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:honey_wine"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:honey_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:honey_wine"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:honey_wine"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-from_vine_to_bottle",
+      "icon": {
+        "item": "kaleidoscope_tavern:barrel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:honey_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:honey_wine"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:honey_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:honey_wine"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:honey_wine"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:honey_wine"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

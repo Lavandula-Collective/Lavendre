@@ -1,0 +1,83 @@
+{
+  "title": "Beef Noodle",
+  "sort_order": 214,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You now have §3Beef Noodle§r, a hearty combination of meat and noodles. The beef gives the soft strands a rich, savory accompaniment.\n\n§8§oAn easy bowl to settle down with after a busy day.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:beef_noodle"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:beef_noodle",
+          "icon": {
+            "item": "kaleidoscope_cookery:beef_noodle"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:beef_noodle",
+          "icon": {
+            "item": "kaleidoscope_cookery:beef_noodle"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:beef_noodle"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:beef_noodle",
+          "icon": {
+            "item": "kaleidoscope_cookery:beef_noodle"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:beef_noodle",
+          "icon": {
+            "item": "kaleidoscope_cookery:beef_noodle"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:beef_noodle"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:beef_noodle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

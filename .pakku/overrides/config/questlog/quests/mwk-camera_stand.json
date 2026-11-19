@@ -1,0 +1,79 @@
+{
+  "title": "Camera Stand",
+  "sort_order": 9,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "You've obtained a §3Camera Stand§r, another way to arrange a camera when setting up a photograph.\n\n§8§oThere is time to choose a comfortable spot.§r",
+  "icon": {
+    "item": "exposure:camera_stand"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-camera_in_hand",
+      "icon": {
+        "item": "exposure:camera"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:camera_stand",
+          "icon": {
+            "item": "exposure:camera_stand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:camera_stand",
+          "icon": {
+            "item": "exposure:camera_stand"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:camera_stand"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:camera_stand",
+          "icon": {
+            "item": "exposure:camera_stand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:camera_stand",
+          "icon": {
+            "item": "exposure:camera_stand"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:camera_stand"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

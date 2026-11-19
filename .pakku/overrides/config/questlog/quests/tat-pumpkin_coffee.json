@@ -1,0 +1,83 @@
+{
+  "title": "Pumpkin Coffee",
+  "sort_order": 119,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Pumpkin Coffee§r, adding a pumpkin variation to the coffee you've found. It makes a different choice from a plain morning brew.\n\n§8§oA comfortable drink for a cool afternoon.§r",
+  "icon": {
+    "item": "rusticdelight:pumpkin_coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:pumpkin_coffee",
+          "icon": {
+            "item": "rusticdelight:pumpkin_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:pumpkin_coffee",
+          "icon": {
+            "item": "rusticdelight:pumpkin_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:pumpkin_coffee"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-the_smell_of_coffee",
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:pumpkin_coffee",
+          "icon": {
+            "item": "rusticdelight:pumpkin_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:pumpkin_coffee",
+          "icon": {
+            "item": "rusticdelight:pumpkin_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:pumpkin_coffee"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:pumpkin_coffee"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

@@ -1,0 +1,98 @@
+{
+  "title": "A Little Brewing",
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Grain and mushrooms are the beginnings of a simple brew. Set up a §3Keg§r to try fermenting. Beer begins with water, wheat, wheat seeds, and a brown mushroom; other drinks use their own ingredients and conditions.\n\n§8§oSome kitchen work is best left to take its time.§r",
+  "description_completed": "You've set up a §3Keg§r. A little time and the right ingredients can turn an ordinary harvest into something new.\n\n§8§oSome kitchen work is best left to take its time.§r",
+  "icon": {
+    "item": "brewinandchewin:keg"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:wheat",
+          "icon": {
+            "item": "minecraft:wheat"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:wheat_seeds",
+          "icon": {
+            "item": "minecraft:wheat_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:brown_mushroom",
+          "icon": {
+            "item": "minecraft:brown_mushroom"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:glass_bottle",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "sort_order": 0,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 210
+}

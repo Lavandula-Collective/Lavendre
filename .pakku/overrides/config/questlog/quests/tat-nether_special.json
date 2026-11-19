@@ -1,0 +1,83 @@
+{
+  "title": "Nether Special",
+  "sort_order": 74,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Nether Special§r, an unusually named cocktail made in the shaker. It's one of several mixtures served alongside the cellar's bottled drinks.\n\n§8§oA change from the usual order can be a small pleasure.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:nether_special"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:nether_special",
+          "icon": {
+            "item": "kaleidoscope_tavern:nether_special"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:nether_special",
+          "icon": {
+            "item": "kaleidoscope_tavern:nether_special"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:nether_special"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_well_mixed_glass",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:nether_special",
+          "icon": {
+            "item": "kaleidoscope_tavern:nether_special"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:nether_special",
+          "icon": {
+            "item": "kaleidoscope_tavern:nether_special"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:nether_special"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:nether_special"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

@@ -1,0 +1,359 @@
+{
+  "title": "Cog",
+  "sort_order": 12,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "You've obtained a §3Cog§r. A compact-looking vessel gives you a new choice for time on the water. Any wood variant counts toward this discovery.\n\n§8§oThere is time to plan the first voyage.§r",
+  "icon": {
+    "item": "smallships:oak_cog"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-down_at_the_dockyard",
+      "icon": {
+        "item": "smallships:dockyard"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_cog",
+          "icon": {
+            "item": "smallships:acacia_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_cog",
+          "icon": {
+            "item": "smallships:acacia_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_cog",
+          "icon": {
+            "item": "smallships:bamboo_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_cog",
+          "icon": {
+            "item": "smallships:bamboo_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_cog",
+          "icon": {
+            "item": "smallships:birch_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_cog",
+          "icon": {
+            "item": "smallships:birch_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_cog",
+          "icon": {
+            "item": "smallships:cherry_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_cog",
+          "icon": {
+            "item": "smallships:cherry_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_cog",
+          "icon": {
+            "item": "smallships:crimson_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_cog",
+          "icon": {
+            "item": "smallships:crimson_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_cog",
+          "icon": {
+            "item": "smallships:dark_oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_cog",
+          "icon": {
+            "item": "smallships:dark_oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_cog",
+          "icon": {
+            "item": "smallships:jungle_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_cog",
+          "icon": {
+            "item": "smallships:jungle_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_cog",
+          "icon": {
+            "item": "smallships:mangrove_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_cog",
+          "icon": {
+            "item": "smallships:mangrove_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_cog",
+          "icon": {
+            "item": "smallships:oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_cog",
+          "icon": {
+            "item": "smallships:oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_cog",
+          "icon": {
+            "item": "smallships:spruce_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_cog",
+          "icon": {
+            "item": "smallships:spruce_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_cog",
+          "icon": {
+            "item": "smallships:warped_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_cog",
+          "icon": {
+            "item": "smallships:warped_cog"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_cog"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_cog",
+          "icon": {
+            "item": "smallships:acacia_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_cog",
+          "icon": {
+            "item": "smallships:acacia_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_cog",
+          "icon": {
+            "item": "smallships:bamboo_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_cog",
+          "icon": {
+            "item": "smallships:bamboo_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_cog",
+          "icon": {
+            "item": "smallships:birch_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_cog",
+          "icon": {
+            "item": "smallships:birch_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_cog",
+          "icon": {
+            "item": "smallships:cherry_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_cog",
+          "icon": {
+            "item": "smallships:cherry_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_cog",
+          "icon": {
+            "item": "smallships:crimson_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_cog",
+          "icon": {
+            "item": "smallships:crimson_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_cog",
+          "icon": {
+            "item": "smallships:dark_oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_cog",
+          "icon": {
+            "item": "smallships:dark_oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_cog",
+          "icon": {
+            "item": "smallships:jungle_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_cog",
+          "icon": {
+            "item": "smallships:jungle_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_cog",
+          "icon": {
+            "item": "smallships:mangrove_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_cog",
+          "icon": {
+            "item": "smallships:mangrove_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_cog",
+          "icon": {
+            "item": "smallships:oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_cog",
+          "icon": {
+            "item": "smallships:oak_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_cog",
+          "icon": {
+            "item": "smallships:spruce_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_cog",
+          "icon": {
+            "item": "smallships:spruce_cog"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_cog",
+          "icon": {
+            "item": "smallships:warped_cog"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_cog",
+          "icon": {
+            "item": "smallships:warped_cog"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_cog"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 240
+}

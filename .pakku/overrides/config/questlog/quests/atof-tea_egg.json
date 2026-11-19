@@ -1,0 +1,83 @@
+{
+  "title": "Tea Egg",
+  "sort_order": 61,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Tea Egg§r, an egg prepared with tea. The tea gives a familiar ingredient a different aroma and flavor.\n\n§8§oA small change can be enough to make breakfast interesting.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:tea_egg"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:tea_egg",
+          "icon": {
+            "item": "kaleidoscope_cookery:tea_egg"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:tea_egg",
+          "icon": {
+            "item": "kaleidoscope_cookery:tea_egg"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:tea_egg"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:tea_egg",
+          "icon": {
+            "item": "kaleidoscope_cookery:tea_egg"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:tea_egg",
+          "icon": {
+            "item": "kaleidoscope_cookery:tea_egg"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:tea_egg"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:tea_egg"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

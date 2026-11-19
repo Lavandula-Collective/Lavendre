@@ -1,0 +1,83 @@
+{
+  "title": "Pitcher Pod",
+  "sort_order": 144,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Pitcher Pod§r, a planting pod for a distinctive large flower.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "icon": {
+    "item": "minecraft:pitcher_pod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:pitcher_pod",
+          "icon": {
+            "item": "minecraft:pitcher_pod"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:pitcher_pod",
+          "icon": {
+            "item": "minecraft:pitcher_pod"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:pitcher_pod"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:pitcher_pod",
+          "icon": {
+            "item": "minecraft:pitcher_pod"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:pitcher_pod",
+          "icon": {
+            "item": "minecraft:pitcher_pod"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:pitcher_pod"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:pitcher_pod"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

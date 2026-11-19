@@ -1,0 +1,44 @@
+{
+  "title": "The Skillet",
+  "sort_order": 15,
+  "chapter": "main",
+  "translatable": true,
+  "description": "Cooking with a §3Skillet§r is hands-on, with a §3Recipe Book§r available to help you choose what to prepare. Use the recipe as a guide while you tend the food over heat.\n\nThe Wok is also worked by hand, but has no built-in recipe book. Choose whichever pan suits the dish you have in mind.\n\n§8§oA small pan is often enough for a good supper.§r",
+  "icon": {
+    "item": "farmersdelight:skillet"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farmersdelight:skillet",
+      "icon": {
+        "item": "farmersdelight:skillet"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farmersdelight:skillet",
+      "icon": {
+        "item": "farmersdelight:skillet"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 210,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 210
+}

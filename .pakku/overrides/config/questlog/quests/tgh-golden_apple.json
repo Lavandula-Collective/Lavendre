@@ -1,0 +1,84 @@
+{
+  "title": "Golden Apple",
+  "sort_order": 26,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Golden Apple§r, an apple prepared with gold, rather than a separate crop.\n\n§8§oThere is room in the garden for another small discovery.§r",
+  "icon": {
+    "item": "minecraft:golden_apple"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:golden_apple",
+          "icon": {
+            "item": "minecraft:golden_apple"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:golden_apple",
+          "icon": {
+            "item": "minecraft:golden_apple"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:golden_apple"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:golden_apple",
+          "icon": {
+            "item": "minecraft:golden_apple"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:golden_apple",
+          "icon": {
+            "item": "minecraft:golden_apple"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:golden_apple"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_meal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

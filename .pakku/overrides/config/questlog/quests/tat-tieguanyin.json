@@ -1,0 +1,83 @@
+{
+  "title": "Tieguanyin",
+  "sort_order": 104,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Tieguanyin§r, a brewed leaf tea. It's a simple drink to take a little time over.\n\n§8§oA good tea needs very little ceremony.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:tieguanyin"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:tieguanyin",
+          "icon": {
+            "item": "kaleidoscope_cookery:tieguanyin"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:tieguanyin",
+          "icon": {
+            "item": "kaleidoscope_cookery:tieguanyin"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:tieguanyin"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:tieguanyin",
+          "icon": {
+            "item": "kaleidoscope_cookery:tieguanyin"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:tieguanyin",
+          "icon": {
+            "item": "kaleidoscope_cookery:tieguanyin"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:tieguanyin"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:tieguanyin"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

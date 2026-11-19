@@ -1,0 +1,53 @@
+{
+  "title": "A Bountiful Haul: II",
+  "sort_order": 8,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "A good haul is never quite enough for a dedicated angler. Continue fishing and bring in an even greater catch.\n\n§8§oThere is always another catch waiting beneath the surface.§r",
+  "icon": {
+    "item": "minecraft:salmon"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_bountiful_haul_1",
+      "icon": {
+        "item": "minecraft:cod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:fish_caught",
+      "retroactive": false,
+      "name": "Catch any 20 fish",
+      "translatable": true,
+      "icon": "minecraft:salmon",
+      "required_amount": 20
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "icon": "minecraft:experience_bottle",
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bait",
+      "count": 16
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 210
+}

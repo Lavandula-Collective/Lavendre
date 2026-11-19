@@ -1,0 +1,7 @@
+{
+  "name": "The Gentle Harvest",
+  "order": 2,
+  "icon": {
+    "item": "minecraft:wheat"
+  }
+}

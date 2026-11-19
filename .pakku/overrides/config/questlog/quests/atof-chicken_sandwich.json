@@ -1,0 +1,83 @@
+{
+  "title": "Chicken Sandwich",
+  "sort_order": 86,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Chicken Sandwich§r, a familiar poultry filling served in bread. It's a straightforward lunch that's easy to carry.\n\n§8§oA packed lunch is something to look forward to on a long walk.§r",
+  "icon": {
+    "item": "farmersdelight:chicken_sandwich"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:chicken_sandwich",
+          "icon": {
+            "item": "farmersdelight:chicken_sandwich"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:chicken_sandwich",
+          "icon": {
+            "item": "farmersdelight:chicken_sandwich"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:chicken_sandwich"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:chicken_sandwich",
+          "icon": {
+            "item": "farmersdelight:chicken_sandwich"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:chicken_sandwich",
+          "icon": {
+            "item": "farmersdelight:chicken_sandwich"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:chicken_sandwich"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:chicken_sandwich"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

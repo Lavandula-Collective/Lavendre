@@ -1,0 +1,47 @@
+{
+  "title": "A Little Tackle",
+  "sort_order": 14,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "Open your §3Angling Table§r and look over the rod, line, hook, and bobber options. The Fishing Journal is useful for planning a trip; there is more to preparation than upgrading the rod itself.\n\n§8§oA little preparation is worth doing before leaving for the water.§r",
+  "description_completed": "You've opened the §3Angling Table§r to look over your fishing equipment.\n\n§8§oA little preparation is worth doing before leaving for the water.§r",
+  "icon": {
+    "item": "tide:fishing_hook"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-the_anglers_workbench",
+      "icon": {
+        "item": "tide:angling_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "tide:angling_table",
+      "name": "Open the Angling Table",
+      "translatable": true,
+      "icon": "tide:angling_table"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bait",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

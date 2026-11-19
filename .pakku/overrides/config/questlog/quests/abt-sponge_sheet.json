@@ -1,0 +1,83 @@
+{
+  "title": "Sponge Sheet",
+  "sort_order": 87,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered §3Sponge Sheet§r, a thin cake layer used in other bakes.\n\n§8§oA little preparation makes the next bake easier.§r",
+  "icon": {
+    "item": "bakery:sponge_sheet"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:sponge_sheet",
+          "icon": {
+            "item": "bakery:sponge_sheet"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:sponge_sheet",
+          "icon": {
+            "item": "bakery:sponge_sheet"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:sponge_sheet"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:sponge_sheet",
+          "icon": {
+            "item": "bakery:sponge_sheet"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:sponge_sheet",
+          "icon": {
+            "item": "bakery:sponge_sheet"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:sponge_sheet"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:sponge_sheet"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

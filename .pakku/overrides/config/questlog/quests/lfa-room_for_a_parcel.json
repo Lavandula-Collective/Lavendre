@@ -1,0 +1,57 @@
+{
+  "title": "Room for a Parcel",
+  "sort_order": 388,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Prepare a §3Paper Box§r for a parcel. Choose something useful or pleasant to send, and leave room for the address and any sealing you want to do.\n\n§8§oA small package can hold a thoughtful choice.§r",
+  "description_completed": "You've prepared a §3Paper Box§r for a future parcel.\n\n§8§oA small package can hold a thoughtful choice.§r",
+  "icon": {
+    "item": "envelope:paper_box"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-a_place_in_the_post",
+      "icon": {
+        "item": "envelope:letter_and_quill"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:paper_box",
+          "icon": {
+            "item": "envelope:paper_box"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "envelope:paper_box",
+          "icon": {
+            "item": "envelope:paper_box"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:paper_box"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

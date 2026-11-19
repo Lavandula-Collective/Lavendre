@@ -1,0 +1,83 @@
+{
+  "title": "Stargazy Pie",
+  "sort_order": 229,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Stargazy Pie§r, a distinctive pie that brings fish into a baked dish. It's a memorable change from an ordinary meat filling.\n\n§8§oA pie likely to draw a few curious looks at the table.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:stargazy_pie"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stargazy_pie",
+          "icon": {
+            "item": "kaleidoscope_cookery:stargazy_pie"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stargazy_pie",
+          "icon": {
+            "item": "kaleidoscope_cookery:stargazy_pie"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stargazy_pie"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stargazy_pie",
+          "icon": {
+            "item": "kaleidoscope_cookery:stargazy_pie"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stargazy_pie",
+          "icon": {
+            "item": "kaleidoscope_cookery:stargazy_pie"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stargazy_pie"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:stargazy_pie"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

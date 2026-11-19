@@ -1,0 +1,83 @@
+{
+  "title": "Potato Soup",
+  "sort_order": 153,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Potato Soup§r, a soft, substantial soup made from a humble root. It's an uncomplicated bowl with a familiar appeal.\n\n§8§oWarm soup makes a cold evening more comfortable.§r",
+  "icon": {
+    "item": "farm_and_charm:potato_soup"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:potato_soup",
+          "icon": {
+            "item": "farm_and_charm:potato_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:potato_soup",
+          "icon": {
+            "item": "farm_and_charm:potato_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:potato_soup"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:potato_soup",
+          "icon": {
+            "item": "farm_and_charm:potato_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:potato_soup",
+          "icon": {
+            "item": "farm_and_charm:potato_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:potato_soup"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:potato_soup"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

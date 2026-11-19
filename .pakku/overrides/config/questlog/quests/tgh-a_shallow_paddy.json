@@ -1,0 +1,100 @@
+{
+  "title": "A Shallow Paddy",
+  "sort_order": 5,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "§3Rice§r grows in shallow water. Use the rice grain as planting material. Once the upper panicles are ready, they can be harvested while the lower crop remains to grow again.\n\n§8§oA small patch of water can be part of the farm.§r",
+  "description_completed": "You've planted or tended a §3Rice§r crop in its paddy.\n\n§8§oA small patch of water can be part of the farm.§r",
+  "icon": {
+    "item": "farmersdelight:rice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice_panicle",
+          "icon": {
+            "item": "farmersdelight:rice_panicle"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:wild_rice",
+          "icon": {
+            "item": "farmersdelight:wild_rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:rice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farmersdelight:rice",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "farmersdelight:rice_panicles",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farmersdelight:rice_panicles",
+          "icon": {
+            "item": "farmersdelight:rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:rice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

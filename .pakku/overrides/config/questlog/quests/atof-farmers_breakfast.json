@@ -1,0 +1,83 @@
+{
+  "title": "Farmer's Breakfast",
+  "sort_order": 168,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Farmer's Breakfast§r, a substantial breakfast plate with a rustic feel. It's a generous meal to have at the start of the day.\n\n§8§oAn early morning is nicer with time for breakfast.§r",
+  "icon": {
+    "item": "farm_and_charm:farmers_breakfast"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:farmers_breakfast",
+          "icon": {
+            "item": "farm_and_charm:farmers_breakfast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:farmers_breakfast",
+          "icon": {
+            "item": "farm_and_charm:farmers_breakfast"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:farmers_breakfast"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:farmers_breakfast",
+          "icon": {
+            "item": "farm_and_charm:farmers_breakfast"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:farmers_breakfast",
+          "icon": {
+            "item": "farm_and_charm:farmers_breakfast"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:farmers_breakfast"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:farmers_breakfast"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

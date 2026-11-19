@@ -1,0 +1,83 @@
+{
+  "title": "Bloody Mary",
+  "sort_order": 32,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Bloody Mary§r, a vodka-based mixture made with tomatoes, cabbage, and sweet berries. The vegetables give this version an unusual recipe of its own.\n\n§8§oA different choice from the usual glass of wine.§r",
+  "icon": {
+    "item": "brewinandchewin:bloody_mary"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:bloody_mary",
+          "icon": {
+            "item": "brewinandchewin:bloody_mary"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:bloody_mary",
+          "icon": {
+            "item": "brewinandchewin:bloody_mary"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:bloody_mary"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_brewing",
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:bloody_mary",
+          "icon": {
+            "item": "brewinandchewin:bloody_mary"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:bloody_mary",
+          "icon": {
+            "item": "brewinandchewin:bloody_mary"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:bloody_mary"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:bloody_mary"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

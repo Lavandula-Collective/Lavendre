@@ -1,0 +1,83 @@
+{
+  "title": "Bloody Mary",
+  "sort_order": 75,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered a §3Bloody Mary§r, a mixed drink from the tavern's cocktail selection. This version is prepared in the shaker as a single serving.\n\n§8§oA carefully filled glass is a welcoming sight.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:bloody_mary"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:bloody_mary",
+          "icon": {
+            "item": "kaleidoscope_tavern:bloody_mary"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:bloody_mary",
+          "icon": {
+            "item": "kaleidoscope_tavern:bloody_mary"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:bloody_mary"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_well_mixed_glass",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:bloody_mary",
+          "icon": {
+            "item": "kaleidoscope_tavern:bloody_mary"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:bloody_mary",
+          "icon": {
+            "item": "kaleidoscope_tavern:bloody_mary"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:bloody_mary"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:bloody_mary"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

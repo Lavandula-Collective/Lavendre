@@ -1,0 +1,73 @@
+{
+  "title": "Letters & Parcels",
+  "sort_order": 10,
+  "chapter": "main",
+  "translatable": true,
+  "description": "Distance need not keep people apart. With a §3Mailbox§r and a few helpful couriers, letters and packages can find their way across the world.\n\n§lFinding Pigeons§r\n§3Pigeons§r inhabit mountain areas and villages. They enjoy §3Seeds§r and will follow anyone carrying some. You may also find §3Dovecotes§r where they can rest. Beware of wild cats, ocelots, and foxes, which hunt them.\n\n§lSetting Up Mail§r\nEvery Overworld Mailbox needs its own address. Use an [§3Address Tag§r](image:envelope:textures/item/address_tag.png:32:32) to assign or change it, then connect it to the mail network for §33 experience levels§r.\n\n§lSending Mail§r\nUse an [§3Address Tag§r](image:envelope:textures/item/address_tag.png:32:32) to select a recipient for a Letter or Package. Place the addressed item and some §3Seeds§r inside your Mailbox. Nearby §3Pigeons§r will collect it and deliver it, even across unloaded chunks.\n\n§lLetters and Packages§r\n[§3Letters§r](image:envelope:textures/item/letter.png:32:32) carry written messages, while [§3Packages§r](image:envelope:textures/item/package.png:32:32) hold items for deliveries. Both can be addressed and sent through the mail network.\n\n§lSealing and Trading§r\n[§3Sealing§r](image:envelope:textures/item/seal_stamp.png:32:32) helps verify the author and integrity of a Letter or Package. Attach a [§3Payback Tag§r](image:envelope:textures/item/payback_tag_medium.png:32:32) to a Package to request payment. The buyer receives a Payback Box, while the original mail remains in storage until payment is made. Unpaid mail is eventually returned to its sender.\n\n§lExpress Deliveries§r\n§3Courier Bats§r deliver mail twice as fast as pigeons. Give them §3Spider Eyes§r to help them locate Mailboxes anywhere in the world.\n\n§lBeyond the Mailbox§r\nLook out for §3Collapsed Mail Hubs§r floating above the clouds and §3Charred Pigeons§r carrying Packages in the Nether. §3Pigeonholes§r also provide a cozy place for pigeons to rest.",
+  "icon": {
+    "item": "envelope:sealed_letter"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_interact",
+          "block": "envelope:mailbox",
+          "icon": {
+            "item": "envelope:mailbox"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "#envelope:pigeonholes",
+          "icon": {
+            "item": "envelope:jungle_pigeonhole"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_interact",
+          "block": "envelope:mailbox",
+          "icon": {
+            "item": "envelope:mailbox"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "#envelope:pigeonholes",
+          "icon": {
+            "item": "envelope:jungle_pigeonhole"
+          }
+        }
+      ],
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 450,
+  "panel_height": 400,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 170
+}

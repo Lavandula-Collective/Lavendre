@@ -1,0 +1,57 @@
+{
+  "title": "Tea Among the Flowers",
+  "sort_order": 10,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Work flowers with §3Shears§r to find §3Tea Blossoms§r. These give you another way to begin growing tea alongside the ordinary crop seeds.\n\n§8§oA flower patch can offer a quiet surprise.§r",
+  "description_completed": "You've found a §3Tea Blossom§r for the garden.\n\n§8§oA flower patch can offer a quiet surprise.§r",
+  "icon": {
+    "item": "herbalbrews:tea_blossom"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:tea_blossom",
+          "icon": {
+            "item": "herbalbrews:tea_blossom"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:tea_blossom",
+          "icon": {
+            "item": "herbalbrews:tea_blossom"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:tea_blossom"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

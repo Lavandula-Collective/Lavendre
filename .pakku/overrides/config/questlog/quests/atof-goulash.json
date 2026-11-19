@@ -1,0 +1,83 @@
+{
+  "title": "Goulash",
+  "sort_order": 154,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Goulash§r, a hearty, savory dish served as a substantial meal. It's the sort of supper that suits a slower evening.\n\n§8§oA full bowl and nowhere to hurry off to.§r",
+  "icon": {
+    "item": "farm_and_charm:goulash"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:goulash",
+          "icon": {
+            "item": "farm_and_charm:goulash"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:goulash",
+          "icon": {
+            "item": "farm_and_charm:goulash"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:goulash"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:goulash",
+          "icon": {
+            "item": "farm_and_charm:goulash"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:goulash",
+          "icon": {
+            "item": "farm_and_charm:goulash"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:goulash"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:goulash"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

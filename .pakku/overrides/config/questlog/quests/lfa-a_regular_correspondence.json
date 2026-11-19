@@ -1,0 +1,43 @@
+{
+  "title": "A Regular Correspondence",
+  "sort_order": 392,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Reach §3five recorded Mail Deliveries§r. Letters and useful parcels can make a quiet routine between homes. Earlier deliveries count toward the total.\n\n§8§oA familiar address is worth keeping.§r",
+  "description_completed": "You've reached five recorded mail deliveries.\n\n§8§oA familiar address is worth keeping.§r",
+  "icon": {
+    "item": "envelope:letter"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-the_first_delivery",
+      "icon": {
+        "item": "envelope:mailbox"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "envelope:mail_deliveries",
+      "required_amount": 5,
+      "icon": {
+        "item": "envelope:letter"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

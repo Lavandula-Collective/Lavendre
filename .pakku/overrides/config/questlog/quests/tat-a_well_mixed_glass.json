@@ -1,0 +1,252 @@
+{
+  "title": "A Well-Mixed Glass",
+  "sort_order": 2,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "With a barrel brew of your own, the next step is mixing. Set up a §3Shaker§r to prepare cocktails. Different combinations make different drinks, so start with the recipe for one that interests you.\n\n§8§oA carefully made glass is a welcoming thing to offer.§r",
+  "description_completed": "You've set up a §3Shaker§r. Your first barrel brews can now become part of a mixed drink.\n\n§8§oA carefully made glass is a welcoming thing to offer.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:shaker"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:brandy",
+          "icon": {
+            "item": "kaleidoscope_tavern:brandy"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:carignan",
+          "icon": {
+            "item": "kaleidoscope_tavern:carignan"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:champagne",
+          "icon": {
+            "item": "kaleidoscope_tavern:champagne"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:glowflower_brew",
+          "icon": {
+            "item": "kaleidoscope_tavern:glowflower_brew"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:honey_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:honey_wine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:ice_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:ice_wine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:luminous_bride",
+          "icon": {
+            "item": "kaleidoscope_tavern:luminous_bride"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:madame_shexiang",
+          "icon": {
+            "item": "kaleidoscope_tavern:madame_shexiang"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:miners_star",
+          "icon": {
+            "item": "kaleidoscope_tavern:miners_star"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:molotov",
+          "icon": {
+            "item": "kaleidoscope_tavern:molotov"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:mother_snow",
+          "icon": {
+            "item": "kaleidoscope_tavern:mother_snow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:plum_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:plum_wine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:polaris_sweet_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:polaris_sweet_white"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:red_queen",
+          "icon": {
+            "item": "kaleidoscope_tavern:red_queen"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:riesling_dry_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:riesling_dry_white"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:rum",
+          "icon": {
+            "item": "kaleidoscope_tavern:rum"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:sakura_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:sakura_wine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+          "icon": {
+            "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:sherry",
+          "icon": {
+            "item": "kaleidoscope_tavern:sherry"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:sunset_glow",
+          "icon": {
+            "item": "kaleidoscope_tavern:sunset_glow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:sweet_berry_wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:sweet_berry_wine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:vodka",
+          "icon": {
+            "item": "kaleidoscope_tavern:vodka"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:whiskey",
+          "icon": {
+            "item": "kaleidoscope_tavern:whiskey"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:wine",
+          "icon": {
+            "item": "kaleidoscope_tavern:wine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:vinegar",
+          "icon": {
+            "item": "kaleidoscope_tavern:vinegar"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:brandy"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:shaker",
+          "icon": {
+            "item": "kaleidoscope_tavern:shaker"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:shaker",
+          "icon": {
+            "item": "kaleidoscope_tavern:shaker"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "kaleidoscope_tavern:shaker",
+          "icon": {
+            "item": "kaleidoscope_tavern:shaker"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:empty_glassware",
+      "count": 2
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 210
+}

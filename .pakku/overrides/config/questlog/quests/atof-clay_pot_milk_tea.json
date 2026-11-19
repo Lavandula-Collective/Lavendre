@@ -1,0 +1,83 @@
+{
+  "title": "Clay Pot Milk Tea",
+  "sort_order": 81,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Clay Pot Milk Tea§r, a mellow drink served in an earthen pot. Milk softens the tea, making a simple, comforting combination.\n\n§8§oA quiet drink is a good excuse for a short rest.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:clay_pot_milk_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:clay_pot_milk_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:clay_pot_milk_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:clay_pot_milk_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:clay_pot_milk_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

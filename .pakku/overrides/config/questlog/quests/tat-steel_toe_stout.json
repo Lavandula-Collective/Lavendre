@@ -1,0 +1,83 @@
+{
+  "title": "Steel-Toe Stout",
+  "sort_order": 35,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Steel-Toe Stout§r, a specialty made from Strongroot Ale with grain and several unusual additions. Even an iron ingot has a place in this recipe.\n\n§8§oThe brewer keeps a rather different pantry from the baker.§r",
+  "icon": {
+    "item": "brewinandchewin:steel_toe_stout"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:steel_toe_stout",
+          "icon": {
+            "item": "brewinandchewin:steel_toe_stout"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:steel_toe_stout",
+          "icon": {
+            "item": "brewinandchewin:steel_toe_stout"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:steel_toe_stout"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_brewing",
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:steel_toe_stout",
+          "icon": {
+            "item": "brewinandchewin:steel_toe_stout"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:steel_toe_stout",
+          "icon": {
+            "item": "brewinandchewin:steel_toe_stout"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:steel_toe_stout"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:steel_toe_stout"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

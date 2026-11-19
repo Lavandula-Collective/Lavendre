@@ -1,0 +1,48 @@
+{
+  "title": "Moonforged Reach",
+  "sort_order": 14,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've received §3Moonforged Reach§r from the §3Moonforge Monument§r. The blessing preserves the skill of builders and miners from the taiga and mountain settlements.\n\n§8§oThe people of the taiga and mountains raised the Moonforge Monument from stone shaped by an art already old in their own time. Some said it was the same art that had lifted the three moons from the earth. No surviving account explains how such a thing was done. What the builders left within reach was a blessing for the hands that shaped homes, opened mines, and made the roads on which the sisters' other gifts could pass between settlements.§r\n\n§8§oAn old workshop tradition held that the sisters favored a place left upon the bench for the next pair of hands. A craft kept entirely to its maker would perish with them; a measured stone, a taught cut, or a drawing passed onward could shelter people not yet born. Builders who sought the Moonforge blessing brought what they had learned back to their settlements. Whatever power once raised the moons, the skill preserved below them continued through someone patiently showing another person where to begin.§r\n\n§8§o“You ask what hands first raised the moons. Look also at the hands beside you, learning to set one stone upon another. A roof they finish may outlast the name of its maker. Leave them the measure, and a place to work; the world still has need of things we will not build ourselves.”\n— Attributed to Aria§r",
+  "icon": {
+    "item": "minecraft:iron_pickaxe"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:effect_added",
+      "effect": "ancient_remnants:architect_reach",
+      "icon": {
+        "item": "minecraft:iron_pickaxe"
+      },
+      "name": "Receive Moonforged Reach",
+      "translatable": false
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the blessing's account",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:iron_pickaxe"
+      },
+      "quest": "questlog:lnm-moonforged_reach"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

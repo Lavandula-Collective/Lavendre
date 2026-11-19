@@ -1,0 +1,48 @@
+{
+  "title": "Frostmoon Aegis",
+  "sort_order": 12,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've received §3Frostmoon Aegis§r, the blessing of the §3Frost Monolith§r. The endurance and calm associated with Canon now have a place in your own journey.\n\n§8§oThose who sought the Frost Monolith asked for the strength to remain when a watch grew long. Canon's pale light was remembered above shelters where travelers slept and supplies waited for the morning road. The guardians did not need every night to become a battle. When dawn came without an alarm, they had still kept their promise. In the same stories, the moon's distant blue passage brought fortune to the work within those walls, while her colder light watched over their rest.§r\n\n§8§oA guardian in Canon's stories once opened a gate during a night of bitter cold. The travelers outside had nothing with which to repay the shelter, and the stores within were already carefully counted. The blessing was said to have steadied the guardian through the watch that followed. Later tellings remembered the endurance, but never separated it from the opened gate. To keep a refuge was to decide whom it could receive, and Canon's light was remembered on both sides of that threshold.§r\n\n§8§o“A closed gate is easily guarded. An open one asks whom you are willing to stand beside when the dark returns. If you seek my endurance, keep a place within your walls for the traveler who has nothing left to offer. I will know that threshold by its light.”\n— Attributed to Canon§r",
+  "icon": {
+    "item": "minecraft:shield"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:effect_added",
+      "effect": "ancient_remnants:sentinel_aegis",
+      "icon": {
+        "item": "minecraft:shield"
+      },
+      "name": "Receive Frostmoon Aegis",
+      "translatable": false
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Read the blessing's account",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:shield"
+      },
+      "quest": "questlog:lnm-frostmoon_aegis"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

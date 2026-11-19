@@ -1,0 +1,83 @@
+{
+  "title": "Brown Mushroom Pot Soup",
+  "sort_order": 253,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Brown Mushroom Pot Soup§r, a small pot of soup made with brown mushrooms. The familiar woodland ingredient gives it an earthy flavor.\n\n§8§oA warm little pot for a cool afternoon.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:brown_mushroom_pot_soup",
+          "icon": {
+            "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:brown_mushroom_pot_soup",
+          "icon": {
+            "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:brown_mushroom_pot_soup",
+          "icon": {
+            "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:brown_mushroom_pot_soup",
+          "icon": {
+            "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Duck",
+  "sort_order": 38,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cooked Duck§r, poultry with a richer flavor than chicken. It brings a little variety to a familiar kind of meal.\n\n§8§oA change on the supper plate can be a small pleasure.§r",
+  "icon": {
+    "item": "naturalist:cooked_duck"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_duck",
+          "icon": {
+            "item": "naturalist:cooked_duck"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_duck",
+          "icon": {
+            "item": "naturalist:cooked_duck"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_duck"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_duck",
+          "icon": {
+            "item": "naturalist:cooked_duck"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_duck",
+          "icon": {
+            "item": "naturalist:cooked_duck"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_duck"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "naturalist:cooked_duck"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

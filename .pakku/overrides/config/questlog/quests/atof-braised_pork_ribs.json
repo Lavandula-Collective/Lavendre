@@ -1,0 +1,83 @@
+{
+  "title": "Braised Pork Ribs",
+  "sort_order": 245,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Braised Pork Ribs§r, a hearty pork dish made with slower cooking. The ribs make a substantial, savory meal.\n\n§8§oSupper is nicer when there's no need to hurry.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:braised_pork_ribs"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:braised_pork_ribs",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_pork_ribs"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:braised_pork_ribs",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_pork_ribs"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:braised_pork_ribs"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:braised_pork_ribs",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_pork_ribs"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:braised_pork_ribs",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_pork_ribs"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:braised_pork_ribs"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:braised_pork_ribs"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

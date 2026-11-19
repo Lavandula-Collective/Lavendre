@@ -1,0 +1,83 @@
+{
+  "title": "Suspicious Stir-Fry",
+  "sort_order": 219,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Suspicious Stir-Fry§r, a stir-fry with a name that leaves a few questions. It has the form of a familiar meal, if not quite the same reassuring appearance.\n\n§8§oAn unusual dish to set beside the usual supper.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:suspicious_stir_fry"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:suspicious_stir_fry",
+          "icon": {
+            "item": "kaleidoscope_cookery:suspicious_stir_fry"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:suspicious_stir_fry",
+          "icon": {
+            "item": "kaleidoscope_cookery:suspicious_stir_fry"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:suspicious_stir_fry"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:suspicious_stir_fry",
+          "icon": {
+            "item": "kaleidoscope_cookery:suspicious_stir_fry"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:suspicious_stir_fry",
+          "icon": {
+            "item": "kaleidoscope_cookery:suspicious_stir_fry"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:suspicious_stir_fry"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:suspicious_stir_fry"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

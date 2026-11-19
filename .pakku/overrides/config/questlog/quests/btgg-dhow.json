@@ -1,0 +1,359 @@
+{
+  "title": "Dhow",
+  "sort_order": 14,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "You've obtained a §3Dhow§r. Its sail gives the vessel a recognizable shape against the shore. Any wood variant counts toward this discovery.\n\n§8§oThere is time to plan the first voyage.§r",
+  "icon": {
+    "item": "smallships:oak_dhow"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-down_at_the_dockyard",
+      "icon": {
+        "item": "smallships:dockyard"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_dhow",
+          "icon": {
+            "item": "smallships:acacia_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_dhow",
+          "icon": {
+            "item": "smallships:acacia_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_dhow",
+          "icon": {
+            "item": "smallships:bamboo_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_dhow",
+          "icon": {
+            "item": "smallships:bamboo_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_dhow",
+          "icon": {
+            "item": "smallships:birch_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_dhow",
+          "icon": {
+            "item": "smallships:birch_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_dhow",
+          "icon": {
+            "item": "smallships:cherry_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_dhow",
+          "icon": {
+            "item": "smallships:cherry_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_dhow",
+          "icon": {
+            "item": "smallships:crimson_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_dhow",
+          "icon": {
+            "item": "smallships:crimson_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_dhow",
+          "icon": {
+            "item": "smallships:dark_oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_dhow",
+          "icon": {
+            "item": "smallships:dark_oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_dhow",
+          "icon": {
+            "item": "smallships:jungle_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_dhow",
+          "icon": {
+            "item": "smallships:jungle_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_dhow",
+          "icon": {
+            "item": "smallships:mangrove_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_dhow",
+          "icon": {
+            "item": "smallships:mangrove_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_dhow",
+          "icon": {
+            "item": "smallships:oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_dhow",
+          "icon": {
+            "item": "smallships:oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_dhow",
+          "icon": {
+            "item": "smallships:spruce_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_dhow",
+          "icon": {
+            "item": "smallships:spruce_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_dhow",
+          "icon": {
+            "item": "smallships:warped_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_dhow",
+          "icon": {
+            "item": "smallships:warped_dhow"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_dhow"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:acacia_dhow",
+          "icon": {
+            "item": "smallships:acacia_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:acacia_dhow",
+          "icon": {
+            "item": "smallships:acacia_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:bamboo_dhow",
+          "icon": {
+            "item": "smallships:bamboo_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:bamboo_dhow",
+          "icon": {
+            "item": "smallships:bamboo_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:birch_dhow",
+          "icon": {
+            "item": "smallships:birch_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:birch_dhow",
+          "icon": {
+            "item": "smallships:birch_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:cherry_dhow",
+          "icon": {
+            "item": "smallships:cherry_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:cherry_dhow",
+          "icon": {
+            "item": "smallships:cherry_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:crimson_dhow",
+          "icon": {
+            "item": "smallships:crimson_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:crimson_dhow",
+          "icon": {
+            "item": "smallships:crimson_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:dark_oak_dhow",
+          "icon": {
+            "item": "smallships:dark_oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:dark_oak_dhow",
+          "icon": {
+            "item": "smallships:dark_oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:jungle_dhow",
+          "icon": {
+            "item": "smallships:jungle_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:jungle_dhow",
+          "icon": {
+            "item": "smallships:jungle_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:mangrove_dhow",
+          "icon": {
+            "item": "smallships:mangrove_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:mangrove_dhow",
+          "icon": {
+            "item": "smallships:mangrove_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:oak_dhow",
+          "icon": {
+            "item": "smallships:oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:oak_dhow",
+          "icon": {
+            "item": "smallships:oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:spruce_dhow",
+          "icon": {
+            "item": "smallships:spruce_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:spruce_dhow",
+          "icon": {
+            "item": "smallships:spruce_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "smallships:warped_dhow",
+          "icon": {
+            "item": "smallships:warped_dhow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "smallships:warped_dhow",
+          "icon": {
+            "item": "smallships:warped_dhow"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:acacia_dhow"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 240
+}

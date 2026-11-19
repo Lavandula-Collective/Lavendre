@@ -1,0 +1,83 @@
+{
+  "title": "Wild Ginger",
+  "sort_order": 104,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Wild Ginger§r, a wild plant found beyond the planted rows.\n\n§8§oThere is room in the garden for another small discovery.§r",
+  "icon": {
+    "item": "ubesdelight:wild_ginger"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:wild_ginger",
+          "icon": {
+            "item": "ubesdelight:wild_ginger"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:wild_ginger",
+          "icon": {
+            "item": "ubesdelight:wild_ginger"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:wild_ginger"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:wild_ginger",
+          "icon": {
+            "item": "ubesdelight:wild_ginger"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:wild_ginger",
+          "icon": {
+            "item": "ubesdelight:wild_ginger"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:wild_ginger"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:wild_ginger"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

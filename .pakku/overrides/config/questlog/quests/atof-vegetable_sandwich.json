@@ -1,0 +1,83 @@
+{
+  "title": "Vegetable Sandwich",
+  "sort_order": 90,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Vegetable Sandwich§r, bringing garden ingredients into an easy bread-based meal. The vegetables add color and variety to the filling.\n\n§8§oFresh vegetables make a pleasant change at lunchtime.§r",
+  "icon": {
+    "item": "bakery:vegetable_sandwich"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:vegetable_sandwich",
+          "icon": {
+            "item": "bakery:vegetable_sandwich"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:vegetable_sandwich",
+          "icon": {
+            "item": "bakery:vegetable_sandwich"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:vegetable_sandwich"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:vegetable_sandwich",
+          "icon": {
+            "item": "bakery:vegetable_sandwich"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:vegetable_sandwich",
+          "icon": {
+            "item": "bakery:vegetable_sandwich"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:vegetable_sandwich"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:vegetable_sandwich"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

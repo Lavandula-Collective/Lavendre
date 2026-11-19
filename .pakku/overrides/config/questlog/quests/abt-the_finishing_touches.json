@@ -1,0 +1,69 @@
+{
+  "title": "The Finishing Touches",
+  "sort_order": 4,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "With some oven work behind you, set up a §3Caking Station§r. It gives you a dedicated place for its preparation and assembly recipes. Follow the recipe for your chosen cake or pastry; not every bake is finished in the same way.\n\n§8§oThere is pleasure in the last little details.§r",
+  "description_completed": "You've set up a §3Caking Station§r alongside your baking supplies.\n\n§8§oThere is pleasure in the last little details.§r",
+  "icon": {
+    "item": "bakery:baker_station"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-sheets_and_shells",
+      "icon": {
+        "item": "bakery:sponge_sheet"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:baker_station",
+          "icon": {
+            "item": "bakery:baker_station"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:baker_station",
+          "icon": {
+            "item": "bakery:baker_station"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "bakery:baker_station",
+          "icon": {
+            "item": "bakery:baker_station"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:baker_station"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:sugar",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 210
+}

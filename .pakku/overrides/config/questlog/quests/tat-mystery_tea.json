@@ -1,0 +1,83 @@
+{
+  "title": "Mystery Tea",
+  "sort_order": 101,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Mystery Tea§r, a tea whose name doesn't give much away. It makes a curious change from the more plainly labeled cups.\n\n§8§oAn interesting little cup beside the familiar teapot.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:mystery_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:mystery_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:mystery_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:mystery_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:mystery_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:mystery_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:mystery_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:mystery_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:mystery_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:mystery_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:mystery_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:mystery_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Dragonfin Boots",
+  "sort_order": 30,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You obtained the §5Dragonfin Boots§r, a remarkable piece of equipment bearing the name of a creature from legend. Whatever their origins, they carry a sense of power rarely found in ordinary footwear.\n\n§8§oEven the mightiest creatures leave something behind for those who dare to seek it.§r",
+  "icon": {
+    "item": "tide:dragonfin_boots"
+  },
+  "completed_sound": "minecraft:ui.toast.challenge_complete",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tide:dragonfin_boots",
+      "icon": {
+        "item": "tide:dragonfin_boots"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "tide:dragonfin_boots",
+      "icon": {
+        "item": "tide:dragonfin_boots"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 30,
+      "levels": true
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 220
+}

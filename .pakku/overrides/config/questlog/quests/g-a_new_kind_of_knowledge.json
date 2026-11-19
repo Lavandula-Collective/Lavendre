@@ -1,0 +1,44 @@
+{
+  "title": "A New Kind of Knowledge",
+  "sort_order": 5,
+  "chapter": "main",
+  "translatable": true,
+  "description": "An enchanted book holds knowledge that can be returned to the Enchanting Table.\n\nEnchanted books cannot be applied through an anvil. Instead, place them inside a bookshelf near an Enchanting Table to unlock their enchantments for future use.\n\n§8§oKeep the books you discover. Even an enchantment you have no use for today may prove valuable later.",
+  "icon": {
+    "item": "minecraft:enchanted_book"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:enchanted_book",
+      "icon": {
+        "item": "minecraft:enchanted_book"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:enchanted_book",
+      "icon": {
+        "item": "minecraft:enchanted_book"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 210,
+  "details_open_by_default": false,
+  "disable_details_button": false
+}

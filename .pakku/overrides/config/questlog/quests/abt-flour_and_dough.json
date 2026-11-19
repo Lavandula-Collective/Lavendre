@@ -1,0 +1,119 @@
+{
+  "title": "Flour and Dough",
+  "sort_order": 1,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "Set out a §3Crafting Bowl§r and prepare some §3Dough§r. Flour is the starting ingredient: a plain dough uses yeast and water, while sweet dough and cake dough have their own egg, sugar, and liquid recipes.\n\n§8§oA little preparation makes the oven work easier.§r",
+  "description_completed": "You've prepared dough with a §3Crafting Bowl§r, ready for the next stage of baking.\n\n§8§oA little preparation makes the oven work easier.§r",
+  "icon": {
+    "item": "farm_and_charm:crafting_bowl"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:crafting_bowl",
+          "icon": {
+            "item": "farm_and_charm:crafting_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:crafting_bowl",
+          "icon": {
+            "item": "farm_and_charm:crafting_bowl"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:crafting_bowl",
+          "icon": {
+            "item": "farm_and_charm:crafting_bowl"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:crafting_bowl"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:sweet_dough",
+          "icon": {
+            "item": "bakery:sweet_dough"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:sweet_dough",
+          "icon": {
+            "item": "bakery:sweet_dough"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cake_dough",
+          "icon": {
+            "item": "bakery:cake_dough"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cake_dough",
+          "icon": {
+            "item": "bakery:cake_dough"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:dough",
+          "icon": {
+            "item": "farm_and_charm:crafting_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:dough",
+          "icon": {
+            "item": "farm_and_charm:crafting_bowl"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:sweet_dough"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:wheat",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

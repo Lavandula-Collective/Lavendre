@@ -1,0 +1,44 @@
+{
+  "title": "Frost Moon",
+  "sort_order": 5,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've witnessed the §3Frost Moon§r. Fewer monsters stirred through the night, leaving an uncommon quiet around the places where people lived. Canon's light was remembered for calm and endurance.\n\n§8§oAfter the harvest had been carried indoors, Canon's pale light lay across the fields. Those who had worked since morning could rest while others kept watch, and the stories remember a night when fewer dangers came out of the dark. They did not praise her with a feast as they praised Aria. Her name was spoken softly beside sleeping children, tired travelers, and the doors people hoped to open again at dawn.§r\n\n§8§oA winter account places Canon beside a watchfire after the last flame had gone out. The people asked whether she would remain until the sun returned, and the pale light stayed upon their roofs through the longest hours. They remembered no promise that hardship would end. They remembered that someone had kept them company within it. Even when her moon traveled far away and shone blue, the watch was said to continue over houses whose names had never entered a king's record.§r\n\n§8§o“You may sleep. I have learned the sound of these doors, and I know which light is left for someone who has not come home. Let the night be long if it must. There are promises that can be kept without waking those who depend on them.”\n— Attributed to Canon§r",
+  "icon": {
+    "item": "minecraft:snowball"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/frost_moon",
+      "icon": {
+        "item": "minecraft:snowball"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/frost_moon",
+      "icon": {
+        "item": "minecraft:snowball"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

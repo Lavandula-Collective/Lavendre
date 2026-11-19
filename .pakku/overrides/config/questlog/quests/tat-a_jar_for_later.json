@@ -1,0 +1,210 @@
+{
+  "title": "A Jar for Later",
+  "sort_order": 3,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Fruit and sugar make a good beginning for preserves. Prepare a §3Jam, Jelly, Marmalade, or Chocolate Spread§r using its recipe. Different preserves use different preparations, so there is no need to make every kind at once.\n\n§8§oA small jar is a useful thing to have ready.§r",
+  "description_completed": "You've prepared your first §3Preserve§r. A jar on the shelf makes plain bread a little more inviting.\n\n§8§oA small jar is a useful thing to have ready.§r",
+  "icon": {
+    "item": "bakery:strawberry_jam"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:apple",
+          "icon": {
+            "item": "minecraft:apple"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:sweet_berries",
+          "icon": {
+            "item": "minecraft:sweet_berries"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:glow_berries",
+          "icon": {
+            "item": "minecraft:glow_berries"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:melon_slice",
+          "icon": {
+            "item": "minecraft:melon_slice"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:strawberry",
+          "icon": {
+            "item": "farm_and_charm:strawberry"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:cocoa_beans",
+          "icon": {
+            "item": "minecraft:cocoa_beans"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:apple"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:strawberry_jam",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:strawberry_jam",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:sweetberry_jam",
+          "icon": {
+            "item": "bakery:sweetberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:sweetberry_jam",
+          "icon": {
+            "item": "bakery:sweetberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:glowberry_jam",
+          "icon": {
+            "item": "bakery:glowberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:glowberry_jam",
+          "icon": {
+            "item": "bakery:glowberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:apple_jam",
+          "icon": {
+            "item": "bakery:apple_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:apple_jam",
+          "icon": {
+            "item": "bakery:apple_jam"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:chocolate_jam",
+          "icon": {
+            "item": "bakery:chocolate_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:chocolate_jam",
+          "icon": {
+            "item": "bakery:chocolate_jam"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:sweet_berry_jam",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:sweet_berry_jam",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:glow_berry_marmalade",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:glow_berry_marmalade",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:apple_jelly",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:apple_jelly",
+          "icon": {
+            "item": "bakery:strawberry_jam"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:strawberry_jam"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:sugar",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 240
+}

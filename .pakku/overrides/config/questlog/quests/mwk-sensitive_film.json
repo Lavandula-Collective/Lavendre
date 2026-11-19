@@ -1,0 +1,107 @@
+{
+  "title": "High-Sensitivity Film",
+  "sort_order": 10,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "You've discovered §3High-Sensitivity Film§r. Its sensitivity gives you another choice when preparing a roll for the conditions you expect to photograph.\n\n§8§oA different roll can suit a different outing.§r",
+  "icon": {
+    "item": "exposure:high_sensitivity_color_film"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-a_roll_to_begin",
+      "icon": {
+        "item": "exposure:black_and_white_film"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:high_sensitivity_black_and_white_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:high_sensitivity_black_and_white_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:high_sensitivity_color_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_color_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:high_sensitivity_color_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_color_film"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:high_sensitivity_black_and_white_film"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:high_sensitivity_black_and_white_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:high_sensitivity_black_and_white_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:high_sensitivity_color_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_color_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:high_sensitivity_color_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_color_film"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:high_sensitivity_black_and_white_film"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 240
+}

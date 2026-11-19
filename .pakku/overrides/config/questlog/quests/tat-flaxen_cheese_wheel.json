@@ -1,0 +1,83 @@
+{
+  "title": "Flaxen Cheese Wheel",
+  "sort_order": 125,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered a §3Flaxen Cheese Wheel§r, a whole cheese ready to divide into smaller portions. The wheel makes a generous addition to a shared table.\n\n§8§oA little cheese is welcome beside the bread basket.§r",
+  "icon": {
+    "item": "brewinandchewin:flaxen_cheese_wheel"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wheel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wheel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:flaxen_cheese_wheel"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_wheel_of_your_own",
+      "icon": {
+        "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wheel"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:flaxen_cheese_wheel",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wheel"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:flaxen_cheese_wheel"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:flaxen_cheese_wheel"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Crystal Lamb Chop",
+  "sort_order": 231,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Crystal Lamb Chop§r, a meat dish prepared with amethyst shards. It's an unusual pairing of a familiar cut and something more often found away from the kitchen.\n\n§8§oNot every ingredient in this kitchen comes from the pantry.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:crystal_lamb_chop"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:crystal_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:crystal_lamb_chop"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:crystal_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:crystal_lamb_chop"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:crystal_lamb_chop"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:crystal_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:crystal_lamb_chop"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:crystal_lamb_chop",
+          "icon": {
+            "item": "kaleidoscope_cookery:crystal_lamb_chop"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:crystal_lamb_chop"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:crystal_lamb_chop"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200
+}

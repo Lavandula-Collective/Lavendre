@@ -1,0 +1,83 @@
+{
+  "title": "Emerald",
+  "sort_order": 66,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained an §3Emerald§r, another mixed drink from the tavern. The single serving makes a pleasant change from setting out a whole bottle.\n\n§8§oA little care in the mixing is easy to appreciate.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:emerald"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:emerald",
+          "icon": {
+            "item": "kaleidoscope_tavern:emerald"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:emerald",
+          "icon": {
+            "item": "kaleidoscope_tavern:emerald"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:emerald"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_well_mixed_glass",
+      "icon": {
+        "item": "kaleidoscope_tavern:shaker"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:emerald",
+          "icon": {
+            "item": "kaleidoscope_tavern:emerald"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:emerald",
+          "icon": {
+            "item": "kaleidoscope_tavern:emerald"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:emerald"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:emerald"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Strawberry Tea Cup",
+  "sort_order": 91,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Strawberry Tea Cup§r, a cup of the familiar fruit-flavored drink. The smaller serving makes it easy to sit down for a short break.\n\n§8§oA little time with a warm cup is well spent.§r",
+  "icon": {
+    "item": "farm_and_charm:strawberry_tea_cup"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:strawberry_tea_cup",
+          "icon": {
+            "item": "farm_and_charm:strawberry_tea_cup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:strawberry_tea_cup",
+          "icon": {
+            "item": "farm_and_charm:strawberry_tea_cup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:strawberry_tea_cup"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:strawberry_tea_cup",
+          "icon": {
+            "item": "farm_and_charm:strawberry_tea_cup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:strawberry_tea_cup",
+          "icon": {
+            "item": "farm_and_charm:strawberry_tea_cup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:strawberry_tea_cup"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:strawberry_tea_cup"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

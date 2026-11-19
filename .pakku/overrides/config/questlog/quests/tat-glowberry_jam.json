@@ -1,0 +1,83 @@
+{
+  "title": "Glowberry Jam",
+  "sort_order": 79,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Glowberry Jam§r, giving glow berries a place among the pantry's sweet spreads. It's a change from a more familiar strawberry preserve.\n\n§8§oA small jar can brighten an ordinary breakfast.§r",
+  "icon": {
+    "item": "bakery:glowberry_jam"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:glowberry_jam",
+          "icon": {
+            "item": "bakery:glowberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:glowberry_jam",
+          "icon": {
+            "item": "bakery:glowberry_jam"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:glowberry_jam"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_jar_for_later",
+      "icon": {
+        "item": "bakery:strawberry_jam"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:glowberry_jam",
+          "icon": {
+            "item": "bakery:glowberry_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:glowberry_jam",
+          "icon": {
+            "item": "bakery:glowberry_jam"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:glowberry_jam"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:glowberry_jam"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

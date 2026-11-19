@@ -1,0 +1,83 @@
+{
+  "title": "Dong Ding Oolong Tea Bag",
+  "sort_order": 111,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Dong Ding Oolong Tea Bag§r, keeping a serving of oolong together in one packet. The tea has a tidy place among the kitchen's brewing supplies.\n\n§8§oA few tea bags fit comfortably on a small pantry shelf.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:oolong_tea_bag"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:oolong_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:oolong_tea_bag"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:oolong_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:oolong_tea_bag"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:oolong_tea_bag"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:oolong_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:oolong_tea_bag"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:oolong_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:oolong_tea_bag"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:oolong_tea_bag"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:oolong_tea_bag"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 200
+}

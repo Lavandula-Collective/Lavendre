@@ -1,0 +1,83 @@
+{
+  "title": "Pasta with Meatballs",
+  "sort_order": 128,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Pasta with Meatballs§r, soft pasta served with savory meatballs. The combination makes a substantial, familiar meal.\n\n§8§oA generous plate for a relaxed supper at home.§r",
+  "icon": {
+    "item": "farmersdelight:pasta_with_meatballs"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:pasta_with_meatballs",
+          "icon": {
+            "item": "farmersdelight:pasta_with_meatballs"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:pasta_with_meatballs",
+          "icon": {
+            "item": "farmersdelight:pasta_with_meatballs"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:pasta_with_meatballs"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:pasta_with_meatballs",
+          "icon": {
+            "item": "farmersdelight:pasta_with_meatballs"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:pasta_with_meatballs",
+          "icon": {
+            "item": "farmersdelight:pasta_with_meatballs"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:pasta_with_meatballs"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:pasta_with_meatballs"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

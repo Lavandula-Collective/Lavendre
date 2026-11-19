@@ -1,0 +1,37 @@
+{
+  "title": "A Map and a Marker",
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "Press §3M§r to open the §3World Map§r and look over the places you have explored. Press §3U§r while in the world to open your §3Waypoints§r, where you can manage markers for home, a useful stop, or somewhere you want to return to.\n\nA few named markers can make a long route easier to follow. The map records your travels as you explore; there is still plenty beyond its familiar edges to find.\n\n§8§oIt is comforting to know the way home.§r",
+  "icon": {
+    "item": "minecraft:filled_map"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": false,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:tut-a_map_and_a_marker",
+      "name": "Read this tip",
+      "translatable": false,
+      "icon": {
+        "item": "minecraft:filled_map"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 5,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "right_panel_width": 240,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "sort_order": 4
+}

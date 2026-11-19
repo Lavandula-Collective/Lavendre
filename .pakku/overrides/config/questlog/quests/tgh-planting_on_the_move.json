@@ -1,0 +1,42 @@
+{
+  "title": "Planting on the Move",
+  "sort_order": 17,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Let your §3Seed Drill§r plant a crop on prepared farmland. Keep suitable seeds in its storage and pull it over a ready row. A successful planting is enough to begin; you can extend the rows when the farm needs them.\n\n§8§oA well-prepared tool soon finds its place in the field.§r",
+  "description_completed": "Your §3Seed Drill§r has planted a crop. The cart is ready to help with the rest of the rows.\n\n§8§oA well-prepared tool soon finds its place in the field.§r",
+  "icon": {
+    "item": "niftycarts:oak_seed_drill"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-seeds_on_the_move",
+      "icon": {
+        "item": "niftycarts:oak_seed_drill"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "minecraft:niftycarts/seed_drill_plant_seed",
+      "icon": {
+        "item": "niftycarts:oak_seed_drill"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 320,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

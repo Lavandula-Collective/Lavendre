@@ -1,0 +1,83 @@
+{
+  "title": "Fish Stew",
+  "sort_order": 118,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Fish Stew§r, a hearty fish dish served in a bowl. It makes a change from a grilled or fried fillet.\n\n§8§oA warming supper after time by the water.§r",
+  "icon": {
+    "item": "farmersdelight:fish_stew"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:fish_stew",
+          "icon": {
+            "item": "farmersdelight:fish_stew"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:fish_stew",
+          "icon": {
+            "item": "farmersdelight:fish_stew"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:fish_stew"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:fish_stew",
+          "icon": {
+            "item": "farmersdelight:fish_stew"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:fish_stew",
+          "icon": {
+            "item": "farmersdelight:fish_stew"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:fish_stew"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:fish_stew"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

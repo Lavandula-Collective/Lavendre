@@ -1,0 +1,83 @@
+{
+  "title": "Beef Patty with Vegetables",
+  "sort_order": 158,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Beef Patty with Vegetables§r, a savory meat portion with a garden accompaniment. The vegetables add variety to the full plate.\n\n§8§oA little of everything makes a satisfying supper.§r",
+  "icon": {
+    "item": "farm_and_charm:beef_patty_with_vegetables"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:beef_patty_with_vegetables",
+          "icon": {
+            "item": "farm_and_charm:beef_patty_with_vegetables"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:beef_patty_with_vegetables",
+          "icon": {
+            "item": "farm_and_charm:beef_patty_with_vegetables"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:beef_patty_with_vegetables"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:beef_patty_with_vegetables",
+          "icon": {
+            "item": "farm_and_charm:beef_patty_with_vegetables"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:beef_patty_with_vegetables",
+          "icon": {
+            "item": "farm_and_charm:beef_patty_with_vegetables"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:beef_patty_with_vegetables"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:beef_patty_with_vegetables"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

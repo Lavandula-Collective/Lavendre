@@ -1,0 +1,83 @@
+{
+  "title": "Roast Chicken",
+  "sort_order": 137,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Roast Chicken§r, a whole roast presented for serving. It's a generous centerpiece with enough to divide into smaller portions.\n\n§8§oA good dish to set out when there's company.§r",
+  "icon": {
+    "item": "farmersdelight:roast_chicken_block"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:roast_chicken_block",
+          "icon": {
+            "item": "farmersdelight:roast_chicken_block"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:roast_chicken_block",
+          "icon": {
+            "item": "farmersdelight:roast_chicken_block"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:roast_chicken_block",
+          "icon": {
+            "item": "farmersdelight:roast_chicken_block"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:roast_chicken_block",
+          "icon": {
+            "item": "farmersdelight:roast_chicken_block"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:roast_chicken_block"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:roast_chicken_block"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

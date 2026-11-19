@@ -1,0 +1,113 @@
+{
+  "title": "A Few Vines",
+  "sort_order": 13,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "A §3Grapevine§r starts the vineyard side of the garden. Gather planting material or one of the grape varieties. Pressing and barrel brewing have their own introduction in The Artisan's Touch.\n\n§8§oA few vines give a patient grower plenty to enjoy.§r",
+  "description_completed": "You've found a beginning for a §3Vineyard§r.\n\n§8§oA few vines give a patient grower plenty to enjoy.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:grapevine"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:grapevine",
+          "icon": {
+            "item": "kaleidoscope_tavern:grapevine"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:grapevine",
+          "icon": {
+            "item": "kaleidoscope_tavern:grapevine"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:grape"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:grape"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:ice_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:ice_grape"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:ice_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:ice_grape"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:gold_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:gold_grape"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:gold_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:gold_grape"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:green_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:green_grape"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:green_grape",
+          "icon": {
+            "item": "kaleidoscope_tavern:green_grape"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:grapevine"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 240
+}

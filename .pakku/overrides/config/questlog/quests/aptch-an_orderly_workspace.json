@@ -1,0 +1,64 @@
+{
+  "title": "An Orderly Workspace",
+  "sort_order": 12,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Prepare a desk and either shelves or drawers through their quests. Choose a useful arrangement for the work you enjoy doing at home.\n\n§8§oIt helps to have a place to leave things ready.§r",
+  "description_completed": "You've prepared a desk and storage for your workspace.\n\n§8§oIt helps to have a place to leave things ready.§r",
+  "icon": {
+    "item": "handcrafted:oak_desk"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-a_little_workspace",
+      "icon": {
+        "item": "handcrafted:oak_desk"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-within_easy_reach",
+          "icon": {
+            "item": "handcrafted:oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-the_small_things",
+          "icon": {
+            "item": "handcrafted:oak_drawer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:oak_shelf"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 125,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 210
+}

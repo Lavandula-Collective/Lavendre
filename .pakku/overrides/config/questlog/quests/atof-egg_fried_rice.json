@@ -1,0 +1,83 @@
+{
+  "title": "Egg Fried Rice",
+  "sort_order": 183,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Egg Fried Rice§r, a simple rice dish with egg mixed through it. The egg adds richness to the familiar grain.\n\n§8§oA warm bowl makes an easy breakfast or lunch.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:egg_fried_rice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:egg_fried_rice",
+          "icon": {
+            "item": "kaleidoscope_cookery:egg_fried_rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:egg_fried_rice",
+          "icon": {
+            "item": "kaleidoscope_cookery:egg_fried_rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:egg_fried_rice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:egg_fried_rice",
+          "icon": {
+            "item": "kaleidoscope_cookery:egg_fried_rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:egg_fried_rice",
+          "icon": {
+            "item": "kaleidoscope_cookery:egg_fried_rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:egg_fried_rice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:egg_fried_rice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

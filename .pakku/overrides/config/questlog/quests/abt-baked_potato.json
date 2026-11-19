@@ -1,0 +1,83 @@
+{
+  "title": "Baked Potato",
+  "sort_order": 18,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered a §3Baked Potato§r, a humble root made soft through baking. It needs very little company to make a satisfying bite.\n\n§8§oA plain potato can be just right after a long day.§r",
+  "icon": {
+    "item": "minecraft:baked_potato"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:baked_potato",
+          "icon": {
+            "item": "minecraft:baked_potato"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:baked_potato",
+          "icon": {
+            "item": "minecraft:baked_potato"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:baked_potato"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:baked_potato",
+          "icon": {
+            "item": "minecraft:baked_potato"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:baked_potato",
+          "icon": {
+            "item": "minecraft:baked_potato"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:baked_potato"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:baked_potato"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Rice Leaf Feast",
+  "sort_order": 72,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained a §3Cooked Rice Leaf Feast§r, a generous spread of plain rice laid out on leaves. It's a simple staple presented with sharing in mind.\n\n§8§oThere is plenty of room for company around this meal.§r",
+  "icon": {
+    "item": "ubesdelight:leaf_feast_cooked_rice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_cooked_rice",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_cooked_rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_cooked_rice",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_cooked_rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:leaf_feast_cooked_rice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:leaf_feast_cooked_rice",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_cooked_rice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:leaf_feast_cooked_rice",
+          "icon": {
+            "item": "ubesdelight:leaf_feast_cooked_rice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:leaf_feast_cooked_rice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:leaf_feast_cooked_rice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

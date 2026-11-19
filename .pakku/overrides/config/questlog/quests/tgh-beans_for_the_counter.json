@@ -1,0 +1,57 @@
+{
+  "title": "Beans for the Counter",
+  "sort_order": 12,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Gather §3Coffee Beans§r or begin with wild coffee. Save some of the harvest for the kitchen; the coffee branch in The Artisan's Touch explores the drinks you can prepare.\n\n§8§oA little coffee patch is a pleasant addition to the garden.§r",
+  "description_completed": "You've gathered the pack's shared §3Coffee Beans§r.\n\n§8§oA little coffee patch is a pleasant addition to the garden.§r",
+  "icon": {
+    "item": "rusticdelight:coffee_beans"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:coffee_beans",
+          "icon": {
+            "item": "rusticdelight:coffee_beans"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:coffee_beans",
+          "icon": {
+            "item": "rusticdelight:coffee_beans"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:coffee_beans"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

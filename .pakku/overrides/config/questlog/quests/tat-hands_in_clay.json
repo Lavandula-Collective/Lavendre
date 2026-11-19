@@ -1,0 +1,91 @@
+{
+  "title": "Hands in Clay",
+  "sort_order": 17,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Clay and terracotta are the beginnings of useful pottery. Set up a §3Pottery Table§r. Clay pots and vases start with clay balls; terracotta dishes and decorations are shaped from terracotta blocks at this table.\n\n§8§oA little clay gives careful hands plenty to work with.§r",
+  "description_completed": "You've set up a §3Pottery Table§r, ready to shape bowls, pots, and other small pieces.\n\n§8§oA little clay gives careful hands plenty to work with.§r",
+  "icon": {
+    "item": "lilis_pottery:pottery_table"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:clay_ball",
+          "icon": {
+            "item": "minecraft:clay_ball"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:terracotta",
+          "icon": {
+            "item": "minecraft:terracotta"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:clay_ball"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:pottery_table",
+          "icon": {
+            "item": "lilis_pottery:pottery_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:pottery_table",
+          "icon": {
+            "item": "lilis_pottery:pottery_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "lilis_pottery:pottery_table",
+          "icon": {
+            "item": "lilis_pottery:pottery_table"
+          }
+        }
+      ],
+      "icon": {
+        "item": "lilis_pottery:pottery_table"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:clay_ball",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 210
+}

@@ -1,0 +1,1737 @@
+{
+  "title": "Making Room",
+  "sort_order": 0,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "A home can grow a little at a time. Read this page to begin a few furnishing projects: somewhere to eat, a comfortable corner, and useful places to keep things. Choose the materials and colors yourself.\n\n§8§oA useful room does not have to be a large one.§r",
+  "description_completed": "You've begun furnishing a place of your own. These projects leave the layout and decoration in your hands.\n\n§8§oA useful room does not have to be a large one.§r",
+  "icon": {
+    "item": "handcrafted:oak_chair"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_chair",
+          "icon": {
+            "item": "handcrafted:acacia_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_chair",
+          "icon": {
+            "item": "handcrafted:acacia_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_couch",
+          "icon": {
+            "item": "handcrafted:acacia_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_couch",
+          "icon": {
+            "item": "handcrafted:acacia_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_counter",
+          "icon": {
+            "item": "handcrafted:acacia_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_counter",
+          "icon": {
+            "item": "handcrafted:acacia_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_cupboard",
+          "icon": {
+            "item": "handcrafted:acacia_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_cupboard",
+          "icon": {
+            "item": "handcrafted:acacia_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_desk",
+          "icon": {
+            "item": "handcrafted:acacia_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_desk",
+          "icon": {
+            "item": "handcrafted:acacia_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_dining_bench",
+          "icon": {
+            "item": "handcrafted:acacia_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_dining_bench",
+          "icon": {
+            "item": "handcrafted:acacia_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_drawer",
+          "icon": {
+            "item": "handcrafted:acacia_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_drawer",
+          "icon": {
+            "item": "handcrafted:acacia_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_fancy_bed",
+          "icon": {
+            "item": "handcrafted:acacia_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_fancy_bed",
+          "icon": {
+            "item": "handcrafted:acacia_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_nightstand",
+          "icon": {
+            "item": "handcrafted:acacia_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_nightstand",
+          "icon": {
+            "item": "handcrafted:acacia_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_shelf",
+          "icon": {
+            "item": "handcrafted:acacia_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_shelf",
+          "icon": {
+            "item": "handcrafted:acacia_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:acacia_table",
+          "icon": {
+            "item": "handcrafted:acacia_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:acacia_table",
+          "icon": {
+            "item": "handcrafted:acacia_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_chair",
+          "icon": {
+            "item": "handcrafted:bamboo_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_chair",
+          "icon": {
+            "item": "handcrafted:bamboo_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_couch",
+          "icon": {
+            "item": "handcrafted:bamboo_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_couch",
+          "icon": {
+            "item": "handcrafted:bamboo_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_counter",
+          "icon": {
+            "item": "handcrafted:bamboo_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_counter",
+          "icon": {
+            "item": "handcrafted:bamboo_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_cupboard",
+          "icon": {
+            "item": "handcrafted:bamboo_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_cupboard",
+          "icon": {
+            "item": "handcrafted:bamboo_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_desk",
+          "icon": {
+            "item": "handcrafted:bamboo_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_desk",
+          "icon": {
+            "item": "handcrafted:bamboo_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_dining_bench",
+          "icon": {
+            "item": "handcrafted:bamboo_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_dining_bench",
+          "icon": {
+            "item": "handcrafted:bamboo_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_drawer",
+          "icon": {
+            "item": "handcrafted:bamboo_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_drawer",
+          "icon": {
+            "item": "handcrafted:bamboo_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_fancy_bed",
+          "icon": {
+            "item": "handcrafted:bamboo_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_fancy_bed",
+          "icon": {
+            "item": "handcrafted:bamboo_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_nightstand",
+          "icon": {
+            "item": "handcrafted:bamboo_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_nightstand",
+          "icon": {
+            "item": "handcrafted:bamboo_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_shelf",
+          "icon": {
+            "item": "handcrafted:bamboo_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_shelf",
+          "icon": {
+            "item": "handcrafted:bamboo_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:bamboo_table",
+          "icon": {
+            "item": "handcrafted:bamboo_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:bamboo_table",
+          "icon": {
+            "item": "handcrafted:bamboo_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_chair",
+          "icon": {
+            "item": "handcrafted:birch_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_chair",
+          "icon": {
+            "item": "handcrafted:birch_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_couch",
+          "icon": {
+            "item": "handcrafted:birch_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_couch",
+          "icon": {
+            "item": "handcrafted:birch_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_counter",
+          "icon": {
+            "item": "handcrafted:birch_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_counter",
+          "icon": {
+            "item": "handcrafted:birch_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_cupboard",
+          "icon": {
+            "item": "handcrafted:birch_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_cupboard",
+          "icon": {
+            "item": "handcrafted:birch_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_desk",
+          "icon": {
+            "item": "handcrafted:birch_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_desk",
+          "icon": {
+            "item": "handcrafted:birch_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_dining_bench",
+          "icon": {
+            "item": "handcrafted:birch_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_dining_bench",
+          "icon": {
+            "item": "handcrafted:birch_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_drawer",
+          "icon": {
+            "item": "handcrafted:birch_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_drawer",
+          "icon": {
+            "item": "handcrafted:birch_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_fancy_bed",
+          "icon": {
+            "item": "handcrafted:birch_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_fancy_bed",
+          "icon": {
+            "item": "handcrafted:birch_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_nightstand",
+          "icon": {
+            "item": "handcrafted:birch_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_nightstand",
+          "icon": {
+            "item": "handcrafted:birch_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_shelf",
+          "icon": {
+            "item": "handcrafted:birch_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_shelf",
+          "icon": {
+            "item": "handcrafted:birch_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:birch_table",
+          "icon": {
+            "item": "handcrafted:birch_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:birch_table",
+          "icon": {
+            "item": "handcrafted:birch_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_chair",
+          "icon": {
+            "item": "handcrafted:cherry_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_chair",
+          "icon": {
+            "item": "handcrafted:cherry_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_couch",
+          "icon": {
+            "item": "handcrafted:cherry_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_couch",
+          "icon": {
+            "item": "handcrafted:cherry_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_counter",
+          "icon": {
+            "item": "handcrafted:cherry_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_counter",
+          "icon": {
+            "item": "handcrafted:cherry_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_cupboard",
+          "icon": {
+            "item": "handcrafted:cherry_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_cupboard",
+          "icon": {
+            "item": "handcrafted:cherry_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_desk",
+          "icon": {
+            "item": "handcrafted:cherry_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_desk",
+          "icon": {
+            "item": "handcrafted:cherry_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_dining_bench",
+          "icon": {
+            "item": "handcrafted:cherry_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_dining_bench",
+          "icon": {
+            "item": "handcrafted:cherry_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_drawer",
+          "icon": {
+            "item": "handcrafted:cherry_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_drawer",
+          "icon": {
+            "item": "handcrafted:cherry_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_fancy_bed",
+          "icon": {
+            "item": "handcrafted:cherry_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_fancy_bed",
+          "icon": {
+            "item": "handcrafted:cherry_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_nightstand",
+          "icon": {
+            "item": "handcrafted:cherry_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_nightstand",
+          "icon": {
+            "item": "handcrafted:cherry_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_shelf",
+          "icon": {
+            "item": "handcrafted:cherry_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_shelf",
+          "icon": {
+            "item": "handcrafted:cherry_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:cherry_table",
+          "icon": {
+            "item": "handcrafted:cherry_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:cherry_table",
+          "icon": {
+            "item": "handcrafted:cherry_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_chair",
+          "icon": {
+            "item": "handcrafted:crimson_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_chair",
+          "icon": {
+            "item": "handcrafted:crimson_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_couch",
+          "icon": {
+            "item": "handcrafted:crimson_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_couch",
+          "icon": {
+            "item": "handcrafted:crimson_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_counter",
+          "icon": {
+            "item": "handcrafted:crimson_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_counter",
+          "icon": {
+            "item": "handcrafted:crimson_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_cupboard",
+          "icon": {
+            "item": "handcrafted:crimson_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_cupboard",
+          "icon": {
+            "item": "handcrafted:crimson_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_desk",
+          "icon": {
+            "item": "handcrafted:crimson_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_desk",
+          "icon": {
+            "item": "handcrafted:crimson_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_dining_bench",
+          "icon": {
+            "item": "handcrafted:crimson_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_dining_bench",
+          "icon": {
+            "item": "handcrafted:crimson_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_drawer",
+          "icon": {
+            "item": "handcrafted:crimson_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_drawer",
+          "icon": {
+            "item": "handcrafted:crimson_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_fancy_bed",
+          "icon": {
+            "item": "handcrafted:crimson_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_fancy_bed",
+          "icon": {
+            "item": "handcrafted:crimson_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_nightstand",
+          "icon": {
+            "item": "handcrafted:crimson_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_nightstand",
+          "icon": {
+            "item": "handcrafted:crimson_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_shelf",
+          "icon": {
+            "item": "handcrafted:crimson_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_shelf",
+          "icon": {
+            "item": "handcrafted:crimson_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:crimson_table",
+          "icon": {
+            "item": "handcrafted:crimson_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:crimson_table",
+          "icon": {
+            "item": "handcrafted:crimson_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_chair",
+          "icon": {
+            "item": "handcrafted:dark_oak_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_chair",
+          "icon": {
+            "item": "handcrafted:dark_oak_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_couch",
+          "icon": {
+            "item": "handcrafted:dark_oak_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_couch",
+          "icon": {
+            "item": "handcrafted:dark_oak_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_counter",
+          "icon": {
+            "item": "handcrafted:dark_oak_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_counter",
+          "icon": {
+            "item": "handcrafted:dark_oak_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_cupboard",
+          "icon": {
+            "item": "handcrafted:dark_oak_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_cupboard",
+          "icon": {
+            "item": "handcrafted:dark_oak_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_desk",
+          "icon": {
+            "item": "handcrafted:dark_oak_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_desk",
+          "icon": {
+            "item": "handcrafted:dark_oak_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_dining_bench",
+          "icon": {
+            "item": "handcrafted:dark_oak_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_dining_bench",
+          "icon": {
+            "item": "handcrafted:dark_oak_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_drawer",
+          "icon": {
+            "item": "handcrafted:dark_oak_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_drawer",
+          "icon": {
+            "item": "handcrafted:dark_oak_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:dark_oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:dark_oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_nightstand",
+          "icon": {
+            "item": "handcrafted:dark_oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_nightstand",
+          "icon": {
+            "item": "handcrafted:dark_oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_shelf",
+          "icon": {
+            "item": "handcrafted:dark_oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_shelf",
+          "icon": {
+            "item": "handcrafted:dark_oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:dark_oak_table",
+          "icon": {
+            "item": "handcrafted:dark_oak_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:dark_oak_table",
+          "icon": {
+            "item": "handcrafted:dark_oak_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_chair",
+          "icon": {
+            "item": "handcrafted:jungle_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_chair",
+          "icon": {
+            "item": "handcrafted:jungle_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_couch",
+          "icon": {
+            "item": "handcrafted:jungle_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_couch",
+          "icon": {
+            "item": "handcrafted:jungle_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_counter",
+          "icon": {
+            "item": "handcrafted:jungle_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_counter",
+          "icon": {
+            "item": "handcrafted:jungle_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_cupboard",
+          "icon": {
+            "item": "handcrafted:jungle_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_cupboard",
+          "icon": {
+            "item": "handcrafted:jungle_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_desk",
+          "icon": {
+            "item": "handcrafted:jungle_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_desk",
+          "icon": {
+            "item": "handcrafted:jungle_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_dining_bench",
+          "icon": {
+            "item": "handcrafted:jungle_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_dining_bench",
+          "icon": {
+            "item": "handcrafted:jungle_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_drawer",
+          "icon": {
+            "item": "handcrafted:jungle_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_drawer",
+          "icon": {
+            "item": "handcrafted:jungle_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_fancy_bed",
+          "icon": {
+            "item": "handcrafted:jungle_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_fancy_bed",
+          "icon": {
+            "item": "handcrafted:jungle_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_nightstand",
+          "icon": {
+            "item": "handcrafted:jungle_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_nightstand",
+          "icon": {
+            "item": "handcrafted:jungle_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_shelf",
+          "icon": {
+            "item": "handcrafted:jungle_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_shelf",
+          "icon": {
+            "item": "handcrafted:jungle_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:jungle_table",
+          "icon": {
+            "item": "handcrafted:jungle_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:jungle_table",
+          "icon": {
+            "item": "handcrafted:jungle_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_chair",
+          "icon": {
+            "item": "handcrafted:mangrove_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_chair",
+          "icon": {
+            "item": "handcrafted:mangrove_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_couch",
+          "icon": {
+            "item": "handcrafted:mangrove_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_couch",
+          "icon": {
+            "item": "handcrafted:mangrove_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_counter",
+          "icon": {
+            "item": "handcrafted:mangrove_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_counter",
+          "icon": {
+            "item": "handcrafted:mangrove_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_cupboard",
+          "icon": {
+            "item": "handcrafted:mangrove_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_cupboard",
+          "icon": {
+            "item": "handcrafted:mangrove_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_desk",
+          "icon": {
+            "item": "handcrafted:mangrove_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_desk",
+          "icon": {
+            "item": "handcrafted:mangrove_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_dining_bench",
+          "icon": {
+            "item": "handcrafted:mangrove_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_dining_bench",
+          "icon": {
+            "item": "handcrafted:mangrove_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_drawer",
+          "icon": {
+            "item": "handcrafted:mangrove_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_drawer",
+          "icon": {
+            "item": "handcrafted:mangrove_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_fancy_bed",
+          "icon": {
+            "item": "handcrafted:mangrove_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_fancy_bed",
+          "icon": {
+            "item": "handcrafted:mangrove_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_nightstand",
+          "icon": {
+            "item": "handcrafted:mangrove_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_nightstand",
+          "icon": {
+            "item": "handcrafted:mangrove_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_shelf",
+          "icon": {
+            "item": "handcrafted:mangrove_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_shelf",
+          "icon": {
+            "item": "handcrafted:mangrove_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:mangrove_table",
+          "icon": {
+            "item": "handcrafted:mangrove_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:mangrove_table",
+          "icon": {
+            "item": "handcrafted:mangrove_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_chair",
+          "icon": {
+            "item": "handcrafted:oak_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_chair",
+          "icon": {
+            "item": "handcrafted:oak_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_couch",
+          "icon": {
+            "item": "handcrafted:oak_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_couch",
+          "icon": {
+            "item": "handcrafted:oak_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_counter",
+          "icon": {
+            "item": "handcrafted:oak_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_counter",
+          "icon": {
+            "item": "handcrafted:oak_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_cupboard",
+          "icon": {
+            "item": "handcrafted:oak_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_cupboard",
+          "icon": {
+            "item": "handcrafted:oak_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_desk",
+          "icon": {
+            "item": "handcrafted:oak_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_desk",
+          "icon": {
+            "item": "handcrafted:oak_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_dining_bench",
+          "icon": {
+            "item": "handcrafted:oak_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_dining_bench",
+          "icon": {
+            "item": "handcrafted:oak_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_drawer",
+          "icon": {
+            "item": "handcrafted:oak_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_drawer",
+          "icon": {
+            "item": "handcrafted:oak_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_fancy_bed",
+          "icon": {
+            "item": "handcrafted:oak_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_nightstand",
+          "icon": {
+            "item": "handcrafted:oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_nightstand",
+          "icon": {
+            "item": "handcrafted:oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_shelf",
+          "icon": {
+            "item": "handcrafted:oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_shelf",
+          "icon": {
+            "item": "handcrafted:oak_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:oak_table",
+          "icon": {
+            "item": "handcrafted:oak_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:oak_table",
+          "icon": {
+            "item": "handcrafted:oak_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_chair",
+          "icon": {
+            "item": "handcrafted:spruce_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_chair",
+          "icon": {
+            "item": "handcrafted:spruce_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_couch",
+          "icon": {
+            "item": "handcrafted:spruce_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_couch",
+          "icon": {
+            "item": "handcrafted:spruce_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_counter",
+          "icon": {
+            "item": "handcrafted:spruce_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_counter",
+          "icon": {
+            "item": "handcrafted:spruce_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_cupboard",
+          "icon": {
+            "item": "handcrafted:spruce_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_cupboard",
+          "icon": {
+            "item": "handcrafted:spruce_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_desk",
+          "icon": {
+            "item": "handcrafted:spruce_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_desk",
+          "icon": {
+            "item": "handcrafted:spruce_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_dining_bench",
+          "icon": {
+            "item": "handcrafted:spruce_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_dining_bench",
+          "icon": {
+            "item": "handcrafted:spruce_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_drawer",
+          "icon": {
+            "item": "handcrafted:spruce_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_drawer",
+          "icon": {
+            "item": "handcrafted:spruce_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_fancy_bed",
+          "icon": {
+            "item": "handcrafted:spruce_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_fancy_bed",
+          "icon": {
+            "item": "handcrafted:spruce_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_nightstand",
+          "icon": {
+            "item": "handcrafted:spruce_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_nightstand",
+          "icon": {
+            "item": "handcrafted:spruce_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_shelf",
+          "icon": {
+            "item": "handcrafted:spruce_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_shelf",
+          "icon": {
+            "item": "handcrafted:spruce_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:spruce_table",
+          "icon": {
+            "item": "handcrafted:spruce_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:spruce_table",
+          "icon": {
+            "item": "handcrafted:spruce_table"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_chair",
+          "icon": {
+            "item": "handcrafted:warped_chair"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_chair",
+          "icon": {
+            "item": "handcrafted:warped_chair"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_couch",
+          "icon": {
+            "item": "handcrafted:warped_couch"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_couch",
+          "icon": {
+            "item": "handcrafted:warped_couch"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_counter",
+          "icon": {
+            "item": "handcrafted:warped_counter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_counter",
+          "icon": {
+            "item": "handcrafted:warped_counter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_cupboard",
+          "icon": {
+            "item": "handcrafted:warped_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_cupboard",
+          "icon": {
+            "item": "handcrafted:warped_cupboard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_desk",
+          "icon": {
+            "item": "handcrafted:warped_desk"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_desk",
+          "icon": {
+            "item": "handcrafted:warped_desk"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_dining_bench",
+          "icon": {
+            "item": "handcrafted:warped_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_dining_bench",
+          "icon": {
+            "item": "handcrafted:warped_dining_bench"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_drawer",
+          "icon": {
+            "item": "handcrafted:warped_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_drawer",
+          "icon": {
+            "item": "handcrafted:warped_drawer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_fancy_bed",
+          "icon": {
+            "item": "handcrafted:warped_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_fancy_bed",
+          "icon": {
+            "item": "handcrafted:warped_fancy_bed"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_nightstand",
+          "icon": {
+            "item": "handcrafted:warped_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_nightstand",
+          "icon": {
+            "item": "handcrafted:warped_nightstand"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_shelf",
+          "icon": {
+            "item": "handcrafted:warped_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_shelf",
+          "icon": {
+            "item": "handcrafted:warped_shelf"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:warped_table",
+          "icon": {
+            "item": "handcrafted:warped_table"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:warped_table",
+          "icon": {
+            "item": "handcrafted:warped_table"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      },
+      "quest": "questlog:aptch-making_room"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

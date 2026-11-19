@@ -1,0 +1,163 @@
+{
+  "title": "Something for the Wall",
+  "sort_order": 15,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "You've prepared a painting or photograph frame for display. Choose a place where you will enjoy seeing it.\n\n§8§oThere is room for something you like.§r",
+  "icon": {
+    "item": "handcrafted:fancy_painting"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:fancy_painting",
+          "icon": {
+            "item": "handcrafted:fancy_painting"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:fancy_painting",
+          "icon": {
+            "item": "handcrafted:fancy_painting"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:painting",
+          "icon": {
+            "item": "minecraft:painting"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:painting",
+          "icon": {
+            "item": "minecraft:painting"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:fancy_painting"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:fancy_painting",
+          "icon": {
+            "item": "handcrafted:fancy_painting"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:fancy_painting",
+          "icon": {
+            "item": "handcrafted:fancy_painting"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:painting",
+          "icon": {
+            "item": "minecraft:painting"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:painting",
+          "icon": {
+            "item": "minecraft:painting"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:photograph_frame",
+          "icon": {
+            "item": "exposure:photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:glass_photograph_frame",
+          "icon": {
+            "item": "exposure:glass_photograph_frame"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:fancy_painting"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 280,
+  "panel_height": 240
+}

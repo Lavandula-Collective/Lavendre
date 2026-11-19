@@ -1,0 +1,281 @@
+{
+  "title": "A Shape of Your Own",
+  "sort_order": 18,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Use the §3Pottery Table§r to make a first plain piece. Clay balls are used for clay pots and vases, while terracotta blocks are shaped into terracotta dishes and other decorations.\n\n§8§oEven a plain pot is worth a moment of attention.§r",
+  "description_completed": "You've shaped your first piece of §3Pottery§r.\n\n§8§oEven a plain pot is worth a moment of attention.§r",
+  "icon": {
+    "item": "lilis_pottery:planter"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-hands_in_clay",
+      "icon": {
+        "item": "lilis_pottery:pottery_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_thin_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thin_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_thin_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thin_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_medium_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_medium_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_medium_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_medium_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_wide_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_wide_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_wide_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_wide_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_thick_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thick_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_thick_pot",
+          "icon": {
+            "item": "handcrafted:terracotta_thick_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_cup",
+          "icon": {
+            "item": "handcrafted:terracotta_cup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_cup",
+          "icon": {
+            "item": "handcrafted:terracotta_cup"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_plate",
+          "icon": {
+            "item": "handcrafted:terracotta_plate"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_plate",
+          "icon": {
+            "item": "handcrafted:terracotta_plate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_bowl",
+          "icon": {
+            "item": "handcrafted:terracotta_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_bowl",
+          "icon": {
+            "item": "handcrafted:terracotta_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "handcrafted:terracotta_crockery_combo",
+          "icon": {
+            "item": "handcrafted:terracotta_crockery_combo"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "handcrafted:terracotta_crockery_combo",
+          "icon": {
+            "item": "handcrafted:terracotta_crockery_combo"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:planter",
+          "icon": {
+            "item": "lilis_pottery:planter"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:planter",
+          "icon": {
+            "item": "lilis_pottery:planter"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:plant_bowl",
+          "icon": {
+            "item": "lilis_pottery:plant_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:plant_bowl",
+          "icon": {
+            "item": "lilis_pottery:plant_bowl"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:cupella",
+          "icon": {
+            "item": "lilis_pottery:cupella"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:cupella",
+          "icon": {
+            "item": "lilis_pottery:cupella"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:bud_vase",
+          "icon": {
+            "item": "lilis_pottery:bud_vase"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:bud_vase",
+          "icon": {
+            "item": "lilis_pottery:bud_vase"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:vase",
+          "icon": {
+            "item": "lilis_pottery:vase"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:vase",
+          "icon": {
+            "item": "lilis_pottery:vase"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:garden_pot",
+          "icon": {
+            "item": "lilis_pottery:garden_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:garden_pot",
+          "icon": {
+            "item": "lilis_pottery:garden_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:square_pot",
+          "icon": {
+            "item": "lilis_pottery:square_pot"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:square_pot",
+          "icon": {
+            "item": "lilis_pottery:square_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:amphore",
+          "icon": {
+            "item": "lilis_pottery:amphore"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:amphore",
+          "icon": {
+            "item": "lilis_pottery:amphore"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "lilis_pottery:urn",
+          "icon": {
+            "item": "lilis_pottery:urn"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "lilis_pottery:urn",
+          "icon": {
+            "item": "lilis_pottery:urn"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:terracotta_thin_pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 240
+}

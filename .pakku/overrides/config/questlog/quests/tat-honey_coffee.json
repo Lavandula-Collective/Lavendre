@@ -1,0 +1,83 @@
+{
+  "title": "Honey Coffee",
+  "sort_order": 117,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Honey Coffee§r, a coffee sweetened with honey. The small addition gives the familiar drink a gentler finish.\n\n§8§oA little sweetness can be welcome in a morning cup.§r",
+  "icon": {
+    "item": "rusticdelight:honey_coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:honey_coffee",
+          "icon": {
+            "item": "rusticdelight:honey_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:honey_coffee",
+          "icon": {
+            "item": "rusticdelight:honey_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:honey_coffee"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-the_smell_of_coffee",
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:honey_coffee",
+          "icon": {
+            "item": "rusticdelight:honey_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:honey_coffee",
+          "icon": {
+            "item": "rusticdelight:honey_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:honey_coffee"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:honey_coffee"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

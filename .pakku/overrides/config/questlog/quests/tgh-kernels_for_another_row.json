@@ -1,0 +1,79 @@
+{
+  "title": "Kernels for Another Row",
+  "sort_order": 7,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Corn uses §3Kernels§r for planting. In this pack, prepare them from corn with the cutting-board recipe. It gives part of the harvest a use in the next row.\n\n§8§oA little of the harvest belongs to the next field.§r",
+  "description_completed": "You've obtained §3Kernels§r to continue the corn patch.\n\n§8§oA little of the harvest belongs to the next field.§r",
+  "icon": {
+    "item": "farm_and_charm:kernels"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:corn",
+          "icon": {
+            "item": "farm_and_charm:corn"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:kernels",
+          "icon": {
+            "item": "farm_and_charm:kernels"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:corn"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:kernels",
+          "icon": {
+            "item": "farm_and_charm:kernels"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:kernels",
+          "icon": {
+            "item": "farm_and_charm:kernels"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:kernels"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

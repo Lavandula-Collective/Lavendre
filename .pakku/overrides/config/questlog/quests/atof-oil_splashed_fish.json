@@ -1,0 +1,83 @@
+{
+  "title": "Oil-Splashed Fish",
+  "sort_order": 247,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Oil-Splashed Fish§r, a fish dish finished with oil. The preparation adds another variation to the cooked fish you've found.\n\n§8§oA small finishing touch can make a meal feel carefully prepared.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:oil_splashed_fish"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:oil_splashed_fish",
+          "icon": {
+            "item": "kaleidoscope_cookery:oil_splashed_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:oil_splashed_fish",
+          "icon": {
+            "item": "kaleidoscope_cookery:oil_splashed_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:oil_splashed_fish"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:oil_splashed_fish",
+          "icon": {
+            "item": "kaleidoscope_cookery:oil_splashed_fish"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:oil_splashed_fish",
+          "icon": {
+            "item": "kaleidoscope_cookery:oil_splashed_fish"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:oil_splashed_fish"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:oil_splashed_fish"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Nettle Tea",
+  "sort_order": 89,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Nettle Tea§r, an herbal drink made with nettles. It brings a different plant to the kitchen's selection of teas.\n\n§8§oEven an ordinary garden can offer something for the kettle.§r",
+  "icon": {
+    "item": "farm_and_charm:nettle_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:nettle_tea",
+          "icon": {
+            "item": "farm_and_charm:nettle_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:nettle_tea",
+          "icon": {
+            "item": "farm_and_charm:nettle_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:nettle_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:nettle_tea",
+          "icon": {
+            "item": "farm_and_charm:nettle_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:nettle_tea",
+          "icon": {
+            "item": "farm_and_charm:nettle_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:nettle_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:nettle_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

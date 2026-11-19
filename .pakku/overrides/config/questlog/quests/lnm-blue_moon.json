@@ -1,0 +1,44 @@
+{
+  "title": "Blue Moon",
+  "sort_order": 3,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've witnessed the §3Blue Moon§r. Fortune favored your work, experience came more readily, and anvil and enchanting costs were lighter. Canon's pale moon had taken on the blue light associated with its distant passage.\n\n§8§oWhen Canon's moon wandered far from the world, the people below learned to recognize its blue light. They brought worn tools to the hearth and finished work that leaner days had left aside. In the stories, her distance never meant that she had forgotten them: a household still found enough good fortune to mend what it needed. Those nights were remembered alongside the harvests Aria blessed, when there was finally time to prepare for the seasons ahead.§r\n\n§8§oAnother telling remembers a flooded crossing and a builder who could not make its redstone mechanism work. Beneath the blue moon, a misplaced piece caught the light, and the bridge moved before the rising water reached the road. Canon's favor was sometimes described this way: the means to continue were already in mortal hands, but her light helped them notice what exhaustion had hidden. A little fortune could preserve the work of many days, and the lives that depended on it.§r\n\n§8§o“You look for me where the sky is brightest, yet I have kept watch over the smallest window. When my light grows blue, set your unfinished work beside it. There are things you will see more clearly after the world has allowed you a little rest.”\n— Attributed to Canon§r",
+  "icon": {
+    "item": "minecraft:lapis_lazuli"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/blue_moon",
+      "icon": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/blue_moon",
+      "icon": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

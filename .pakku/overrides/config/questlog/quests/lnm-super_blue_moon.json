@@ -1,0 +1,44 @@
+{
+  "title": "Super Blue Moon",
+  "sort_order": 6,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've experienced the §3Super Blue Moon§r. The blue moon's favor grew stronger: fortune deepened, experience increased, and the costs of anvil and enchanting work fell further.\n\n§8§oSome blue nights were remembered long after the others had passed. Work that had waited through an entire season was brought back to the fire: a family blade, a miner's pick, a gift whose making had seemed too costly. Under Canon's distant light, people prepared these things for use again. The same households that had saved Aria's grain now saved their tools from neglect. Their stories joined the sisters through the ordinary work that allowed a settlement to endure.§r\n\n§8§oCanon was said to have listened closely when people spoke of things they had failed to make. To her, a ruined enchantment or a tool worn beyond repair belonged to the story of someone still learning the world. On the brightest blue nights, they were given another chance to work. She did not ask that every effort become remarkable. The old tales give as much room to a repaired hoe as to a blade carried home from a great battle.§r\n\n§8§o“Bring the work you were ashamed to leave unfinished. I have watched mountains wear away without once mistaking their patience for failure. The hands beneath my light are permitted to begin again; even a small repair may preserve something the coming years will need.”\n— Attributed to Canon§r",
+  "icon": {
+    "item": "minecraft:heart_of_the_sea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_blue_moon",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_blue_moon",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 430,
+  "panel_height": 360,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

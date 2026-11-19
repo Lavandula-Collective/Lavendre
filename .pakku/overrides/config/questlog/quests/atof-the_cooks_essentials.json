@@ -1,0 +1,69 @@
+{
+  "title": "The Cook's Essentials",
+  "sort_order": 1,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "A few ingredients are a good beginning, but every aspiring cook needs a proper place to prepare their meals. Craft a §3Stove§r to establish the foundation of your kitchen.\n\nUnlike an ordinary campfire, the Stove provides a dedicated cooking surface and can support a Cooking Pot for preparing more elaborate dishes.\n\n§8§oA warm kitchen is where simple ingredients begin to become something wonderful.§r",
+  "description_completed": "With a §3Stove§r of your own, you've taken the first step toward setting up a proper kitchen. Unlike a simple campfire, the Stove provides a dedicated place to cook food and heat a Cooking Pot, making it an essential part of preparing more elaborate meals.\n\n§8§oEvery good kitchen begins with a little warmth and a place to bring ingredients together.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:stove"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stove",
+          "icon": "kaleidoscope_cookery:stove"
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:stove",
+          "icon": "farmersdelight:stove"
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:stove",
+          "icon": "farm_and_charm:stove"
+        }
+      ],
+      "name": "Craft any Stove",
+      "translatable": true,
+      "icon": "kaleidoscope_cookery:stove"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:recipe_item",
+      "count": 3
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 220
+}

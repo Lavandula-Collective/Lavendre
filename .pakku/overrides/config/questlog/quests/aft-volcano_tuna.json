@@ -1,0 +1,83 @@
+{
+  "title": "Volcano Tuna",
+  "sort_order": 111,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Volcano Tuna§r, a long-lived fish from the lava fishing grounds.\n\n§8§oAn unusual fishing spot can make for a memorable trip.§r",
+  "icon": {
+    "item": "tide:volcano_tuna"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:volcano_tuna",
+          "icon": {
+            "item": "tide:volcano_tuna"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:volcano_tuna",
+          "icon": {
+            "item": "tide:volcano_tuna"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:volcano_tuna"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:volcano_tuna",
+          "icon": {
+            "item": "tide:volcano_tuna"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:volcano_tuna",
+          "icon": {
+            "item": "tide:volcano_tuna"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:volcano_tuna"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:volcano_tuna"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

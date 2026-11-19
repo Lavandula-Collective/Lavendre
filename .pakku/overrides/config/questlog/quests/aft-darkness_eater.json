@@ -1,0 +1,89 @@
+{
+  "title": "Darkness Eater",
+  "sort_order": 105,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Darkness Eater§r, a large catfish-like creature from the void fishing grounds.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
+  "icon": {
+    "item": "tide:darkness_eater"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:darkness_eater",
+          "icon": {
+            "item": "tide:darkness_eater"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:darkness_eater",
+          "icon": {
+            "item": "tide:darkness_eater"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:darkness_eater"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:darkness_eater",
+          "icon": {
+            "item": "tide:darkness_eater"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:darkness_eater",
+          "icon": {
+            "item": "tide:darkness_eater"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:darkness_eater"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 6
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 16
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 200
+}

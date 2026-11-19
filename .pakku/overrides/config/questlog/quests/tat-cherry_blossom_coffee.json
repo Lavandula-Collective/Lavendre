@@ -1,0 +1,83 @@
+{
+  "title": "Cherry Blossom Coffee",
+  "sort_order": 120,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Cherry Blossom Coffee§r, a floral variation on a familiar coffee. It offers a different combination from the usual honey or chocolate additions.\n\n§8§oA small change can make a daily cup feel special.§r",
+  "icon": {
+    "item": "rusticdelight:cherry_blossom_coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:cherry_blossom_coffee",
+          "icon": {
+            "item": "rusticdelight:cherry_blossom_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:cherry_blossom_coffee",
+          "icon": {
+            "item": "rusticdelight:cherry_blossom_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:cherry_blossom_coffee"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-the_smell_of_coffee",
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:cherry_blossom_coffee",
+          "icon": {
+            "item": "rusticdelight:cherry_blossom_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:cherry_blossom_coffee",
+          "icon": {
+            "item": "rusticdelight:cherry_blossom_coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:cherry_blossom_coffee"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:cherry_blossom_coffee"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

@@ -1,0 +1,74 @@
+{
+  "title": "A Pot of Potsibilities",
+  "sort_order": 2,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "A §3Cooking Pot§r is enough to begin making fuller meals. Set the pot over a suitable heat source and consult its recipe book while you prepare the ingredients by hand. Other cookware can wait until you want to try it.\n\n§8§oA kitchen can grow one useful tool at a time.§r",
+  "description_completed": "You've set up a §3Cooking Pot§r, ready for soups, stews, and a first hearty meal.\n\n§8§oA kitchen can grow one useful tool at a time.§r",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_cooks_essentials",
+      "icon": {
+        "item": "kaleidoscope_cookery:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bowl",
+      "count": 3
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:kitchen_shovel"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 210
+}

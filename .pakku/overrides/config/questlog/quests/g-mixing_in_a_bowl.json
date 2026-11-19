@@ -1,0 +1,44 @@
+{
+  "title": "Mixing in a Bowl",
+  "sort_order": 20,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Crafting Bowl§r handles mixtures for baking and other kitchen preparations. Flour, yeast, and water make §3Wheat Dough§r here; sweet dough and cake dough have their own recipes.\n\nUse the bowl's recipes to choose a mixture, then take the finished dough to the baking station it needs. The same bowl also has uses beyond dough, such as making butter.\n\n§8§oIt helps to have the mixing done before the oven is ready.§r",
+  "icon": {
+    "item": "farm_and_charm:crafting_bowl"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farm_and_charm:crafting_bowl",
+      "icon": {
+        "item": "farm_and_charm:crafting_bowl"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farm_and_charm:crafting_bowl",
+      "icon": {
+        "item": "farm_and_charm:crafting_bowl"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 240
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Plate of Honey Glazed Ham",
+  "sort_order": 142,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §3Plate of Honey Glazed Ham§r, a portion of the larger glazed roast. It brings the same sweet and savory combination to a single serving.\n\n§8§oA little glaze makes an ordinary helping feel special.§r",
+  "icon": {
+    "item": "farmersdelight:honey_glazed_ham"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:honey_glazed_ham",
+          "icon": {
+            "item": "farmersdelight:honey_glazed_ham"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:honey_glazed_ham",
+          "icon": {
+            "item": "farmersdelight:honey_glazed_ham"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:honey_glazed_ham"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:honey_glazed_ham",
+          "icon": {
+            "item": "farmersdelight:honey_glazed_ham"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:honey_glazed_ham",
+          "icon": {
+            "item": "farmersdelight:honey_glazed_ham"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:honey_glazed_ham"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:honey_glazed_ham"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

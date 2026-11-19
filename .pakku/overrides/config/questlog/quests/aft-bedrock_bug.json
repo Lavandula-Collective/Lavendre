@@ -1,0 +1,83 @@
+{
+  "title": "Bedrock Bug",
+  "sort_order": 97,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Bedrock Bug§r, a small creature adapted to the depths below the Overworld.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
+  "icon": {
+    "item": "tide:bedrock_bug"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:bedrock_bug",
+          "icon": {
+            "item": "tide:bedrock_bug"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:bedrock_bug",
+          "icon": {
+            "item": "tide:bedrock_bug"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:bedrock_bug"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:bedrock_bug",
+          "icon": {
+            "item": "tide:bedrock_bug"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:bedrock_bug",
+          "icon": {
+            "item": "tide:bedrock_bug"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:bedrock_bug"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bedrock_bug"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

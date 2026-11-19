@@ -1,0 +1,83 @@
+{
+  "title": "Red Rum",
+  "sort_order": 33,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Red Rum§r, a brew with crimson fungus and nether wart among its ingredients. This version builds on a Bloody Mary rather than a plain spirit.\n\n§8§oA curious bottle is easy to remember.§r",
+  "icon": {
+    "item": "brewinandchewin:red_rum"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:red_rum",
+          "icon": {
+            "item": "brewinandchewin:red_rum"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:red_rum",
+          "icon": {
+            "item": "brewinandchewin:red_rum"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:red_rum"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_brewing",
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:red_rum",
+          "icon": {
+            "item": "brewinandchewin:red_rum"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:red_rum",
+          "icon": {
+            "item": "brewinandchewin:red_rum"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:red_rum"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:red_rum"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

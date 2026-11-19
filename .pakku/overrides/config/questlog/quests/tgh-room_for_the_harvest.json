@@ -1,0 +1,141 @@
+{
+  "title": "Room for the Harvest",
+  "sort_order": 24,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "A larger harvest is easier to arrange in §3Crop Crates or a Rice Bag§r. Prepare one of these compact storage forms to keep beside the rest of the pantry.\n\n§8§oA well-stocked pantry is a pleasant sight.§r",
+  "description_completed": "You've packed part of the harvest into a §3Crate or Rice Bag§r.\n\n§8§oA well-stocked pantry is a pleasant sight.§r",
+  "icon": {
+    "item": "farmersdelight:tomato_crate"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-a_basket_of_variety",
+      "icon": {
+        "item": "farmersdelight:cabbage"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:carrot_crate",
+          "icon": {
+            "item": "farmersdelight:carrot_crate"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:carrot_crate",
+          "icon": {
+            "item": "farmersdelight:carrot_crate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:potato_crate",
+          "icon": {
+            "item": "farmersdelight:potato_crate"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:potato_crate",
+          "icon": {
+            "item": "farmersdelight:potato_crate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:beetroot_crate",
+          "icon": {
+            "item": "farmersdelight:beetroot_crate"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:beetroot_crate",
+          "icon": {
+            "item": "farmersdelight:beetroot_crate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage_crate",
+          "icon": {
+            "item": "farmersdelight:cabbage_crate"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cabbage_crate",
+          "icon": {
+            "item": "farmersdelight:cabbage_crate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:tomato_crate",
+          "icon": {
+            "item": "farmersdelight:tomato_crate"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:tomato_crate",
+          "icon": {
+            "item": "farmersdelight:tomato_crate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:onion_crate",
+          "icon": {
+            "item": "farmersdelight:onion_crate"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:onion_crate",
+          "icon": {
+            "item": "farmersdelight:onion_crate"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:rice_bag",
+          "icon": {
+            "item": "farmersdelight:rice_bag"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:rice_bag",
+          "icon": {
+            "item": "farmersdelight:rice_bag"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:carrot_crate"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 240
+}

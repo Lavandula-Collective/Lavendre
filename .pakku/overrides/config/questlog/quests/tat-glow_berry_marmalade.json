@@ -1,0 +1,83 @@
+{
+  "title": "Glow Berry Marmalade",
+  "sort_order": 83,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Glow Berry Marmalade§r, a sweet preparation made with glow berries. It adds another fruit spread to the pantry's selection.\n\n§8§oA little variety among the jars is always welcome.§r",
+  "icon": {
+    "item": "brewinandchewin:glow_berry_marmalade"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:glow_berry_marmalade",
+          "icon": {
+            "item": "brewinandchewin:glow_berry_marmalade"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:glow_berry_marmalade",
+          "icon": {
+            "item": "brewinandchewin:glow_berry_marmalade"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:glow_berry_marmalade"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_jar_for_later",
+      "icon": {
+        "item": "bakery:strawberry_jam"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:glow_berry_marmalade",
+          "icon": {
+            "item": "brewinandchewin:glow_berry_marmalade"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:glow_berry_marmalade",
+          "icon": {
+            "item": "brewinandchewin:glow_berry_marmalade"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:glow_berry_marmalade"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:glow_berry_marmalade"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

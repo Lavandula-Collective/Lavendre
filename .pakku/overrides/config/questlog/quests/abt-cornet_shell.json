@@ -1,0 +1,83 @@
+{
+  "title": "Cornet Shell",
+  "sort_order": 88,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've discovered §3Cornet Shell§r, a hollow pastry shell ready for a filling.\n\n§8§oA little preparation makes the next bake easier.§r",
+  "icon": {
+    "item": "bakery:cornet_shell"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cornet_shell",
+          "icon": {
+            "item": "bakery:cornet_shell"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cornet_shell",
+          "icon": {
+            "item": "bakery:cornet_shell"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:cornet_shell"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:cornet_shell",
+          "icon": {
+            "item": "bakery:cornet_shell"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:cornet_shell",
+          "icon": {
+            "item": "bakery:cornet_shell"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:cornet_shell"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:cornet_shell"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

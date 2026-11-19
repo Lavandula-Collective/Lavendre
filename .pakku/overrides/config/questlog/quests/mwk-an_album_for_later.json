@@ -1,0 +1,62 @@
+{
+  "title": "An Album for Later",
+  "sort_order": 7,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "Prepare a §3Photo Album§r for your prints. Add the photographs you want to keep together and arrange the collection as you please. This milestone asks for the album itself.\n\n§8§oSome photographs are best kept together.§r",
+  "description_completed": "You've prepared a §3Photo Album§r with room for your collection.\n\n§8§oSome photographs are best kept together.§r",
+  "icon": {
+    "item": "exposure:album"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-a_print_to_hold",
+      "icon": {
+        "item": "exposure:photograph"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:album",
+          "icon": {
+            "item": "exposure:album"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:album",
+          "icon": {
+            "item": "exposure:album"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:album"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:paper",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

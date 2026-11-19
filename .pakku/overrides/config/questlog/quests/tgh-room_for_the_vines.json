@@ -1,0 +1,84 @@
+{
+  "title": "Room for the Vines",
+  "sort_order": 4,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Tomato vines can climb §3Rope§r. Place rope above a growing vine, or inspect rope already set up for the patch. Leave room for the plant to grow upward.\n\n§8§oA little height gives the garden another shape.§r",
+  "description_completed": "You've set out or inspected §3Rope§r for a climbing patch.\n\n§8§oA little height gives the garden another shape.§r",
+  "icon": {
+    "item": "farmersdelight:rope"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:tomato",
+          "icon": {
+            "item": "farmersdelight:tomato"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:tomato_seeds",
+          "icon": {
+            "item": "farmersdelight:tomato_seeds"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:tomato"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "farmersdelight:rope",
+          "icon": {
+            "item": "farmersdelight:rope"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farmersdelight:rope",
+          "icon": {
+            "item": "farmersdelight:rope"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:rope"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:rope",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

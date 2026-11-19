@@ -1,0 +1,44 @@
+{
+  "title": "Under the Stockpot Lid",
+  "sort_order": 16,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Stockpot§r is worked directly over a heat source. Add the broth base and ingredients in the order the recipe calls for, then fit a §3Stockpot Lid§r and let the meal cook. Opening the lid pauses the cooking.\n\nLike the Cooking Pot, it is a hands-on station. It has no built-in recipe book, so check the dish's recipe before you begin. A §3Recipe Record§r can help with batches you want to make again.\n\n§8§oThe lid can stay on while you set the table.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:stockpot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:stockpot",
+      "icon": {
+        "item": "kaleidoscope_cookery:stockpot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:stockpot",
+      "icon": {
+        "item": "kaleidoscope_cookery:stockpot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 240,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 220
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Nearby Feed and Water",
+  "sort_order": 22,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "Set out §3Feeding and Water Troughs§r for the animal area. The feeding trough accepts seeds for nearby animals. Inspect both troughs to organize their care in one place.\n\n§8§oA tidy animal area is easier to look after.§r",
+  "description_completed": "You've set up or inspected §3Feeding and Water Troughs§r.\n\n§8§oA tidy animal area is easier to look after.§r",
+  "icon": {
+    "item": "farm_and_charm:feeding_trough"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:feeding_trough",
+          "icon": {
+            "item": "farm_and_charm:feeding_trough"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:feeding_trough",
+          "icon": {
+            "item": "farm_and_charm:feeding_trough"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "farm_and_charm:feeding_trough",
+          "icon": {
+            "item": "farm_and_charm:feeding_trough"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:feeding_trough",
+          "icon": {
+            "item": "farm_and_charm:feeding_trough"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:feeding_trough"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:water_trough",
+          "icon": {
+            "item": "farm_and_charm:water_trough"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:water_trough",
+          "icon": {
+            "item": "farm_and_charm:water_trough"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "farm_and_charm:water_trough",
+          "icon": {
+            "item": "farm_and_charm:water_trough"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "farm_and_charm:water_trough",
+          "icon": {
+            "item": "farm_and_charm:water_trough"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:water_trough"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 240
+}

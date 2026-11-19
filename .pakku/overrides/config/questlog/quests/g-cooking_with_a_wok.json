@@ -1,0 +1,44 @@
+{
+  "title": "Cooking with a Wok",
+  "sort_order": 17,
+  "chapter": "main",
+  "translatable": true,
+  "description": "Set the §3Wok§r over a heat source, add oil and the recipe's ingredients, then stir-fry with a §3Kitchen Shovel§r and serve the finished dish. Keep what you need within reach before you start.\n\nThis is hands-on cooking, much like using a Skillet. The Wok has no built-in recipe book; check the recipe separately, or use a §3Recipe Record§r for a familiar dish.\n\n§8§oA clear counter makes cooking a little easier.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:pot",
+      "icon": {
+        "item": "kaleidoscope_cookery:pot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:pot",
+      "icon": {
+        "item": "kaleidoscope_cookery:pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Mutton Chops",
+  "sort_order": 23,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Cooked Mutton Chops§r, smaller cuts of mutton cooked into handy portions. They offer the same rich flavor in a size that's easy to serve.\n\n§8§oA few chops make a good start to supper.§r",
+  "icon": {
+    "item": "farmersdelight:cooked_mutton_chops"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_mutton_chops",
+          "icon": {
+            "item": "farmersdelight:cooked_mutton_chops"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_mutton_chops",
+          "icon": {
+            "item": "farmersdelight:cooked_mutton_chops"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_mutton_chops"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cooked_mutton_chops",
+          "icon": {
+            "item": "farmersdelight:cooked_mutton_chops"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooked_mutton_chops",
+          "icon": {
+            "item": "farmersdelight:cooked_mutton_chops"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cooked_mutton_chops"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:cooked_mutton_chops"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Onion Soup",
+  "sort_order": 152,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Onion Soup§r, a savory bowl made around a familiar kitchen staple. Onions need little company to make a comforting soup.\n\n§8§oA good meal can begin with what's already in the pantry.§r",
+  "icon": {
+    "item": "farm_and_charm:onion_soup"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:onion_soup",
+          "icon": {
+            "item": "farm_and_charm:onion_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:onion_soup",
+          "icon": {
+            "item": "farm_and_charm:onion_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:onion_soup"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:onion_soup",
+          "icon": {
+            "item": "farm_and_charm:onion_soup"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:onion_soup",
+          "icon": {
+            "item": "farm_and_charm:onion_soup"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:onion_soup"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:onion_soup"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

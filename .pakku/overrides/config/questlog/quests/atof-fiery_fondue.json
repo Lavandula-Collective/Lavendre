@@ -1,0 +1,83 @@
+{
+  "title": "Fiery Fondue",
+  "sort_order": 182,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Fiery Fondue§r, a serving taken from the larger fondue pot. It brings the rich mixture into a bowl of its own.\n\n§8§oA small helping is a good way to enjoy something rich.§r",
+  "icon": {
+    "item": "brewinandchewin:fiery_fondue"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:fiery_fondue",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:fiery_fondue",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:fiery_fondue"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:fiery_fondue",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:fiery_fondue",
+          "icon": {
+            "item": "brewinandchewin:fiery_fondue"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:fiery_fondue"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:fiery_fondue"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

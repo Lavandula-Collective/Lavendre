@@ -1,0 +1,42 @@
+{
+  "title": "Sealed and Ready",
+  "sort_order": 387,
+  "chapter": "letters_from_afar",
+  "translatable": true,
+  "description": "Apply a seal to a letter or parcel. The seal helps verify its author and whether it has been opened. Earlier seals also count toward this milestone.\n\n§8§oA little care goes into sending something away.§r",
+  "description_completed": "You've applied a seal to your correspondence.\n\n§8§oA little care goes into sending something away.§r",
+  "icon": {
+    "item": "envelope:sealed_letter"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lfa-a_seal_of_your_own",
+      "icon": {
+        "item": "envelope:seal_stamp"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "envelope:seals_applied",
+      "icon": {
+        "item": "envelope:sealed_letter"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

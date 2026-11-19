@@ -1,0 +1,83 @@
+{
+  "title": "Bone Broth",
+  "sort_order": 114,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Bone Broth§r, a simple broth made with bones. It's a practical way to get more from the ingredients already in the kitchen.\n\n§8§oA patient simmer is sometimes all a pot needs.§r",
+  "icon": {
+    "item": "farmersdelight:bone_broth"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:bone_broth",
+          "icon": {
+            "item": "farmersdelight:bone_broth"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:bone_broth",
+          "icon": {
+            "item": "farmersdelight:bone_broth"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:bone_broth"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:bone_broth",
+          "icon": {
+            "item": "farmersdelight:bone_broth"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:bone_broth",
+          "icon": {
+            "item": "farmersdelight:bone_broth"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:bone_broth"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:bone_broth"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

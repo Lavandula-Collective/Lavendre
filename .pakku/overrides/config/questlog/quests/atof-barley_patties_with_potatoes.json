@@ -1,0 +1,83 @@
+{
+  "title": "Barley Patty with Potatoes",
+  "sort_order": 157,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Barley Patty with Potatoes§r, a grain-based patty served with a familiar root vegetable. It makes a hearty plate from modest ingredients.\n\n§8§oThere's plenty to enjoy in a meal from the fields.§r",
+  "icon": {
+    "item": "farm_and_charm:barley_patties_with_potatoes"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:barley_patties_with_potatoes",
+          "icon": {
+            "item": "farm_and_charm:barley_patties_with_potatoes"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:barley_patties_with_potatoes",
+          "icon": {
+            "item": "farm_and_charm:barley_patties_with_potatoes"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:barley_patties_with_potatoes"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:barley_patties_with_potatoes",
+          "icon": {
+            "item": "farm_and_charm:barley_patties_with_potatoes"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farm_and_charm:barley_patties_with_potatoes",
+          "icon": {
+            "item": "farm_and_charm:barley_patties_with_potatoes"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farm_and_charm:barley_patties_with_potatoes"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:barley_patties_with_potatoes"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

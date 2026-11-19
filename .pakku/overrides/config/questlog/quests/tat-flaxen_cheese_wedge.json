@@ -1,0 +1,83 @@
+{
+  "title": "Flaxen Cheese Wedge",
+  "sort_order": 131,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained a §3Flaxen Cheese Wedge§r, a portion cut from the larger wheel. It makes a simple bite on its own or an easy addition to lunch.\n\n§8§oA small wedge is enough for a pleasant snack.§r",
+  "icon": {
+    "item": "brewinandchewin:flaxen_cheese_wedge"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:flaxen_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wedge"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:flaxen_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wedge"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:flaxen_cheese_wedge"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_slice_for_later",
+      "icon": {
+        "item": "brewinandchewin:flaxen_cheese_wedge"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:flaxen_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wedge"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:flaxen_cheese_wedge",
+          "icon": {
+            "item": "brewinandchewin:flaxen_cheese_wedge"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:flaxen_cheese_wedge"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:flaxen_cheese_wedge"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

@@ -1,0 +1,92 @@
+{
+  "title": "A Vessel Ready",
+  "sort_order": 7,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Complete any one of the ship discoveries in this chapter. A vessel you have obtained is enough for this milestone; there is no need to build every kind before setting out.\n\n§8§oThe first voyage can be a short one.§r",
+  "description_completed": "You've obtained a vessel for your plans on the water.\n\n§8§oThe first voyage can be a short one.§r",
+  "icon": {
+    "item": "smallships:oak_cog"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-down_at_the_dockyard",
+      "icon": {
+        "item": "smallships:dockyard"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:btgg-cog",
+          "icon": {
+            "item": "smallships:oak_cog"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:btgg-galley",
+          "icon": {
+            "item": "smallships:oak_galley"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:btgg-dhow",
+          "icon": {
+            "item": "smallships:oak_dhow"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:btgg-drakkar",
+          "icon": {
+            "item": "smallships:oak_drakkar"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:btgg-brigg",
+          "icon": {
+            "item": "smallships:oak_brigg"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:btgg-caravel",
+          "icon": {
+            "item": "smallships:oak_caravel"
+          }
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:btgg-galleon",
+          "icon": {
+            "item": "smallships:oak_galleon"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:oak_cog"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 240
+}

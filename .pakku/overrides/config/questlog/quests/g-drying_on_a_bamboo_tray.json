@@ -1,0 +1,44 @@
+{
+  "title": "Drying on a Bamboo Tray",
+  "sort_order": 38,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Bamboo Tray§r dries tea leaves in successive stages. Fresh green leaves become §3Dried Green Tea§r. Dry the green tea again for §3Dried Oolong Tea§r, then dry oolong once more for §3Dried Black Tea§r. Each step keeps the same number of leaves and takes about a minute and a half.\n\nUse a dry, sheltered spot and collect the preparation your drink needs. A §3Wooden or Copper Silo§r follows the same leaf sequence for batches prepared inside the silo.\n\n§8§oA small space beside the kitchen can serve the tea shelf.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:bamboo_tray"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:bamboo_tray",
+      "icon": {
+        "item": "kaleidoscope_cookery:bamboo_tray"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:bamboo_tray",
+      "icon": {
+        "item": "kaleidoscope_cookery:bamboo_tray"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 320,
+  "panel_height": 270,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 240
+}

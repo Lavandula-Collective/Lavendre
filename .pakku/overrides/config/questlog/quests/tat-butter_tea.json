@@ -1,0 +1,83 @@
+{
+  "title": "Butter Tea",
+  "sort_order": 102,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Butter Tea§r, a richer preparation that pairs tea with butter. It offers a substantial change from an ordinary plain infusion.\n\n§8§oA small cup is a comfortable amount for something rich.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:butter_tea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:butter_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:butter_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:butter_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:butter_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:butter_tea"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:butter_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:butter_tea"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:butter_tea",
+          "icon": {
+            "item": "kaleidoscope_cookery:butter_tea"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:butter_tea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:butter_tea"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

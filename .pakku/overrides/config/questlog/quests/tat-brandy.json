@@ -1,0 +1,83 @@
+{
+  "title": "Brandy",
+  "sort_order": 42,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Brandy§r, a cellar drink whose preparation includes grape juice and apple. The fruit pairing makes a different choice from a plain wine.\n\n§8§oA small glass suits an unhurried conversation.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:brandy"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:brandy",
+          "icon": {
+            "item": "kaleidoscope_tavern:brandy"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:brandy",
+          "icon": {
+            "item": "kaleidoscope_tavern:brandy"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:brandy"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-from_vine_to_bottle",
+      "icon": {
+        "item": "kaleidoscope_tavern:barrel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:brandy",
+          "icon": {
+            "item": "kaleidoscope_tavern:brandy"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:brandy",
+          "icon": {
+            "item": "kaleidoscope_tavern:brandy"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:brandy"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:brandy"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

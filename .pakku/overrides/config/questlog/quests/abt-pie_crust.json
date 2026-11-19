@@ -1,0 +1,83 @@
+{
+  "title": "Pie Crust",
+  "sort_order": 43,
+  "chapter": "a_bakers_tale",
+  "translatable": true,
+  "description": "You've obtained a §3Pie Crust§r, a pastry base for a larger dessert. Even before the filling, the shaped dough shows part of the baker's work.\n\n§8§oA good pie starts with a little care at the baking board.§r",
+  "icon": {
+    "item": "farmersdelight:pie_crust"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:pie_crust",
+          "icon": {
+            "item": "farmersdelight:pie_crust"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:pie_crust",
+          "icon": {
+            "item": "farmersdelight:pie_crust"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:pie_crust"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-the_bakers_touch",
+      "icon": {
+        "item": "farm_and_charm:stove"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:pie_crust",
+          "icon": {
+            "item": "farmersdelight:pie_crust"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:pie_crust",
+          "icon": {
+            "item": "farmersdelight:pie_crust"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:pie_crust"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:pie_crust"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

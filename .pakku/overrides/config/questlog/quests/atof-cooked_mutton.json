@@ -1,0 +1,83 @@
+{
+  "title": "Cooked Mutton",
+  "sort_order": 22,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Cooked Mutton§r, a hearty meat with a full, savory flavor. A simple preparation is enough to make it a meal.\n\n§8§oThere's no need to make every supper elaborate.§r",
+  "icon": {
+    "item": "minecraft:cooked_mutton"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:cooked_mutton",
+          "icon": {
+            "item": "minecraft:cooked_mutton"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:cooked_mutton",
+          "icon": {
+            "item": "minecraft:cooked_mutton"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:cooked_mutton"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:cooked_mutton",
+          "icon": {
+            "item": "minecraft:cooked_mutton"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "minecraft:cooked_mutton",
+          "icon": {
+            "item": "minecraft:cooked_mutton"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:cooked_mutton"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:cooked_mutton"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

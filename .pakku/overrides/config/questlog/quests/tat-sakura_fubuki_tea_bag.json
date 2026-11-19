@@ -1,0 +1,83 @@
+{
+  "title": "Sakura Fubuki Tea Bag",
+  "sort_order": 112,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered a §3Sakura Fubuki Tea Bag§r, a portion of the named tea gathered into a bag. It's a simple addition to the supplies kept beside the teapot.\n\n§8§oSomething pleasant to have ready when company arrives.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_warm_cup",
+      "icon": {
+        "item": "herbalbrews:tea_kettle"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag",
+          "icon": {
+            "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Kinilaw",
+  "sort_order": 125,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §3Kinilaw§r, a fish preparation with onion, garlic, ginger, and lemongrass. It offers a different combination of flavors from a plain cooked fish dish.\n\n§8§oA welcome change from the usual fish supper.§r",
+  "icon": {
+    "item": "ubesdelight:kinilaw"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:kinilaw",
+          "icon": {
+            "item": "ubesdelight:kinilaw"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:kinilaw",
+          "icon": {
+            "item": "ubesdelight:kinilaw"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:kinilaw"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:kinilaw",
+          "icon": {
+            "item": "ubesdelight:kinilaw"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:kinilaw",
+          "icon": {
+            "item": "ubesdelight:kinilaw"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:kinilaw"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:kinilaw"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

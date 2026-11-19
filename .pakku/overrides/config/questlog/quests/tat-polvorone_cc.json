@@ -1,0 +1,83 @@
+{
+  "title": "Cookies and Cream Polvorone",
+  "sort_order": 228,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Cookies and Cream Polvorone§r, adding a familiar dessert pairing to the small confection. Its compact portion makes an easy little treat.\n\n§8§oA small sweet can be plenty after lunch.§r",
+  "icon": {
+    "item": "ubesdelight:polvorone_cc"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone_cc",
+          "icon": {
+            "item": "ubesdelight:polvorone_cc"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone_cc",
+          "icon": {
+            "item": "ubesdelight:polvorone_cc"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:polvorone_cc"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-small_crumbly_treats",
+      "icon": {
+        "item": "ubesdelight:polvorone"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone_cc",
+          "icon": {
+            "item": "ubesdelight:polvorone_cc"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone_cc",
+          "icon": {
+            "item": "ubesdelight:polvorone_cc"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:polvorone_cc"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:polvorone_cc"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 200
+}

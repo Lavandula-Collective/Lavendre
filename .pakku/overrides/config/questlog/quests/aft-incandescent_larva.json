@@ -1,0 +1,83 @@
+{
+  "title": "Incandescent Larva",
+  "sort_order": 96,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've obtained §3Incandescent Larva§r, a small creature with translucent, glowing skin.\n\n§8§oEven here, there is time to watch the line.§r",
+  "icon": {
+    "item": "tide:incandescent_larva"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:incandescent_larva",
+          "icon": {
+            "item": "tide:incandescent_larva"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:incandescent_larva",
+          "icon": {
+            "item": "tide:incandescent_larva"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:incandescent_larva"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:incandescent_larva",
+          "icon": {
+            "item": "tide:incandescent_larva"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:incandescent_larva",
+          "icon": {
+            "item": "tide:incandescent_larva"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:incandescent_larva"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:incandescent_larva"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

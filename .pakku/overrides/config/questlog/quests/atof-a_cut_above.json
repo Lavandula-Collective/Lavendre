@@ -1,0 +1,56 @@
+{
+  "title": "A Cut Above",
+  "sort_order": 8,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Good cooking often begins with careful preparation. Craft a §3Cutting Board§r to process ingredients using different tools, allowing you to prepare food more efficiently and discover additional uses for what you've gathered.\n\n§8§oA little preparation goes a long way toward making something delicious.§r",
+  "description_completed": "You've crafted a §3Cutting Board§r, an essential tool for preparing ingredients before they find their way into a meal. With the right tools and a little care, even the simplest ingredients can be put to good use.\n\n§8§oEvery wonderful dish begins with a little preparation.§r",
+  "icon": {
+    "item": "farmersdelight:cutting_board"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-let_them_cook_now",
+      "icon": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    },
+    {
+      "type": "questlog:item_use",
+      "item": "farmersdelight:steak_and_potatoes",
+      "icon": {
+        "item": "farmersdelight:steak_and_potatoes"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "farmersdelight:cutting_board",
+      "icon": "farmersdelight:cutting_board"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:iron_knife"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:iron_kitchen_knife"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

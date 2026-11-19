@@ -1,0 +1,83 @@
+{
+  "title": "Vodka",
+  "sort_order": 59,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Vodka§r, a clear spirit among the tavern's bottles. This version is brewed from potatoes rather than a fruit juice.\n\n§8§oA simple bottle with a place behind the counter.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:vodka"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:vodka",
+          "icon": {
+            "item": "kaleidoscope_tavern:vodka"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:vodka",
+          "icon": {
+            "item": "kaleidoscope_tavern:vodka"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:vodka"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-from_vine_to_bottle",
+      "icon": {
+        "item": "kaleidoscope_tavern:barrel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:vodka",
+          "icon": {
+            "item": "kaleidoscope_tavern:vodka"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:vodka",
+          "icon": {
+            "item": "kaleidoscope_tavern:vodka"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:vodka"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:vodka"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

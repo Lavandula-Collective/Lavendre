@@ -1,0 +1,87 @@
+{
+  "title": "Down at the Dockyard",
+  "sort_order": 6,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Prepare a §3Dockyard§r, or use one already placed, to explore the ships available to build. Compare the vessels and their material requirements before choosing a project.\n\n§8§oA voyage can begin with a place to build.§r",
+  "description_completed": "A §3Dockyard§r is available for planning a vessel.\n\n§8§oA voyage can begin with a place to build.§r",
+  "icon": {
+    "item": "smallships:dockyard"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-beyond_the_gate",
+      "icon": {
+        "item": "backpacked:backpack"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "smallships:dockyard",
+              "icon": {
+                "item": "smallships:dockyard"
+              }
+            },
+            {
+              "type": "questlog:item_craft",
+              "item": "smallships:dockyard",
+              "icon": {
+                "item": "smallships:dockyard"
+              }
+            }
+          ],
+          "icon": {
+            "item": "smallships:dockyard"
+          }
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:block_place",
+              "block": "smallships:dockyard",
+              "icon": {
+                "item": "smallships:dockyard"
+              }
+            },
+            {
+              "type": "questlog:block_interact",
+              "block": "smallships:dockyard",
+              "icon": {
+                "item": "smallships:dockyard"
+              }
+            }
+          ],
+          "icon": {
+            "item": "smallships:dockyard"
+          }
+        }
+      ],
+      "icon": {
+        "item": "smallships:dockyard"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 240
+}

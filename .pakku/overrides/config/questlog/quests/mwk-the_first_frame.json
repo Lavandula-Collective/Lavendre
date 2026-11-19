@@ -1,0 +1,42 @@
+{
+  "title": "The First Frame",
+  "sort_order": 3,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "Take a photograph with your loaded §3Camera§r. Choose a subject and let the camera expose a frame. Earlier photographs also count toward this milestone.\n\n§8§oA familiar view can look different through a camera.§r",
+  "description_completed": "You've exposed your first frame. The film can now carry a moment home with you.\n\n§8§oA familiar view can look different through a camera.§r",
+  "icon": {
+    "item": "exposure:camera"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:mwk-a_roll_to_begin",
+      "icon": {
+        "item": "exposure:black_and_white_film"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "exposure:film_frames_exposed",
+      "icon": {
+        "item": "exposure:camera"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

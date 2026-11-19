@@ -1,0 +1,197 @@
+{
+  "title": "A Table to Gather Round",
+  "sort_order": 1,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Place or use a §3Table§r for meals and other small gatherings. Any of its wood variants counts; leave enough room around it for the seating you want.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §3Table§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "icon": {
+    "item": "handcrafted:oak_table"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:acacia_table",
+          "icon": {
+            "item": "handcrafted:acacia_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:acacia_table",
+          "icon": {
+            "item": "handcrafted:acacia_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:bamboo_table",
+          "icon": {
+            "item": "handcrafted:bamboo_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:bamboo_table",
+          "icon": {
+            "item": "handcrafted:bamboo_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:birch_table",
+          "icon": {
+            "item": "handcrafted:birch_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:birch_table",
+          "icon": {
+            "item": "handcrafted:birch_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:cherry_table",
+          "icon": {
+            "item": "handcrafted:cherry_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:cherry_table",
+          "icon": {
+            "item": "handcrafted:cherry_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:crimson_table",
+          "icon": {
+            "item": "handcrafted:crimson_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:crimson_table",
+          "icon": {
+            "item": "handcrafted:crimson_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:dark_oak_table",
+          "icon": {
+            "item": "handcrafted:dark_oak_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:dark_oak_table",
+          "icon": {
+            "item": "handcrafted:dark_oak_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:jungle_table",
+          "icon": {
+            "item": "handcrafted:jungle_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:jungle_table",
+          "icon": {
+            "item": "handcrafted:jungle_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:mangrove_table",
+          "icon": {
+            "item": "handcrafted:mangrove_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:mangrove_table",
+          "icon": {
+            "item": "handcrafted:mangrove_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:oak_table",
+          "icon": {
+            "item": "handcrafted:oak_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:oak_table",
+          "icon": {
+            "item": "handcrafted:oak_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:spruce_table",
+          "icon": {
+            "item": "handcrafted:spruce_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:spruce_table",
+          "icon": {
+            "item": "handcrafted:spruce_table"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:warped_table",
+          "icon": {
+            "item": "handcrafted:warped_table"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:warped_table",
+          "icon": {
+            "item": "handcrafted:warped_table"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_table"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 270,
+  "panel_height": 240
+}

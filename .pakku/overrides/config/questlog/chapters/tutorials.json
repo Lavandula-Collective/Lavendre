@@ -1,0 +1,7 @@
+{
+  "name": "Tutorials",
+  "icon": {
+    "item": "minecraft:knowledge_book"
+  },
+  "order": 1
+}

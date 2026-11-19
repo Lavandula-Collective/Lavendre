@@ -1,0 +1,83 @@
+{
+  "title": "Pale Jane",
+  "sort_order": 27,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Pale Jane§r, a rice-wine brew made with honey, bark, flowers, and sugar. It's a more elaborate mixture than the simple wine it begins with.\n\n§8§oA patient brewer has plenty of small additions to consider.§r",
+  "icon": {
+    "item": "brewinandchewin:pale_jane"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pale_jane",
+          "icon": {
+            "item": "brewinandchewin:pale_jane"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pale_jane",
+          "icon": {
+            "item": "brewinandchewin:pale_jane"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pale_jane"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_little_brewing",
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:pale_jane",
+          "icon": {
+            "item": "brewinandchewin:pale_jane"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:pale_jane",
+          "icon": {
+            "item": "brewinandchewin:pale_jane"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:pale_jane"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "brewinandchewin:pale_jane"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

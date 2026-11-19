@@ -1,0 +1,83 @@
+{
+  "title": "Obsidian Pike",
+  "sort_order": 110,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Obsidian Pike§r, a pike with an unusually hard, stone-like body.\n\n§8§oThe banks here are rather warmer than usual.§r",
+  "icon": {
+    "item": "tide:obsidian_pike"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:obsidian_pike",
+          "icon": {
+            "item": "tide:obsidian_pike"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:obsidian_pike",
+          "icon": {
+            "item": "tide:obsidian_pike"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:obsidian_pike"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:obsidian_pike",
+          "icon": {
+            "item": "tide:obsidian_pike"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:obsidian_pike",
+          "icon": {
+            "item": "tide:obsidian_pike"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:obsidian_pike"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:obsidian_pike"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Kelp Roll Slice",
+  "sort_order": 71,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §3Kelp Roll Slice§r, a small portion cut from a larger roll. The cut shows the filling inside its kelp wrapping.\n\n§8§oA neat slice makes the careful work easy to see.§r",
+  "icon": {
+    "item": "farmersdelight:kelp_roll_slice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:kelp_roll_slice",
+          "icon": {
+            "item": "farmersdelight:kelp_roll_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:kelp_roll_slice",
+          "icon": {
+            "item": "farmersdelight:kelp_roll_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:kelp_roll_slice"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:kelp_roll_slice",
+          "icon": {
+            "item": "farmersdelight:kelp_roll_slice"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:kelp_roll_slice",
+          "icon": {
+            "item": "farmersdelight:kelp_roll_slice"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:kelp_roll_slice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:kelp_roll_slice"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

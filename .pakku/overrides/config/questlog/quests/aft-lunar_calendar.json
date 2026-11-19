@@ -1,0 +1,44 @@
+{
+  "title": "Lunar Calendar",
+  "sort_order": 17,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "The moon has long guided those who make their living by the water. Craft a §3Lunar Calendar§r to keep track of its phases and observe the changing nights.\n\n§8§oEven the quietest waters follow the rhythm of the moon.§r",
+  "icon": {
+    "item": "tide:lunar_calendar"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-the_anglers_workbench",
+      "icon": {
+        "item": "tide:angling_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "tide:lunar_calendar",
+      "icon": {
+        "item": "tide:lunar_calendar"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 50
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 2
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 210
+}

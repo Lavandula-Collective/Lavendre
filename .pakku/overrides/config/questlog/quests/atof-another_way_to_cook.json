@@ -1,0 +1,69 @@
+{
+  "title": "Another Way to Cook",
+  "sort_order": 6,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Set up a §3Wok§r to explore its stir-fry recipes. Work with oil, ingredients, and a Kitchen Shovel directly over the heat. Keep the recipe nearby; the Wok has no built-in recipe book.\n\n§8§oA familiar ingredient can be prepared in more than one way.§r",
+  "description_completed": "You've prepared a §3Wok§r for hands-on stir-frying.\n\n§8§oA familiar ingredient can be prepared in more than one way.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:pot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-let_them_cook_now",
+      "icon": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:pot",
+          "icon": {
+            "item": "kaleidoscope_cookery:pot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:pot",
+          "icon": {
+            "item": "kaleidoscope_cookery:pot"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "kaleidoscope_cookery:pot",
+          "icon": {
+            "item": "kaleidoscope_cookery:pot"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:pot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 210
+}

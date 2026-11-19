@@ -1,0 +1,74 @@
+{
+  "title": "Keeping the Right Temperature",
+  "sort_order": 31,
+  "chapter": "main",
+  "translatable": true,
+  "description": "Fermentation recipes can call for different temperatures. A §3Heating Cask§r and an §3Ice Crate§r help adjust conditions around a Keg. Check the recipe's temperature range and the Keg's current reading when setting up a batch.\n\nA warmer batch is not always a better batch; give each recipe the conditions it asks for.\n\n§8§oA little attention at the start saves a batch later.§r",
+  "icon": {
+    "item": "brewinandchewin:heating_cask"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:heating_cask",
+          "icon": {
+            "item": "brewinandchewin:heating_cask"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:ice_crate",
+          "icon": {
+            "item": "brewinandchewin:ice_crate"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:heating_cask"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:heating_cask",
+          "icon": {
+            "item": "brewinandchewin:heating_cask"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:ice_crate",
+          "icon": {
+            "item": "brewinandchewin:ice_crate"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:heating_cask"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 230,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 250
+}

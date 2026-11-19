@@ -1,0 +1,83 @@
+{
+  "title": "Chocolate Spread",
+  "sort_order": 81,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Chocolate Spread§r, a rich topping with a familiar cocoa flavor. It makes plain bread into something closer to a little treat.\n\n§8§oA small spoonful is enough to make breakfast sweeter.§r",
+  "icon": {
+    "item": "bakery:chocolate_jam"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:chocolate_jam",
+          "icon": {
+            "item": "bakery:chocolate_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:chocolate_jam",
+          "icon": {
+            "item": "bakery:chocolate_jam"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:chocolate_jam"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-a_jar_for_later",
+      "icon": {
+        "item": "bakery:strawberry_jam"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "bakery:chocolate_jam",
+          "icon": {
+            "item": "bakery:chocolate_jam"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "bakery:chocolate_jam",
+          "icon": {
+            "item": "bakery:chocolate_jam"
+          }
+        }
+      ],
+      "icon": {
+        "item": "bakery:chocolate_jam"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "bakery:chocolate_jam"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 240,
+  "panel_height": 200
+}

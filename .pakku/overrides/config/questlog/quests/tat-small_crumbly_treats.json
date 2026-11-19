@@ -1,0 +1,156 @@
+{
+  "title": "Small, Crumbly Treats",
+  "sort_order": 21,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Grain, sweetness, and milk powder make the beginning of §3Polvorone§r. Prepare the raw mixture in a cooking pot, then finish it with the baking mat recipe. Ube, pinipig, and cookies-and-cream variations offer a little variety.\n\n§8§oA small sweet is a pleasant thing to have ready.§r",
+  "description_completed": "You've prepared a §3Polvorone§r mixture or one of the finished sweets.\n\n§8§oA small sweet is a pleasant thing to have ready.§r",
+  "icon": {
+    "item": "ubesdelight:polvorone"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:abt-a_place_for_dough",
+      "icon": {
+        "item": "ubesdelight:baking_mat_bamboo"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:milk_powder",
+          "icon": {
+            "item": "ubesdelight:milk_powder"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:milk_powder"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone",
+          "icon": {
+            "item": "ubesdelight:polvorone"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone",
+          "icon": {
+            "item": "ubesdelight:polvorone"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone_pinipig",
+          "icon": {
+            "item": "ubesdelight:polvorone_pinipig"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone_pinipig",
+          "icon": {
+            "item": "ubesdelight:polvorone_pinipig"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone_ube",
+          "icon": {
+            "item": "ubesdelight:polvorone_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone_ube",
+          "icon": {
+            "item": "ubesdelight:polvorone_ube"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone_cc",
+          "icon": {
+            "item": "ubesdelight:polvorone_cc"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone_cc",
+          "icon": {
+            "item": "ubesdelight:polvorone_cc"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:raw_polvorone",
+          "icon": {
+            "item": "ubesdelight:raw_polvorone"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:raw_polvorone",
+          "icon": {
+            "item": "ubesdelight:raw_polvorone"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:raw_polvorone_pinipig",
+          "icon": {
+            "item": "ubesdelight:raw_polvorone_pinipig"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:raw_polvorone_pinipig",
+          "icon": {
+            "item": "ubesdelight:raw_polvorone_pinipig"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:raw_polvorone_ube",
+          "icon": {
+            "item": "ubesdelight:raw_polvorone_ube"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:raw_polvorone_ube",
+          "icon": {
+            "item": "ubesdelight:raw_polvorone_ube"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:polvorone"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 240
+}

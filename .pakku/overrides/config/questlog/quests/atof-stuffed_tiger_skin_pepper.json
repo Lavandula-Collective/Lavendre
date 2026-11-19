@@ -1,0 +1,83 @@
+{
+  "title": "Stuffed Tiger Skin Pepper",
+  "sort_order": 240,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've found a §3Stuffed Tiger Skin Pepper§r, a pepper with a savory filling tucked inside. The vegetable makes a handy container as well as part of the dish.\n\n§8§oA simple filling makes this pepper a fuller meal.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper",
+          "icon": {
+            "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper",
+          "icon": {
+            "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper",
+          "icon": {
+            "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper",
+          "icon": {
+            "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

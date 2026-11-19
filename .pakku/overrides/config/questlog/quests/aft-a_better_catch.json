@@ -1,0 +1,51 @@
+{
+  "title": "A Better Catch",
+  "sort_order": 2,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "hide_when_completed": true,
+  "description": "A humble fishing rod can only take you so far. Upgrade your §3Stone Fishing Rod§r into an §fIron Fishing Rod§r for a sturdier companion on your fishing trips.\n\n§8§oStronger equipment may help you reel in catches that once got away.§r",
+  "icon": {
+    "item": "tide:iron_fishing_rod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_firmer_foundation",
+      "icon": {
+        "item": "tide:stone_fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "tide:iron_fishing_rod",
+      "icon": "tide:iron_fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 6,
+      "icon": "minecraft:experience_bottle",
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:iron_bobber"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 220
+}

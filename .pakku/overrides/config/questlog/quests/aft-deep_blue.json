@@ -1,0 +1,83 @@
+{
+  "title": "Deep Blue",
+  "sort_order": 101,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Deep Blue§r, a hardy fish with a tough outer skin.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
+  "icon": {
+    "item": "tide:deep_blue"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:deep_blue",
+          "icon": {
+            "item": "tide:deep_blue"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:deep_blue",
+          "icon": {
+            "item": "tide:deep_blue"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:deep_blue"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:deep_blue",
+          "icon": {
+            "item": "tide:deep_blue"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:deep_blue",
+          "icon": {
+            "item": "tide:deep_blue"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:deep_blue"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:deep_blue"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

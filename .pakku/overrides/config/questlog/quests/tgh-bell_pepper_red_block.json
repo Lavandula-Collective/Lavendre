@@ -1,0 +1,83 @@
+{
+  "title": "Giant Red Bell Pepper",
+  "sort_order": 72,
+  "chapter": "the_gentle_harvest",
+  "translatable": true,
+  "description": "You've discovered §3Giant Red Bell Pepper§r, one of the garden's colorful bell pepper varieties.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "icon": {
+    "item": "rusticdelight:bell_pepper_red_block"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:bell_pepper_red_block",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_red_block"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:bell_pepper_red_block",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_red_block"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:bell_pepper_red_block"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tgh-beyond_the_wheat_field",
+      "icon": {
+        "item": "farmersdelight:tomato_seeds"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:bell_pepper_red_block",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_red_block"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "rusticdelight:bell_pepper_red_block",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_red_block"
+          }
+        }
+      ],
+      "icon": {
+        "item": "rusticdelight:bell_pepper_red_block"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "rusticdelight:bell_pepper_red_block"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 260,
+  "panel_height": 200
+}

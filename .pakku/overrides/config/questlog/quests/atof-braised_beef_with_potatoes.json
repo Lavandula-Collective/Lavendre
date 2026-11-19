@@ -1,0 +1,83 @@
+{
+  "title": "Braised Beef with Potatoes",
+  "sort_order": 205,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered §3Braised Beef with Potatoes§r, a hearty pairing of meat and a familiar vegetable. The braised preparation brings them together in a rich, savory dish.\n\n§8§oA supper that suits a little time at the table.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:braised_beef_with_potatoes",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:braised_beef_with_potatoes",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:braised_beef_with_potatoes",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:braised_beef_with_potatoes",
+          "icon": {
+            "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 290,
+  "panel_height": 200
+}

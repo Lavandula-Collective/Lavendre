@@ -1,0 +1,83 @@
+{
+  "title": "Coffee",
+  "sort_order": 121,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've obtained §3Coffee§r, a familiar drink with a roasted flavor. A plain cup has a place of its own among sweeter refreshments.\n\n§8§oA comfortable chair makes a coffee break even better.§r",
+  "icon": {
+    "item": "herbalbrews:coffee"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:coffee",
+          "icon": {
+            "item": "herbalbrews:coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:coffee",
+          "icon": {
+            "item": "herbalbrews:coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-the_smell_of_coffee",
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "herbalbrews:coffee",
+          "icon": {
+            "item": "herbalbrews:coffee"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "herbalbrews:coffee",
+          "icon": {
+            "item": "herbalbrews:coffee"
+          }
+        }
+      ],
+      "icon": {
+        "item": "herbalbrews:coffee"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "herbalbrews:coffee"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

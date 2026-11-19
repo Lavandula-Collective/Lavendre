@@ -1,0 +1,89 @@
+{
+  "title": "Windbass",
+  "sort_order": 95,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Windbass§r, an unusually quick fish from the underground fishing grounds.\n\n§8§oA little patience goes a long way beside an underground pool.§r",
+  "icon": {
+    "item": "tide:windbass"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:windbass",
+          "icon": {
+            "item": "tide:windbass"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:windbass",
+          "icon": {
+            "item": "tide:windbass"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:windbass"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:windbass",
+          "icon": {
+            "item": "tide:windbass"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:windbass",
+          "icon": {
+            "item": "tide:windbass"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:windbass"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 6
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 16
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

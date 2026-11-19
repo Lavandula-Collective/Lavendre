@@ -1,0 +1,183 @@
+{
+  "title": "A Reason to Keep It",
+  "sort_order": 0,
+  "chapter": "moments_worth_keeping",
+  "translatable": true,
+  "description": "A camera gives you another reason to stop along the way. Read this page to begin keeping photographs, from a first roll of film to prints and an album. The choice of subjects is yours.\n\n§8§oSome days are worth remembering just as they were.§r",
+  "description_completed": "You've begun a collection of photographs. There is no prescribed subject; a familiar room can be as worth keeping as a distant view.\n\n§8§oSome days are worth remembering just as they were.§r",
+  "icon": {
+    "item": "exposure:camera"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:camera",
+          "icon": {
+            "item": "exposure:camera"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:camera",
+          "icon": {
+            "item": "exposure:camera"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:black_and_white_film",
+          "icon": {
+            "item": "exposure:black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:black_and_white_film",
+          "icon": {
+            "item": "exposure:black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:color_film",
+          "icon": {
+            "item": "exposure:color_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:color_film",
+          "icon": {
+            "item": "exposure:color_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:high_sensitivity_black_and_white_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:high_sensitivity_black_and_white_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:high_sensitivity_color_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_color_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:high_sensitivity_color_film",
+          "icon": {
+            "item": "exposure:high_sensitivity_color_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:developed_black_and_white_film",
+          "icon": {
+            "item": "exposure:developed_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:developed_black_and_white_film",
+          "icon": {
+            "item": "exposure:developed_black_and_white_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:developed_color_film",
+          "icon": {
+            "item": "exposure:developed_color_film"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:developed_color_film",
+          "icon": {
+            "item": "exposure:developed_color_film"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:photograph",
+          "icon": {
+            "item": "exposure:photograph"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:photograph",
+          "icon": {
+            "item": "exposure:photograph"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:album",
+          "icon": {
+            "item": "exposure:album"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:album",
+          "icon": {
+            "item": "exposure:album"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "exposure:lightroom",
+          "icon": {
+            "item": "exposure:lightroom"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "exposure:lightroom",
+          "icon": {
+            "item": "exposure:lightroom"
+          }
+        }
+      ],
+      "icon": {
+        "item": "exposure:camera"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "icon": {
+        "item": "exposure:camera"
+      },
+      "quest": "questlog:mwk-a_reason_to_keep_it"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 200
+}

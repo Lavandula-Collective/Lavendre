@@ -1,0 +1,44 @@
+{
+  "title": "At the Cutting Board",
+  "sort_order": 21,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §3Cutting Board§r gives ingredients a place to be prepared by hand. Place the ingredient on the board and use the tool required by its recipe. Knives handle many kitchen preparations, while other recipes may call for a different tool.\n\nThe board also supports assembled dishes. Check their ingredient order before you begin, and leave space nearby for the finished food.\n\n§8§oA little preparation keeps the rest of cooking unhurried.§r",
+  "icon": {
+    "item": "farmersdelight:cutting_board"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farmersdelight:cutting_board",
+      "icon": {
+        "item": "farmersdelight:cutting_board"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farmersdelight:cutting_board",
+      "icon": {
+        "item": "farmersdelight:cutting_board"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 240,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 250
+}

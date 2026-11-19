@@ -1,0 +1,83 @@
+{
+  "title": "Miner's Star",
+  "sort_order": 48,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Miner's Star§r, a golden-grape brew prepared with iron nuggets. It's one of the cellar's less conventional combinations.\n\n§8§oNot every brewing ingredient comes from the garden.§r",
+  "icon": {
+    "item": "kaleidoscope_tavern:miners_star"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:miners_star",
+          "icon": {
+            "item": "kaleidoscope_tavern:miners_star"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:miners_star",
+          "icon": {
+            "item": "kaleidoscope_tavern:miners_star"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:miners_star"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-from_vine_to_bottle",
+      "icon": {
+        "item": "kaleidoscope_tavern:barrel"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:miners_star",
+          "icon": {
+            "item": "kaleidoscope_tavern:miners_star"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_tavern:miners_star",
+          "icon": {
+            "item": "kaleidoscope_tavern:miners_star"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_tavern:miners_star"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_tavern:miners_star"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 210,
+  "panel_height": 200
+}

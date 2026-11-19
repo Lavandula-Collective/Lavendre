@@ -1,0 +1,44 @@
+{
+  "title": "The Roaster",
+  "sort_order": 23,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Roaster§r has its own recipes for hearty dishes. Open the station to prepare the listed ingredients, including a serving container when the recipe calls for one.\n\nA dish made here may use familiar ingredients in a different combination. Check the Roaster's recipes when deciding what to do with a well-stocked pantry.\n\n§8§oA few vegetables can round out a generous meal.§r",
+  "icon": {
+    "item": "farm_and_charm:roaster"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farm_and_charm:roaster",
+      "icon": {
+        "item": "farm_and_charm:roaster"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "farm_and_charm:roaster",
+      "icon": {
+        "item": "farm_and_charm:roaster"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 220
+}

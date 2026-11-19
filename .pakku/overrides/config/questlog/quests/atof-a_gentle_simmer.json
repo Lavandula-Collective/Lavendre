@@ -1,0 +1,62 @@
+{
+  "title": "A Gentle Simmer",
+  "sort_order": 10,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Not every dish needs to be fried or roasted. A §3Steamer§r uses rising steam to gently cook ingredients, opening the door to delicate dishes and traditional steamed foods.\n\nCraft a §3Steamer§r to explore a quieter, more patient approach to cooking.\n\n§8§oSometimes, the gentlest methods bring out the finest flavors.§r",
+  "description_completed": "You've crafted a §3Steamer§r, bringing a gentler cooking method into your kitchen. From soft buns to carefully prepared dishes, steam offers a different way to transform simple ingredients.\n\n§8§oA little warmth and patience can turn the simplest ingredients into something delightful.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:steamer"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-let_them_cook_now",
+      "icon": {
+        "item": "farmersdelight:cooking_pot"
+      }
+    },
+    {
+      "type": "questlog:item_use",
+      "item": "farmersdelight:steak_and_potatoes",
+      "icon": {
+        "item": "farmersdelight:steak_and_potatoes"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "kaleidoscope_cookery:steamer",
+      "icon": "kaleidoscope_cookery:steamer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:wheat",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:egg",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "farmersdelight:rice",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 190,
+  "panel_height": 210
+}

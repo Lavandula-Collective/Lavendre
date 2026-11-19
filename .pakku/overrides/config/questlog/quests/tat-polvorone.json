@@ -1,0 +1,83 @@
+{
+  "title": "Polvorone",
+  "sort_order": 225,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "You've discovered §3Polvorone§r, a small, crumbly sweet. Its compact shape makes an easy individual treat.\n\n§8§oA little care keeps the crumbs on the plate.§r",
+  "icon": {
+    "item": "ubesdelight:polvorone"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone",
+          "icon": {
+            "item": "ubesdelight:polvorone"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone",
+          "icon": {
+            "item": "ubesdelight:polvorone"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:polvorone"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:tat-small_crumbly_treats",
+      "icon": {
+        "item": "ubesdelight:polvorone"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "ubesdelight:polvorone",
+          "icon": {
+            "item": "ubesdelight:polvorone"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "ubesdelight:polvorone",
+          "icon": {
+            "item": "ubesdelight:polvorone"
+          }
+        }
+      ],
+      "icon": {
+        "item": "ubesdelight:polvorone"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "ubesdelight:polvorone"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200
+}

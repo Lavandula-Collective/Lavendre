@@ -1,0 +1,44 @@
+{
+  "title": "Depth Meter",
+  "sort_order": 19,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "The surface reveals very little about what lies beneath. Craft a §3Depth Meter§r to measure the depths below and learn more about the waters you explore.\n\n§8§oThere is always more beneath the surface than meets the eye.§r",
+  "icon": {
+    "item": "tide:depth_meter"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-the_anglers_workbench",
+      "icon": {
+        "item": "tide:angling_table"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "item": "tide:depth_meter",
+      "icon": {
+        "item": "tide:depth_meter"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 50
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 2
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 200
+}

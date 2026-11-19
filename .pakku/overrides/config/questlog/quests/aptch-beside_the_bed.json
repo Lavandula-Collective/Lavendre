@@ -1,0 +1,197 @@
+{
+  "title": "Beside the Bed",
+  "sort_order": 9,
+  "chapter": "a_place_to_call_home",
+  "translatable": true,
+  "description": "Place or use a §3Nightstand§r. A bedside surface gives a small room another useful detail.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §3Nightstand§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "icon": {
+    "item": "handcrafted:oak_nightstand"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aptch-making_room",
+      "icon": {
+        "item": "handcrafted:oak_chair"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:acacia_nightstand",
+          "icon": {
+            "item": "handcrafted:acacia_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:acacia_nightstand",
+          "icon": {
+            "item": "handcrafted:acacia_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:bamboo_nightstand",
+          "icon": {
+            "item": "handcrafted:bamboo_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:bamboo_nightstand",
+          "icon": {
+            "item": "handcrafted:bamboo_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:birch_nightstand",
+          "icon": {
+            "item": "handcrafted:birch_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:birch_nightstand",
+          "icon": {
+            "item": "handcrafted:birch_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:cherry_nightstand",
+          "icon": {
+            "item": "handcrafted:cherry_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:cherry_nightstand",
+          "icon": {
+            "item": "handcrafted:cherry_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:crimson_nightstand",
+          "icon": {
+            "item": "handcrafted:crimson_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:crimson_nightstand",
+          "icon": {
+            "item": "handcrafted:crimson_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:dark_oak_nightstand",
+          "icon": {
+            "item": "handcrafted:dark_oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:dark_oak_nightstand",
+          "icon": {
+            "item": "handcrafted:dark_oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:jungle_nightstand",
+          "icon": {
+            "item": "handcrafted:jungle_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:jungle_nightstand",
+          "icon": {
+            "item": "handcrafted:jungle_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:mangrove_nightstand",
+          "icon": {
+            "item": "handcrafted:mangrove_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:mangrove_nightstand",
+          "icon": {
+            "item": "handcrafted:mangrove_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:oak_nightstand",
+          "icon": {
+            "item": "handcrafted:oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:oak_nightstand",
+          "icon": {
+            "item": "handcrafted:oak_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:spruce_nightstand",
+          "icon": {
+            "item": "handcrafted:spruce_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:spruce_nightstand",
+          "icon": {
+            "item": "handcrafted:spruce_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "handcrafted:warped_nightstand",
+          "icon": {
+            "item": "handcrafted:warped_nightstand"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "handcrafted:warped_nightstand",
+          "icon": {
+            "item": "handcrafted:warped_nightstand"
+          }
+        }
+      ],
+      "icon": {
+        "item": "handcrafted:acacia_nightstand"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 240
+}

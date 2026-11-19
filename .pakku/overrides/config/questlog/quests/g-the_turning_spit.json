@@ -1,0 +1,44 @@
+{
+  "title": "The Turning Spit",
+  "sort_order": 25,
+  "chapter": "main",
+  "translatable": true,
+  "description": "The §3Shawarma Spit§r cooks its food while powered by §3Redstone§r. Prepare the ingredients required by its recipes, then switch on the power to cook.\n\n§3Turn the power off before removing the food.§r A simple switch nearby makes the spit easier to tend.\n\n§8§oThe cook can take a moment while the spit turns.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:shawarma_spit"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:shawarma_spit",
+      "icon": {
+        "item": "kaleidoscope_cookery:shawarma_spit"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:shawarma_spit",
+      "icon": {
+        "item": "kaleidoscope_cookery:shawarma_spit"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 210,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 250
+}

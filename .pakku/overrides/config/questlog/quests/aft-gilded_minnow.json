@@ -1,0 +1,89 @@
+{
+  "title": "Gilded Minnow",
+  "sort_order": 91,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "You've discovered §3Gilded Minnow§r, a small fish distinguished by golden scales.\n\n§8§oA little patience goes a long way beside an underground pool.§r",
+  "icon": {
+    "item": "tide:gilded_minnow"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:gilded_minnow",
+          "icon": {
+            "item": "tide:gilded_minnow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:gilded_minnow",
+          "icon": {
+            "item": "tide:gilded_minnow"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:gilded_minnow"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:gilded_minnow",
+          "icon": {
+            "item": "tide:gilded_minnow"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "tide:gilded_minnow",
+          "icon": {
+            "item": "tide:gilded_minnow"
+          }
+        }
+      ],
+      "icon": {
+        "item": "tide:gilded_minnow"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 8
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 220,
+  "panel_height": 200
+}

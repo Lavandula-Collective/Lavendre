@@ -1,0 +1,113 @@
+{
+  "title": "Something for the Cabbage",
+  "sort_order": 13,
+  "chapter": "the_artisans_touch",
+  "translatable": true,
+  "description": "Cabbage has uses beyond a fresh salad. Prepare §3Kimchi§r in a §3Keg§r with cabbage, another vegetable, and kelp. This recipe needs warm conditions.\n\n§8§oThere is more than one way to enjoy a harvest.§r",
+  "description_completed": "You've prepared §3Kimchi§r, giving the garden's vegetables another place in the pantry.\n\n§8§oThere is more than one way to enjoy a harvest.§r",
+  "icon": {
+    "item": "brewinandchewin:kimchi"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage",
+          "icon": {
+            "item": "farmersdelight:cabbage"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cabbage_leaf",
+          "icon": {
+            "item": "farmersdelight:cabbage_leaf"
+          }
+        }
+      ],
+      "icon": {
+        "item": "farmersdelight:cabbage"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:keg"
+      }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "brewinandchewin:kimchi",
+          "icon": {
+            "item": "brewinandchewin:kimchi"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:kimchi",
+          "icon": {
+            "item": "brewinandchewin:kimchi"
+          }
+        }
+      ],
+      "icon": {
+        "item": "brewinandchewin:kimchi"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:glass_bottle",
+      "count": 2
+    }
+  ],
+  "details_open_by_default": true,
+  "disable_details_button": false,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 240
+}
