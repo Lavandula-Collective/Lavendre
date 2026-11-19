@@ -1,0 +1,6 @@
+[
+  {
+    "action": "remove_recipe",
+    "type": "bakery:jam_cooking"
+  }
+]

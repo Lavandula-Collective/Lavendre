@@ -1,0 +1,22 @@
+[
+  {
+    "action": "replace_input",
+    "target": "kaleidoscope_cookery:rice",
+    "replacement": "farmersdelight:rice"
+  },
+  {
+    "action": "replace_output",
+    "target": "kaleidoscope_cookery:rice",
+    "replacement": "farmersdelight:rice"
+  },
+  {
+    "action": "replace_input",
+    "target": "kaleidoscope_cookery:cooked_rice",
+    "replacement": "farmersdelight:cooked_rice"
+  },
+  {
+    "action": "replace_output",
+    "target": "kaleidoscope_cookery:cooked_rice",
+    "replacement": "farmersdelight:cooked_rice"
+  }
+]

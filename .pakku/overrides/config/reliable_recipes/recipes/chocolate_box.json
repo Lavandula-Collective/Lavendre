@@ -1,0 +1,30 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:chocolate_box",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "item": "envelope:paper_box"
+        },
+        {
+          "item": "bakery:chocolate_truffle"
+        },
+        {
+          "item": "bakery:chocolate_truffle"
+        },
+        {
+          "item": "bakery:chocolate_truffle"
+        },
+        {
+          "item": "bakery:chocolate_truffle"
+        }
+      ],
+      "result": {
+        "id": "bakery:chocolate_box",
+        "count": 1
+      }
+    }
+  }
+]

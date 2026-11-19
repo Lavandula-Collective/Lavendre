@@ -1,0 +1,18 @@
+[
+  {
+    "action": "replace_input",
+    "target": [
+      "minecraft:chest"
+    ],
+    "replacement": "minecraft:compass",
+    "mod": "stagecoach"
+  },
+  {
+    "action": "replace_input",
+    "target": [
+      "minecraft:gold_block"
+    ],
+    "replacement": "minecraft:echo_shard",
+    "mod": "stagecoach"
+  }
+]

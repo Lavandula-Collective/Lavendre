@@ -1,0 +1,24 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": "farm_and_charm:silo_wood"
+  },
+  {
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "L": { "tag": "minecraft:logs"},
+    "B": { "item": "minecraft:barrel"}
+  },
+  "pattern": [
+    "ILI",
+    "LBL",
+    "ILI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "farm_and_charm:silo_wood"
+  }
+  }
+]

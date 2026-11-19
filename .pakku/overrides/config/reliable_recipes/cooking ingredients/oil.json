@@ -1,0 +1,27 @@
+[
+  {
+    "action": "replace_input",
+    "target": [
+      "rusticdelight:cooking_oil",
+      "naturalist:fat"
+      ],
+    "replacement": "kaleidoscope_cookery:oil"
+  },
+  {
+    "action": "replace_output",
+    "target": [
+      "rusticdelight:cooking_oil",
+      "naturalist:fat"
+    ],
+    "replacement": "kaleidoscope_cookery:oil"
+  },
+  {
+    "action": "add_to_tag",
+    "tag": "rusticdelight:fried_rice_ingredients",
+    "id": "kaleidoscope_cookery:oil"
+  },
+  {
+    "action": "remove_all_tags",
+    "id": "rusticdelight:cooking_oil"
+  }
+]

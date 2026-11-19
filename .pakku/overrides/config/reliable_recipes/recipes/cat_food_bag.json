@@ -1,0 +1,30 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:cat_food_bag",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "item": "farm_and_charm:cat_food"
+        },
+        {
+          "item": "farm_and_charm:cat_food"
+        },
+        {
+          "item": "farm_and_charm:cat_food"
+        },
+        {
+          "item": "farm_and_charm:cat_food"
+        },
+        {
+          "item": "minecraft:paper"
+        }
+      ],
+      "result": {
+        "id": "farm_and_charm:cat_food_bag",
+        "count": 1
+      }
+    }
+  }
+]

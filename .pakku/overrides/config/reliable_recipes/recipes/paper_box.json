@@ -1,0 +1,30 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": [
+      "envelope:paper_box"
+    ]
+  },
+  {
+    "action": "add_recipe",
+    "id": "lavendre:paper_box",
+    "recipe": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "key": {
+        "#": {
+          "item": "minecraft:paper"
+        }
+      },
+      "pattern": [
+        "###",
+        "# #",
+        "###"
+      ],
+      "result": {
+        "count": 1,
+        "id": "envelope:paper_box"
+      }
+    }
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "action": "replace_input",
+    "target": "farmersdelight:fried_egg",
+    "replacement": "kaleidoscope_cookery:fried_egg"
+  },
+  {
+    "action": "replace_output",
+    "target": "farmersdelight:fried_egg",
+    "replacement": "kaleidoscope_cookery:fried_egg"
+  }
+]

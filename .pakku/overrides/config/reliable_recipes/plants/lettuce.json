@@ -1,0 +1,12 @@
+[
+  {
+    "action": "replace_input",
+    "target": "kaleidoscope_cookery:lettuce",
+    "replacement": "farm_and_charm:lettuce"
+  },
+  {
+    "action": "replace_output",
+    "target": "kaleidoscope_cookery:lettuce",
+    "replacement": "farm_and_charm:lettuce"
+  }
+]

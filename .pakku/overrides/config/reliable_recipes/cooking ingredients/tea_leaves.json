@@ -1,0 +1,38 @@
+[
+  {
+    "action": "replace_input",
+    "output": "kaleidoscope_cookery:tieguanyin_tea_bag",
+    "target": "kaleidoscope_cookery:dried_tea_leaves",
+    "replacement": "herbalbrews:dried_black_tea"
+  },
+  {
+    "action": "replace_input",
+    "output": "kaleidoscope_cookery:biluochun_tea_bag",
+    "target": "kaleidoscope_cookery:dried_tea_leaves",
+    "replacement": "herbalbrews:dried_black_tea"
+  },
+  {
+    "action": "replace_input",
+    "output": "kaleidoscope_cookery:oolong_tea_bag",
+    "target": "kaleidoscope_cookery:dried_tea_leaves",
+    "replacement": "herbalbrews:dried_oolong_tea"
+  },
+  {
+    "action": "replace_input",
+    "output": "kaleidoscope_cookery:sakura_fubuki_tea_bag",
+    "target": "kaleidoscope_cookery:dried_tea_leaves",
+    "replacement": "herbalbrews:dried_green_tea"
+  },
+  {
+    "action": "replace_input",
+    "output": "kaleidoscope_cookery:barley_tea_bag",
+    "target": "kaleidoscope_cookery:dried_tea_leaves",
+    "replacement": "herbalbrews:dried_oolong_tea"
+  },
+  {
+    "action": "replace_input",
+    "output": "kaleidoscope_cookery:butter_tea_bag",
+    "target": "kaleidoscope_cookery:dried_tea_leaves",
+    "replacement": "herbalbrews:dried_green_tea"
+  }
+]

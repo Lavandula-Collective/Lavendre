@@ -1,0 +1,24 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:cat_food",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "tag": "c:raw_fishes"
+        },
+        {
+          "tag": "c:foods/raw_chicken"
+        },
+        {
+          "item": "minecraft:cooked_beef"
+        }
+      ],
+      "result": {
+        "id": "farm_and_charm:cat_food",
+        "count": 4
+      }
+    }
+  }
+]

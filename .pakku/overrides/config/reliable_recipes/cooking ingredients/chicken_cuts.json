@@ -1,12 +1,28 @@
 [
   {
     "action": "replace_input",
-    "target": "farm_and_charm:chicken_parts",
+    "target": [
+      "farm_and_charm:chicken_parts",
+      "kaleidoscope_cookery:raw_cut_small_meats"
+      ],
     "replacement": "farmersdelight:chicken_cuts"
   },
   {
     "action": "replace_output",
-    "target": "farm_and_charm:chicken_parts",
+    "target": [
+      "farm_and_charm:chicken_parts",
+      "kaleidoscope_cookery:raw_cut_small_meats"
+    ],
     "replacement": "farmersdelight:chicken_cuts"
+  },
+  {
+    "action": "replace_input",
+    "target": "kaleidoscope_cookery:cooked_cut_small_meats",
+    "replacement": "farmersdelight:cooked_chicken_cuts"
+  },
+  {
+    "action": "replace_output",
+    "target": "kaleidoscope_cookery:cooked_cut_small_meats",
+    "replacement": "farmersdelight:cooked_chicken_cuts"
   }
 ]

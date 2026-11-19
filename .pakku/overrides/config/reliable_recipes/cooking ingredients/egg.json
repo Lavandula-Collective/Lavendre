@@ -1,0 +1,7 @@
+[
+  {
+    "action": "replace_input",
+    "target": "minecraft:egg",
+    "replacement": "#c:eggs"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "action": "replace_input",
+  "output": "kaleidoscope_cookery:butter_tea_bag",
+  "target": "kaleidoscope_cookery:oil",
+  "replacement": [
+    "farm_and_charm:butter"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:chicken_feed",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "item": "minecraft:wheat"
+        },
+        {
+          "item": "minecraft:carrot"
+        },
+        {
+          "tag": "c:seeds"
+        }
+      ],
+      "result": {
+        "id": "farm_and_charm:chicken_feed",
+        "count": 2
+      }
+    }
+  }
+]
