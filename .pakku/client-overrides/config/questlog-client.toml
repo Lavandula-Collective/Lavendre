@@ -1,0 +1,33 @@
+[button]
+enabled = true
+showBadge = true
+relativeToInventory = true
+x = 2
+y = -28
+badgeX = 24
+badgeY = 0
+bobbingBadge = true
+[gui]
+mainPanelX = 0
+mainPanelY = 0
+searchBarX = 0
+searchBarY = 0
+chapterButtonsX = 0
+chapterButtonsY = 0
+[colors]
+textColor = 4599649
+titleColor = 7491235
+completedTextColor = 8762729
+failedTextColor = 11141120
+uncollectedTextColor = 10981073
+progressTextColor = 10385490
+hoveredTextColor = 16777215
+searchTextColor = 4599649
+noQuestsColor = 14272688
+hoverFillColor = -2130706433
+toastTitleColor = 10380850
+toastDescriptionColor = 4995099
+[preferences]
+hideCompleted = false
+descriptionsCondensed = false
+lastOpenChapter = "questlog:a_fishermans_tale"
