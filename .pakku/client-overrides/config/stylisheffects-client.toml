@@ -126,7 +126,7 @@
 		#Default Value: 3
 		# Default: 3
 		# Range: > 0
-		offset_y = 3
+		offset_y = 70
 
 	[widgets.inventory_compact]
 		#Effect amplifier color. Setting this to "EFFECT" will use potion color.
