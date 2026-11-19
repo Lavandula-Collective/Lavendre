@@ -12,8 +12,23 @@
   "show_popup_on_unlock": true,
   "requirements": [
     {
-      "type": "questlog:block_interact",
-      "block": "brewinandchewin:keg",
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        }
+      ],
       "icon": {
         "item": "brewinandchewin:keg"
       }
@@ -21,8 +36,23 @@
   ],
   "objectives": [
     {
-      "type": "questlog:block_interact",
-      "block": "brewinandchewin:keg",
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "brewinandchewin:keg",
+          "icon": {
+            "item": "brewinandchewin:keg"
+          }
+        }
+      ],
       "icon": {
         "item": "brewinandchewin:keg"
       }

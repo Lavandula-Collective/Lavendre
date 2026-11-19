@@ -58,14 +58,7 @@
           }
         },
         {
-          "type": "questlog:item_obtain",
-          "item": "brewinandchewin:keg",
-          "icon": {
-            "item": "brewinandchewin:keg"
-          }
-        },
-        {
-          "type": "questlog:block_interact",
+          "type": "questlog:block_place",
           "block": "brewinandchewin:keg",
           "icon": {
             "item": "brewinandchewin:keg"

@@ -15,14 +15,28 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:block_interact",
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:heating_cask",
+          "icon": {
+            "item": "brewinandchewin:heating_cask"
+          }
+        },
+        {
+          "type": "questlog:block_place",
           "block": "brewinandchewin:heating_cask",
           "icon": {
             "item": "brewinandchewin:heating_cask"
           }
         },
         {
-          "type": "questlog:block_interact",
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:ice_crate",
+          "icon": {
+            "item": "brewinandchewin:ice_crate"
+          }
+        },
+        {
+          "type": "questlog:block_place",
           "block": "brewinandchewin:ice_crate",
           "icon": {
             "item": "brewinandchewin:ice_crate"
@@ -39,14 +53,28 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:block_interact",
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:heating_cask",
+          "icon": {
+            "item": "brewinandchewin:heating_cask"
+          }
+        },
+        {
+          "type": "questlog:block_place",
           "block": "brewinandchewin:heating_cask",
           "icon": {
             "item": "brewinandchewin:heating_cask"
           }
         },
         {
-          "type": "questlog:block_interact",
+          "type": "questlog:item_craft",
+          "item": "brewinandchewin:ice_crate",
+          "icon": {
+            "item": "brewinandchewin:ice_crate"
+          }
+        },
+        {
+          "type": "questlog:block_place",
           "block": "brewinandchewin:ice_crate",
           "icon": {
             "item": "brewinandchewin:ice_crate"

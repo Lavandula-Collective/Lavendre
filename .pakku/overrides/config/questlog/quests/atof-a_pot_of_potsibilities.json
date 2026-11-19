@@ -31,14 +31,7 @@
           }
         },
         {
-          "type": "questlog:item_obtain",
-          "item": "farmersdelight:cooking_pot",
-          "icon": {
-            "item": "farmersdelight:cooking_pot"
-          }
-        },
-        {
-          "type": "questlog:block_interact",
+          "type": "questlog:block_place",
           "block": "farmersdelight:cooking_pot",
           "icon": {
             "item": "farmersdelight:cooking_pot"

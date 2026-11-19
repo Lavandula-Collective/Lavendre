@@ -30,14 +30,7 @@
           }
         },
         {
-          "type": "questlog:item_obtain",
-          "item": "farmersdelight:skillet",
-          "icon": {
-            "item": "farmersdelight:skillet"
-          }
-        },
-        {
-          "type": "questlog:block_interact",
+          "type": "questlog:block_place",
           "block": "farmersdelight:skillet",
           "icon": {
             "item": "farmersdelight:skillet"

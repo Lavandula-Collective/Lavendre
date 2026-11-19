@@ -15,7 +15,14 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:block_interact",
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:stove",
+          "icon": {
+            "item": "farmersdelight:stove"
+          }
+        },
+        {
+          "type": "questlog:block_place",
           "block": "farmersdelight:stove",
           "icon": {
             "item": "farmersdelight:stove"
@@ -39,7 +46,14 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:block_interact",
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:stove",
+          "icon": {
+            "item": "farmersdelight:stove"
+          }
+        },
+        {
+          "type": "questlog:block_place",
           "block": "farmersdelight:stove",
           "icon": {
             "item": "farmersdelight:stove"

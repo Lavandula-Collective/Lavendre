@@ -12,8 +12,23 @@
   "show_popup_on_unlock": true,
   "requirements": [
     {
-      "type": "questlog:block_interact",
-      "block": "farmersdelight:cooking_pot",
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        }
+      ],
       "icon": {
         "item": "farmersdelight:cooking_pot"
       }
@@ -21,8 +36,23 @@
   ],
   "objectives": [
     {
-      "type": "questlog:block_interact",
-      "block": "farmersdelight:cooking_pot",
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        },
+        {
+          "type": "questlog:block_place",
+          "block": "farmersdelight:cooking_pot",
+          "icon": {
+            "item": "farmersdelight:cooking_pot"
+          }
+        }
+      ],
       "icon": {
         "item": "farmersdelight:cooking_pot"
       }

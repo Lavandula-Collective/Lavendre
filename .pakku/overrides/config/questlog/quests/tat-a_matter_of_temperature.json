@@ -66,14 +66,7 @@
           }
         },
         {
-          "type": "questlog:item_obtain",
-          "item": "brewinandchewin:heating_cask",
-          "icon": {
-            "item": "brewinandchewin:heating_cask"
-          }
-        },
-        {
-          "type": "questlog:block_interact",
+          "type": "questlog:block_place",
           "block": "brewinandchewin:heating_cask",
           "icon": {
             "item": "brewinandchewin:heating_cask"
@@ -87,14 +80,7 @@
           }
         },
         {
-          "type": "questlog:item_obtain",
-          "item": "brewinandchewin:ice_crate",
-          "icon": {
-            "item": "brewinandchewin:ice_crate"
-          }
-        },
-        {
-          "type": "questlog:block_interact",
+          "type": "questlog:block_place",
           "block": "brewinandchewin:ice_crate",
           "icon": {
             "item": "brewinandchewin:ice_crate"
