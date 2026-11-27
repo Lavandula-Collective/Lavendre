@@ -3,7 +3,7 @@
   "sort_order": 154,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Red Vase§r, a pottery vase with a familiar decorative form. The red finish adds a warm touch of color.\n\n§8§oA vase is a pleasant addition to a well-used table.§r",
+  "description": "You've obtained a §5Red Vase§r, a pottery vase with a familiar decorative form. The red finish adds a warm touch of color.\n\n§8§oA vase is a pleasant addition to a well-used table.§r",
   "icon": {
     "item": "lilis_pottery:red_vase"
   },
@@ -75,9 +75,10 @@
       "item": "lilis_pottery:red_vase"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

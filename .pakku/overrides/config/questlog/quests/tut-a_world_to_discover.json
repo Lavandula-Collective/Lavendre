@@ -3,19 +3,19 @@
   "sort_order": 1,
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Every new world begins with unfamiliar life. Press §3H§r to open your §3Field Guide§r and browse what you have discovered. Plants, animals, monsters, and other discoverable things become familiar through observation.\n\nAt close range, keep looking at something for a few seconds to record it. A §3Spyglass§r lets you make discoveries from farther away: look through it and hold your gaze on what you want to study. You do not need to catch, harvest, or defeat something simply to observe it.\n\nThe shortcut can be changed in Minecraft's §3Key Binds§r settings.\n\n§8§oA familiar path can still hold something you have never stopped to notice.§r",
+  "description": "The world is full of things you do not yet know by name. Keep looking at an unfamiliar plant, creature, or other discoverable subject for a few seconds to study it. A §5Spyglass§r lets you observe from farther away; hold your gaze to record the discovery. You do not need to catch, harvest, or defeat something simply to observe it.\n\nPress §5H§r to open your §5Field Guide§r and revisit what you have learned. Unknown subjects can appear as §5???§r in the information overlay until you identify them.\n\nIn the §5Recipe Browser§r, undiscovered items appear §5blacked out§r. To reveal an item you can craft, discover the §5ingredients its recipe requires§r. Exploring, identifying materials, and gathering unfamiliar ingredients gradually reveal new things to make.\n\n§8§oA familiar path can still hold something you have never stopped to notice.§r",
   "icon": {
     "item": "minecraft:spyglass"
   },
   "completed_sound": "scholar:ui.book_signed",
   "toast_on_unlock": false,
   "toast_on_complete": false,
-  "show_popup_on_unlock": true,
+  "show_popup_on_unlock": false,
   "objectives": [
     {
       "type": "questlog:read",
       "quest": "questlog:tut-a_world_to_discover",
-      "name": "Read about the field guide",
+      "name": "Read about world and recipe discovery",
       "translatable": false,
       "icon": {
         "item": "minecraft:spyglass"
@@ -29,9 +29,9 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "left_panel_width": 320,
-  "right_panel_width": 250,
-  "panel_height": 260,
-  "details_open_by_default": false,
-  "disable_details_button": false
+  "left_panel_width": 370,
+  "right_panel_width": 170,
+  "panel_height": 320,
+  "requirements": [],
+  "disable_details_button": true
 }

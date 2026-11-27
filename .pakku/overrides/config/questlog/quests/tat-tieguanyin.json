@@ -3,7 +3,7 @@
   "sort_order": 104,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Tieguanyin§r, a brewed leaf tea. It's a simple drink to take a little time over.\n\n§8§oA good tea needs very little ceremony.§r",
+  "description": "You've discovered §5Tieguanyin§r, a brewed leaf tea. It's a simple drink to take a little time over.\n\n§8§oA good tea needs very little ceremony.§r",
   "icon": {
     "item": "kaleidoscope_cookery:tieguanyin"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:tieguanyin"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

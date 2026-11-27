@@ -1,9 +1,9 @@
 {
   "title": "Plate of Honey Glazed Ham",
-  "sort_order": 142,
+  "sort_order": 145,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Plate of Honey Glazed Ham§r, a portion of the larger glazed roast. It brings the same sweet and savory combination to a single serving.\n\n§8§oA little glaze makes an ordinary helping feel special.§r",
+  "description": "You've discovered a §5Plate of Honey Glazed Ham§r, a portion of the larger glazed roast. It brings the same sweet and savory combination to a single serving.\n\n§8§oA little glaze makes an ordinary helping feel special.§r",
   "icon": {
     "item": "farmersdelight:honey_glazed_ham"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:honey_glazed_ham"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 136,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've prepared §3Dried Oolong Tea§r by drying green tea a second time. It has a place in oolong recipes, while another drying step prepares black tea.\n\n§8§oA little time gives the tea shelf another choice.§r",
+  "description": "You've prepared §5Dried Oolong Tea§r by drying green tea a second time. It has a place in oolong recipes, while another drying step prepares black tea.\n\n§8§oA little time gives the tea shelf another choice.§r",
   "icon": {
     "item": "herbalbrews:dried_oolong_tea"
   },
@@ -75,9 +75,10 @@
       "item": "herbalbrews:dried_oolong_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 320,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

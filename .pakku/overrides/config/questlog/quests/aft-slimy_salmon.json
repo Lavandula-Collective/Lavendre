@@ -3,7 +3,7 @@
   "sort_order": 51,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Slimy Salmon§r, an unusual salmon with a covering of slime.\n\n§8§oA quiet bank is a pleasant place to spend an afternoon.§r",
+  "description": "You've discovered §5Slimy Salmon§r, an unusual salmon with a covering of slime.\n\n§8§oA quiet bank is a pleasant place to spend an afternoon.§r",
   "icon": {
     "item": "tide:slimy_salmon"
   },
@@ -81,9 +81,10 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

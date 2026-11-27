@@ -1,9 +1,9 @@
 {
   "title": "Fondant Pie",
-  "sort_order": 221,
+  "sort_order": 224,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Fondant Pie§r, a pumpkin pie given an extra-sweet coating. It makes a familiar dessert into something a little more indulgent.\n\n§8§oA small slice is plenty to go with a cup of tea.§r",
+  "description": "You've discovered a §5Fondant Pie§r, a pumpkin pie given an extra-sweet coating. It makes a familiar dessert into something a little more indulgent.\n\n§8§oA small slice is plenty to go with a cup of tea.§r",
   "icon": {
     "item": "kaleidoscope_cookery:fondant_pie"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:fondant_pie"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

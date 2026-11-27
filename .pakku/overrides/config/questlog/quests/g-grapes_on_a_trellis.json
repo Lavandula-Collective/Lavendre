@@ -1,9 +1,9 @@
 {
   "title": "Grapes on a Trellis",
-  "sort_order": 40,
+  "sort_order": 42,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Grapevine§r grows on a §3Trellis§r. Look beneath wild oak trees for vines to plant. The block below the trellis influences the grapes it produces: dirt or grass supports ordinary grapes, ice or snow supports ice grapes, and netherrack or magma supports gold grapes.\n\nGreen grapes can also appear while harvesting. Save some of the harvest for the Pressing Tub if you would like to try brewing.\n\n§8§oA row of vines makes a pleasant edge to the garden.§r",
+  "description": "A §5Grapevine§r grows on a §5Trellis§r. Look beneath wild oak trees for vines to plant. The block below the trellis influences the grapes it produces: dirt or grass supports ordinary grapes, ice or snow supports ice grapes, and netherrack or magma supports gold grapes.\n\nGreen grapes can also appear while harvesting. Save some of the harvest for the Pressing Tub if you would like to try brewing.\n\n§8§oA row of vines makes a pleasant edge to the garden.§r",
   "icon": {
     "item": "kaleidoscope_tavern:grapevine"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 250,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 210
 }

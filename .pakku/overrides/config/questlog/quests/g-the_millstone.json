@@ -1,9 +1,9 @@
 {
   "title": "The Millstone",
-  "sort_order": 19,
+  "sort_order": 21,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Millstone§r grinds ingredients, including wheat into §3Flour§r for the kitchen. It is driven by an animal: bring a suitable animal onto the top of the millstone so it can be harnessed to turn it.\n\nCheck the grinding recipes for other ingredients it can process. The flour can then be taken to a §3Crafting Bowl§r for dough.\n\n§8§oA sack of flour gives the baker a useful start.§r",
+  "description": "The §5Millstone§r grinds ingredients, including wheat into §5Flour§r for the kitchen. It is driven by an animal: bring a suitable animal onto the top of the millstone so it can be harnessed to turn it.\n\nCheck the grinding recipes for other ingredients it can process. The flour can then be taken to a §5Crafting Bowl§r for dough.\n\n§8§oA sack of flour gives the baker a useful start.§r",
   "icon": {
     "item": "kaleidoscope_cookery:millstone"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 220,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 220
 }

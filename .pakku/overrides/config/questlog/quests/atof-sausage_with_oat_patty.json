@@ -1,9 +1,9 @@
 {
   "title": "Sausage with Oat Patty",
-  "sort_order": 159,
+  "sort_order": 162,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Sausage with Oat Patty§r, serving rich sausage alongside a shaped portion of oats. The grain makes a simple, hearty accompaniment.\n\n§8§oComfortable food for a day spent at home.§r",
+  "description": "You've obtained §5Sausage with Oat Patty§r, serving rich sausage alongside a shaped portion of oats. The grain makes a simple, hearty accompaniment.\n\n§8§oComfortable food for a day spent at home.§r",
   "icon": {
     "item": "farm_and_charm:sausage_with_oat_patty"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:sausage_with_oat_patty"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

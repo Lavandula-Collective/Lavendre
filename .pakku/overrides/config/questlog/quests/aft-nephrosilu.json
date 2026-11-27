@@ -3,7 +3,7 @@
   "sort_order": 102,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Nephrosilu§r, a fierce-looking fish with sharp fins and a bright eye.\n\n§8§oA curious catch to remember on the journey home.§r",
+  "description": "You've obtained §5Nephrosilu§r, a fierce-looking fish with sharp fins and a bright eye.\n\n§8§oA curious catch to remember on the journey home.§r",
   "icon": {
     "item": "tide:nephrosilu"
   },
@@ -81,9 +81,10 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

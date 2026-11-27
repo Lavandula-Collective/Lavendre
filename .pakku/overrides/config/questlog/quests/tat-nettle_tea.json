@@ -3,7 +3,7 @@
   "sort_order": 89,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Nettle Tea§r, an herbal drink made with nettles. It brings a different plant to the kitchen's selection of teas.\n\n§8§oEven an ordinary garden can offer something for the kettle.§r",
+  "description": "You've obtained §5Nettle Tea§r, an herbal drink made with nettles. It brings a different plant to the kitchen's selection of teas.\n\n§8§oEven an ordinary garden can offer something for the kettle.§r",
   "icon": {
     "item": "farm_and_charm:nettle_tea"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:nettle_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Quiche Slice",
-  "sort_order": 97,
+  "sort_order": 100,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Quiche Slice§r, a portion of the larger egg-filled pastry. The cut leaves the soft filling and its crust easy to see.\n\n§8§oA small slice is a good excuse to take a break.§r",
+  "description": "You've discovered a §5Quiche Slice§r, a portion of the larger egg-filled pastry. The cut leaves the soft filling and its crust easy to see.\n\n§8§oA small slice is a good excuse to take a break.§r",
   "icon": {
     "item": "brewinandchewin:quiche_slice"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:quiche_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "chapter": "a_fishermans_tale",
   "translatable": true,
   "hide_when_completed": true,
-  "description": "Not every adventure begins with grand ambitions. Sometimes, all it takes is a simple rod, a quiet stretch of water, and a little patience.\n\nCraft your first §3Fishing Rod§r and see what the waters have to offer\n\n§8§oYou never know what might be waiting beneath the surface.",
+  "description": "Not every adventure begins with grand ambitions. Sometimes, all it takes is a simple rod, a quiet stretch of water, and a little patience.\n\nCraft your first §5Fishing Rod§r and see what the waters have to offer\n\n§8§oYou never know what might be waiting beneath the surface.",
   "icon": {
     "item": "minecraft:fishing_rod"
   },
@@ -63,5 +63,11 @@
   "details_open_by_default": false,
   "disable_details_button": false,
   "sort_order": 0,
-  "right_panel_width": 210
+  "right_panel_width": 210,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:g-where_the_lavender_blooms"
+    }
+  ]
 }

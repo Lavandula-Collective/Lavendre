@@ -1,9 +1,9 @@
 {
   "title": "Red Mushroom Pot Soup",
-  "sort_order": 254,
+  "sort_order": 257,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Red Mushroom Pot Soup§r, a simple soup prepared with red mushrooms. It's another way to make a warming dish from fungi.\n\n§8§oSomething to enjoy while the rain passes.§r",
+  "description": "You've discovered §5Red Mushroom Pot Soup§r, a simple soup prepared with red mushrooms. It's another way to make a warming dish from fungi.\n\n§8§oSomething to enjoy while the rain passes.§r",
   "icon": {
     "item": "kaleidoscope_cookery:red_mushroom_pot_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:red_mushroom_pot_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

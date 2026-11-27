@@ -1,9 +1,9 @@
 {
   "title": "Cooked Rabbit",
-  "sort_order": 25,
+  "sort_order": 28,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Rabbit§r, a simply prepared game dish. Its modest size makes it a quiet, uncomplicated supper.\n\n§8§oA warm plate and a place to sit are enough for now.§r",
+  "description": "You've discovered §5Cooked Rabbit§r, a simply prepared game dish. Its modest size makes it a quiet, uncomplicated supper.\n\n§8§oA warm plate and a place to sit are enough for now.§r",
   "icon": {
     "item": "minecraft:cooked_rabbit"
   },
@@ -75,9 +75,10 @@
       "item": "minecraft:cooked_rabbit"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

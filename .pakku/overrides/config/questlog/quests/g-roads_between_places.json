@@ -1,9 +1,9 @@
 {
   "title": "Roads Between Places",
-  "sort_order": 2,
+  "sort_order": 4,
   "chapter": "main",
   "translatable": true,
-  "description": "Every village has a §3Stagecoach§r stop, offering a convenient way to travel between places you have already discovered.\n\nBuilding your own stagecoach, however, is no small undertaking. These are costly, late-game constructions that require considerable resources and rare materials.\n\nOnce available, stagecoaches allow you to travel between discovered stops for a fare in §3Emeralds§r. Journeys take up to one minute, depending on the distance.\n\n§8§oAs your world grows, so too does the convenience of travelling across it.",
+  "description": "Every village has a §5Stagecoach§r stop, offering a convenient way to travel between places you have already discovered.\n\nBuilding your own stagecoach, however, is no small undertaking. These are costly, late-game constructions that require considerable resources and rare materials.\n\nOnce available, stagecoaches allow you to travel between discovered stops for a fare in §5Emeralds§r. Journeys take up to one minute, depending on the distance.\n\n§8§oAs your world grows, so too does the convenience of travelling across it.",
   "icon": {
     "item": "stagecoach:oak_stagecoach"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 350,
   "panel_height": 260,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 250
 }

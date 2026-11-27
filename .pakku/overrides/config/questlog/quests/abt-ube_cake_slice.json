@@ -3,7 +3,7 @@
   "sort_order": 21,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained an §3Ube Cake Slice§r, a serving of cake made with ube. Its distinctive color gives this sweet bake a look of its own.\n\n§8§oA small slice goes nicely with an afternoon drink.§r",
+  "description": "You've obtained an §5Ube Cake Slice§r, a serving of cake made with ube. Its distinctive color gives this sweet bake a look of its own.\n\n§8§oA small slice goes nicely with an afternoon drink.§r",
   "icon": {
     "item": "ubesdelight:ube_cake_slice"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:ube_cake_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

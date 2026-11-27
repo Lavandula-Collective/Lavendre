@@ -3,7 +3,7 @@
   "sort_order": 159,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Yellow Planter§r, a pottery planter with a simple garden design. The yellow finish gives it a bright appearance.\n\n§8§oA little pottery looks at home beside the garden.§r",
+  "description": "You've obtained a §5Yellow Planter§r, a pottery planter with a simple garden design. The yellow finish gives it a bright appearance.\n\n§8§oA little pottery looks at home beside the garden.§r",
   "icon": {
     "item": "lilis_pottery:yellow_planter"
   },
@@ -75,9 +75,10 @@
       "item": "lilis_pottery:yellow_planter"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

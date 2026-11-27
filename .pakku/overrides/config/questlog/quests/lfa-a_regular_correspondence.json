@@ -3,7 +3,7 @@
   "sort_order": 392,
   "chapter": "letters_from_afar",
   "translatable": true,
-  "description": "Reach §3five recorded Mail Deliveries§r. Letters and useful parcels can make a quiet routine between homes. Earlier deliveries count toward the total.\n\n§8§oA familiar address is worth keeping.§r",
+  "description": "Reach §5five recorded Mail Deliveries§r. Letters and useful parcels can make a quiet routine between homes. Earlier deliveries count toward the total.\n\n§8§oA familiar address is worth keeping.§r",
   "description_completed": "You've reached five recorded mail deliveries.\n\n§8§oA familiar address is worth keeping.§r",
   "icon": {
     "item": "envelope:letter"

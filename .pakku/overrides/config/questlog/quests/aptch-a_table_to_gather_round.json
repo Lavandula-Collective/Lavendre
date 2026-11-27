@@ -3,8 +3,8 @@
   "sort_order": 1,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Table§r for meals and other small gatherings. Any of its wood variants counts; leave enough room around it for the seating you want.\n\n§8§oA few useful pieces can make a room comfortable.§r",
-  "description_completed": "You've prepared a §3Table§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Table§r for meals and other small gatherings. Any of its wood variants counts; leave enough room around it for the seating you want.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §5Table§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_table"
   },
@@ -189,8 +189,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
   "panel_height": 240

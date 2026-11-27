@@ -1,9 +1,9 @@
 {
   "title": "Egg Sandwich",
-  "sort_order": 85,
+  "sort_order": 88,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered an §3Egg Sandwich§r, a simple filling tucked between bread. The mild egg makes an easy, satisfying meal.\n\n§8§oA good lunch needn't take up much of the day.§r",
+  "description": "You've discovered an §5Egg Sandwich§r, a simple filling tucked between bread. The mild egg makes an easy, satisfying meal.\n\n§8§oA good lunch needn't take up much of the day.§r",
   "icon": {
     "item": "farmersdelight:egg_sandwich"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:egg_sandwich"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

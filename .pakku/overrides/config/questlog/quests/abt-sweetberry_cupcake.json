@@ -3,7 +3,7 @@
   "sort_order": 61,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Sweetberry Cupcake§r, bringing berries into a small, neatly portioned bake. It's a cheerful addition to the dessert plate.\n\n§8§oSmall cakes make an easy thing to share.§r",
+  "description": "You've obtained a §5Sweetberry Cupcake§r, bringing berries into a small, neatly portioned bake. It's a cheerful addition to the dessert plate.\n\n§8§oSmall cakes make an easy thing to share.§r",
   "icon": {
     "item": "bakery:sweetberry_cupcake"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:sweetberry_cupcake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

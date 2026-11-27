@@ -1,0 +1,45 @@
+{
+  "title": "The Kitchen Shelf",
+  "sort_order": 45,
+  "chapter": "main",
+  "translatable": true,
+  "description": "A §5Kitchen Shelf§r stores and displays items near your cooking stations. Use it to keep frequently needed ingredients within reach. Its recipe uses §54 Barrels and 1 Dispenser§r.\n\nThe shelf can also §5dispense items when powered by Redstone§r, offering another way to arrange supplies around the kitchen.\n\n§8§oA useful shelf soon becomes part of the daily routine.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:kitchen_shelf"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:kitchen_shelf",
+      "icon": {
+        "item": "kaleidoscope_cookery:kitchen_shelf"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_interact",
+      "block": "kaleidoscope_cookery:kitchen_shelf",
+      "icon": {
+        "item": "kaleidoscope_cookery:kitchen_shelf"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true,
+      "experience": 10
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": true,
+  "right_panel_width": 220,
+  "hide_when_completed": false
+}

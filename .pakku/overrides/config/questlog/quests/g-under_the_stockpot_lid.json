@@ -1,9 +1,9 @@
 {
   "title": "Under the Stockpot Lid",
-  "sort_order": 16,
+  "sort_order": 18,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Stockpot§r is worked directly over a heat source. Add the broth base and ingredients in the order the recipe calls for, then fit a §3Stockpot Lid§r and let the meal cook. Opening the lid pauses the cooking.\n\nLike the Cooking Pot, it is a hands-on station. It has no built-in recipe book, so check the dish's recipe before you begin. A §3Recipe Record§r can help with batches you want to make again.\n\n§8§oThe lid can stay on while you set the table.§r",
+  "description": "A §5Stockpot§r is worked directly over a heat source. Add the broth base and ingredients in the order the recipe calls for, then fit a §5Stockpot Lid§r and let the meal cook. Opening the lid pauses the cooking.\n\nLike the Cooking Pot, it is a hands-on station. It has no built-in recipe book, so check the dish's recipe before you begin. A §5Recipe Record§r can help with batches you want to make again.\n\n§8§oThe lid can stay on while you set the table.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stockpot"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 240,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 220
 }

@@ -12,10 +12,7 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:btgg-beyond_the_gate",
-      "icon": {
-        "item": "backpacked:backpack"
-      }
+      "quest": "questlog:btgg-a_bearing_to_follow"
     }
   ],
   "objectives": [

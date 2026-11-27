@@ -3,7 +3,7 @@
   "sort_order": 72,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained an §3Allium Garden§r, a cocktail with a floral name. It's another carefully mixed choice from the tavern's selection.\n\n§8§oA fresh drink looks inviting on a plain table.§r",
+  "description": "You've obtained an §5Allium Garden§r, a cocktail with a floral name. It's another carefully mixed choice from the tavern's selection.\n\n§8§oA fresh drink looks inviting on a plain table.§r",
   "icon": {
     "item": "kaleidoscope_tavern:allium_garden"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:allium_garden"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

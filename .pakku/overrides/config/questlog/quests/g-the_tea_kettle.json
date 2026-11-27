@@ -1,9 +1,9 @@
 {
   "title": "The Tea Kettle",
-  "sort_order": 35,
+  "sort_order": 37,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Tea Kettle§r prepares teas and other warm drinks from its recipes. Keep an eye on its §3Water§r and §3Heat§r levels: water replenishes the kettle, and §3Blaze Powder§r raises its heat.\n\nCheck which leaves the drink needs before brewing. A Bamboo Tray or Wooden or Copper Silo prepares fresh green tea leaves into dried green tea, then oolong, then black tea through successive drying. Flowers, herbs, and coffee ingredients use their own recipes.\n\n§8§oA warm cup is a good reason to sit down for a moment.§r",
+  "description": "The §5Tea Kettle§r prepares teas and other warm drinks from its recipes. Keep an eye on its §5Water§r and §5Heat§r levels: water replenishes the kettle, and §5Blaze Powder§r raises its heat.\n\nCheck which leaves the drink needs before brewing. A Bamboo Tray or Wooden or Copper Silo prepares fresh green tea leaves into dried green tea, then oolong, then black tea through successive drying. Flowers, herbs, and coffee ingredients use their own recipes.\n\n§8§oA warm cup is a good reason to sit down for a moment.§r",
   "icon": {
     "item": "herbalbrews:tea_kettle"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 320,
   "panel_height": 240,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 230
 }

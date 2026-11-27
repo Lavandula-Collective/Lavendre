@@ -3,7 +3,7 @@
   "sort_order": 31,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Salty Folly§r, a vodka-based brew made with sea pickles, kelp, and seagrass. It's an unusual change from sweeter fruit mixtures.\n\n§8§oNot every drink behind the counter begins in an orchard.§r",
+  "description": "You've discovered §5Salty Folly§r, a vodka-based brew made with sea pickles, kelp, and seagrass. It's an unusual change from sweeter fruit mixtures.\n\n§8§oNot every drink behind the counter begins in an orchard.§r",
   "icon": {
     "item": "brewinandchewin:salty_folly"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:salty_folly"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Horror Lasagna",
-  "sort_order": 176,
+  "sort_order": 179,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Horror Lasagna§r, a rich pasta dish made with scarlet cheese. The unusual name makes this version easy to remember.\n\n§8§oCertainly a talking point at the supper table.§r",
+  "description": "You've discovered §5Horror Lasagna§r, a rich pasta dish made with scarlet cheese. The unusual name makes this version easy to remember.\n\n§8§oCertainly a talking point at the supper table.§r",
   "icon": {
     "item": "brewinandchewin:horror_lasagna"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:horror_lasagna"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

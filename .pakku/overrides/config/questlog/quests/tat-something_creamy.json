@@ -3,7 +3,7 @@
   "sort_order": 22,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Ube and condensed milk offer more than one kind of treat. Prepare §3Ube Milk Tea, Halo Halo, or Leche Flan§r using its own recipe. These drinks and desserts use different ingredients and do not all need the baking mat.\n\n§8§oA little sweetness suits a slow afternoon.§r",
+  "description": "Ube and condensed milk offer more than one kind of treat. Prepare §5Ube Milk Tea, Halo Halo, or Leche Flan§r using its own recipe. These drinks and desserts use different ingredients and do not all need the baking mat.\n\n§8§oA little sweetness suits a slow afternoon.§r",
   "description_completed": "You've prepared a creamy drink or dessert for the table.\n\n§8§oA little sweetness suits a slow afternoon.§r",
   "icon": {
     "item": "ubesdelight:milk_tea_ube"
@@ -11,11 +11,17 @@
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -146,8 +152,8 @@
       "count": 3
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
   "panel_height": 240

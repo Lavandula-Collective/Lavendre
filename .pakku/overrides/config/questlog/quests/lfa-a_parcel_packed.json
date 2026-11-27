@@ -3,8 +3,8 @@
   "sort_order": 389,
   "chapter": "letters_from_afar",
   "translatable": true,
-  "description": "Create a §3Package§r with your chosen contents. This milestone records creating the package itself; addressing and delivery can follow when you have a destination.\n\n§8§oIt is nice to have something ready for the next courier.§r",
-  "description_completed": "You've created a §3Package§r with something inside to send.\n\n§8§oIt is nice to have something ready for the next courier.§r",
+  "description": "Create a §5Package§r with your chosen contents. This milestone records creating the package itself; addressing and delivery can follow when you have a destination.\n\n§8§oIt is nice to have something ready for the next courier.§r",
+  "description_completed": "You've created a §5Package§r with something inside to send.\n\n§8§oIt is nice to have something ready for the next courier.§r",
   "icon": {
     "item": "envelope:package"
   },

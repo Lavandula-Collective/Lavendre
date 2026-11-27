@@ -1,0 +1,82 @@
+{
+  "title": "Kitchen Storage",
+  "sort_order": 14,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Place or use a §5Kitchen Shelf§r to keep ingredients stored and displayed near your cooking area. Its recipe surrounds §51 Dispenser with 4 Barrels§r. Make room for the shelf beside the stations you use most.\n\n§8§oAn ingredient within reach makes the next meal easier to begin.§r",
+  "description_completed": "You've made room for a §5Kitchen Shelf§r beside your cooking supplies.\n\n§8§oAn ingredient within reach makes the next meal easier to begin.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:kitchen_shelf"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:kitchen_shelf",
+          "icon": {
+            "item": "kaleidoscope_cookery:kitchen_shelf"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:kitchen_shelf"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "block": "kaleidoscope_cookery:kitchen_shelf",
+          "icon": {
+            "item": "kaleidoscope_cookery:kitchen_shelf"
+          }
+        },
+        {
+          "type": "questlog:block_interact",
+          "block": "kaleidoscope_cookery:kitchen_shelf",
+          "icon": {
+            "item": "kaleidoscope_cookery:kitchen_shelf"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:kitchen_shelf"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:carrot",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": false,
+  "disable_details_button": true,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 210,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "hide_when_completed": false
+}

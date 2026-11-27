@@ -1,9 +1,9 @@
 {
   "title": "Stir-fried Beef Offal",
-  "sort_order": 187,
+  "sort_order": 190,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Stir-fried Beef Offal§r, giving a less common cut a stir-fried preparation. It's a savory alternative to the usual beef dishes.\n\n§8§oA resourceful cook has more than one use for a cut of meat.§r",
+  "description": "You've obtained §5Stir-fried Beef Offal§r, giving a less common cut a stir-fried preparation. It's a savory alternative to the usual beef dishes.\n\n§8§oA resourceful cook has more than one use for a cut of meat.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stir_fried_beef_offal"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:stir_fried_beef_offal"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

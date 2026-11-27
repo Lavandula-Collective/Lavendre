@@ -1,9 +1,9 @@
 {
   "title": "Braised Fish on Rice",
-  "sort_order": 198,
+  "sort_order": 201,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You now have §3Braised Fish on Rice§r, bringing a cooked fish dish together with plain rice. It's a hearty way to serve a familiar catch.\n\n§8§oA good fish meal is worth taking slowly.§r",
+  "description": "You now have §5Braised Fish on Rice§r, bringing a cooked fish dish together with plain rice. It's a hearty way to serve a familiar catch.\n\n§8§oA good fish meal is worth taking slowly.§r",
   "icon": {
     "item": "kaleidoscope_cookery:braised_fish_rice_bowl"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:braised_fish_rice_bowl"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Fried Egg",
-  "sort_order": 12,
+  "sort_order": 15,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Fried Egg§r, a humble egg turned into a familiar meal. Its golden yolk and soft white make a simple, satisfying breakfast.\n\n§8§oA warm breakfast makes an early start a little easier.§r",
+  "description": "You've discovered a §5Fried Egg§r, a humble egg turned into a familiar meal. Its golden yolk and soft white make a simple, satisfying breakfast.\n\n§8§oA warm breakfast makes an early start a little easier.§r",
   "icon": {
     "item": "kaleidoscope_cookery:fried_egg"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:fried_egg"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

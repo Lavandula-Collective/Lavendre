@@ -1,9 +1,9 @@
 {
   "title": "Braised Fish",
-  "sort_order": 225,
+  "sort_order": 228,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Braised Fish§r, a fish dish prepared with gentle, slower cooking. It offers a different texture from a quick grilled fillet.\n\n§8§oA quiet meal after the cooking is done.§r",
+  "description": "You've obtained §5Braised Fish§r, a fish dish prepared with gentle, slower cooking. It offers a different texture from a quick grilled fillet.\n\n§8§oA quiet meal after the cooking is done.§r",
   "icon": {
     "item": "kaleidoscope_cookery:braised_fish"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:braised_fish"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 173,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've obtained a §3Seed Drill§r, a cart that plants suitable seeds on farmland as it is pulled across the rows. Its seed storage gives a larger planting a useful place to begin.\n\n§8§oThere is satisfaction in a row ready to grow.§r",
+  "description": "You've obtained a §5Seed Drill§r, a cart that plants suitable seeds on farmland as it is pulled across the rows. Its seed storage gives a larger planting a useful place to begin.\n\n§8§oThere is satisfaction in a row ready to grow.§r",
   "icon": {
     "item": "niftycarts:oak_seed_drill"
   },
@@ -356,9 +356,10 @@
       "count": 2
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

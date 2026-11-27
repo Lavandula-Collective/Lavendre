@@ -3,7 +3,7 @@
   "sort_order": 69,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3Grasshopper§r, a cocktail mixed in the shaker. It's a small serving made with a little more preparation than a plain poured drink.\n\n§8§oA carefully served drink makes a welcoming pause.§r",
+  "description": "You've discovered a §5Grasshopper§r, a cocktail mixed in the shaker. It's a small serving made with a little more preparation than a plain poured drink.\n\n§8§oA carefully served drink makes a welcoming pause.§r",
   "icon": {
     "item": "kaleidoscope_tavern:grasshopper"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:grasshopper"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

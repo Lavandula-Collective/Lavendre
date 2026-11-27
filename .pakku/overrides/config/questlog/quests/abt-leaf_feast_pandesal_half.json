@@ -3,7 +3,7 @@
   "sort_order": 78,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered a §3Pandesal Half Leaf Feast§r, a smaller spread of familiar bread rolls. The plain leaf presentation keeps the meal simple.\n\n§8§oA little bread is always welcome at the table.§r",
+  "description": "You've discovered a §5Pandesal Half Leaf Feast§r, a smaller spread of familiar bread rolls. The plain leaf presentation keeps the meal simple.\n\n§8§oA little bread is always welcome at the table.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_pandesal_half"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_pandesal_half"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

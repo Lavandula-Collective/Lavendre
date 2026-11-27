@@ -4,7 +4,7 @@
   "chapter": "a_fishermans_tale",
   "translatable": true,
   "hide_when_completed": true,
-  "description": "There is more to discover beyond ordinary metals. Upgrade your §6Gold Fishing Rod§r into a §dCrystal Fishing Rod§r and explore the possibilities of this unusual material.\n\n§8§oLike sunlight passing through clear waters, crystal holds a beauty all its own.§r",
+  "description": "Prepare a §5Crystal Fishing Rod§r at a Smithing Table with §5String§r and §5Amethyst Shard§r. A basic Fishing Rod can be upgraded directly; you can choose the material you have without crafting every earlier tier.\n\n§8§oA familiar rod can take a different shape in practiced hands.§r",
   "icon": {
     "item": "tide:crystal_fishing_rod"
   },
@@ -13,10 +13,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-the_golden_cast",
-      "icon": {
-        "item": "tide:golden_fishing_rod"
-      }
+      "quest": "questlog:aft-a_humble_fishing_rod"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:amethyst_shard",
+          "icon": {
+            "item": "minecraft:amethyst_shard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:crystal_fishing_rod",
+          "icon": {
+            "item": "tide:crystal_fishing_rod"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

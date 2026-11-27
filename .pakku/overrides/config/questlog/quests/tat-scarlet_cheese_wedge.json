@@ -3,7 +3,7 @@
   "sort_order": 132,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3Scarlet Cheese Wedge§r, a small serving of the distinctive cheese. The cut portion makes a simple way to enjoy part of a larger wheel.\n\n§8§oA little variety makes a plain lunch more interesting.§r",
+  "description": "You've discovered a §5Scarlet Cheese Wedge§r, a small serving of the distinctive cheese. The cut portion makes a simple way to enjoy part of a larger wheel.\n\n§8§oA little variety makes a plain lunch more interesting.§r",
   "icon": {
     "item": "brewinandchewin:scarlet_cheese_wedge"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:scarlet_cheese_wedge"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

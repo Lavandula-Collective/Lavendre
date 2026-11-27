@@ -1,9 +1,9 @@
 {
   "title": "Dongpo Pork",
-  "sort_order": 222,
+  "sort_order": 225,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Dongpo Pork§r, a rich pork dish served in substantial pieces. It makes a hearty change from a plain porkchop.\n\n§8§oA generous dish is best enjoyed without rushing.§r",
+  "description": "You've obtained §5Dongpo Pork§r, a rich pork dish served in substantial pieces. It makes a hearty change from a plain porkchop.\n\n§8§oA generous dish is best enjoyed without rushing.§r",
   "icon": {
     "item": "kaleidoscope_cookery:dongpo_pork"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:dongpo_pork"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

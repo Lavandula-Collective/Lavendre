@@ -3,8 +3,8 @@
   "sort_order": 1,
   "chapter": "beyond_the_garden_gate",
   "translatable": true,
-  "description": "Prepare §3Hammock Cloth§r and §3Rope and Nail§r. Hang the cloth between a pair of suitable supports when you want a place to rest during the day. Any cloth color counts.\n\n§8§oAn afternoon can include a little rest.§r",
-  "description_completed": "You've prepared the cloth and fittings for a §3Hammock§r.\n\n§8§oAn afternoon can include a little rest.§r",
+  "description": "Prepare §5Hammock Cloth§r and §5Rope and Nail§r. Hang the cloth between a pair of suitable supports when you want a place to rest during the day. Any cloth color counts.\n\n§8§oAn afternoon can include a little rest.§r",
+  "description_completed": "You've prepared the cloth and fittings for a §5Hammock§r.\n\n§8§oAn afternoon can include a little rest.§r",
   "icon": {
     "item": "comforts:hammock_white"
   },
@@ -286,8 +286,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
   "panel_height": 240

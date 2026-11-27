@@ -1,9 +1,9 @@
 {
   "title": "Fermenting in a Keg",
-  "sort_order": 30,
+  "sort_order": 32,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Keg§r ferments drinks and food. Its recipes specify ingredients, fluid, and a temperature range. Supply what the recipe calls for and let the batch ferment.\n\nBeer is only one use for the Keg: cheese, jerky, and pickled foods also have recipes here. If a batch is not progressing, check its fluid and temperature before changing the ingredients.\n\n§8§oSome pantry work is mostly a matter of waiting.§r",
+  "description": "A §5Keg§r ferments drinks and food. Its recipes specify ingredients, fluid, and a temperature range. Supply what the recipe calls for and let the batch ferment.\n\nBeer is only one use for the Keg: cheese, jerky, and pickled foods also have recipes here. If a batch is not progressing, check its fluid and temperature before changing the ingredients.\n\n§8§oSome pantry work is mostly a matter of waiting.§r",
   "icon": {
     "item": "brewinandchewin:keg"
   },
@@ -15,18 +15,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "brewinandchewin:keg",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "brewinandchewin:keg"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "brewinandchewin:keg",
-          "icon": {
-            "item": "brewinandchewin:keg"
-          }
+          },
+          "block": "brewinandchewin:keg"
         }
       ],
       "icon": {
@@ -39,18 +32,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "brewinandchewin:keg",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "brewinandchewin:keg"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "brewinandchewin:keg",
-          "icon": {
-            "item": "brewinandchewin:keg"
-          }
+          },
+          "block": "brewinandchewin:keg"
         }
       ],
       "icon": {
@@ -69,6 +55,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 190
 }

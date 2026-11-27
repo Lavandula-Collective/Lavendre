@@ -1,9 +1,9 @@
 {
   "title": "The Cooking Pot",
-  "sort_order": 14,
+  "sort_order": 16,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Cooking Pot§r brings hands-on cooking to the stove. Its §3Recipe Book§r keeps the available dishes close at hand while you work with the ingredients yourself. Set the pot over a suitable heat source, follow a recipe, and have the serving container ready when one is needed.\n\nThe Stockpot offers another way to simmer a meal, with its recipes consulted separately.\n\n§8§oA familiar recipe is a comfortable place to begin.§r",
+  "description": "The §5Cooking Pot§r brings hands-on cooking to the stove. Its §5Recipe Book§r keeps the available dishes close at hand while you work with the ingredients yourself. Set the pot over a suitable heat source, follow a recipe, and have the serving container ready when one is needed.\n\nThe Stockpot offers another way to simmer a meal, with its recipes consulted separately.\n\n§8§oA familiar recipe is a comfortable place to begin.§r",
   "icon": {
     "item": "farmersdelight:cooking_pot"
   },
@@ -15,18 +15,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "farmersdelight:cooking_pot",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "farmersdelight:cooking_pot"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "farmersdelight:cooking_pot",
-          "icon": {
-            "item": "farmersdelight:cooking_pot"
-          }
+          },
+          "block": "farmersdelight:cooking_pot"
         }
       ],
       "icon": {
@@ -39,18 +32,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "farmersdelight:cooking_pot",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "farmersdelight:cooking_pot"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "farmersdelight:cooking_pot",
-          "icon": {
-            "item": "farmersdelight:cooking_pot"
-          }
+          },
+          "block": "farmersdelight:cooking_pot"
         }
       ],
       "icon": {
@@ -69,6 +55,6 @@
   "left_panel_width": 300,
   "panel_height": 240,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 240
 }

@@ -3,7 +3,7 @@
   "sort_order": 15,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained §3Crusty Bread§r, a loaf with a firm outer crust. The contrast with the softer bread inside is part of its appeal.\n\n§8§oA good crust leaves a few crumbs behind.§r",
+  "description": "You've obtained §5Crusty Bread§r, a loaf with a firm outer crust. The contrast with the softer bread inside is part of its appeal.\n\n§8§oA good crust leaves a few crumbs behind.§r",
   "icon": {
     "item": "bakery:crusty_bread"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:crusty_bread"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

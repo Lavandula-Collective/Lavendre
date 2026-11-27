@@ -1,6 +1,6 @@
 {
   "title": "Beyond Stone",
-  "sort_order": 3,
+  "sort_order": 5,
   "chapter": "main",
   "translatable": true,
   "description": "Every craft begins with what the land has to offer. Over time, simple tools give way to stronger materials, each bringing new possibilities to the hands that shape them.\n\nThe path of craftsmanship now follows a more gradual progression:\n\n[§6Wood§r](image:minecraft:textures/block/oak_planks.png:32:32) > [§8Stone§r](image:minecraft:textures/block/stone.png:32:32) > [§6Copper§r](image:minecraft:textures/item/copper_ingot.png:32:32) > [§fIron§r](image:minecraft:textures/item/iron_ingot.png:32:32) > [§bDiamond§r](image:minecraft:textures/item/diamond.png:32:32) > [§5Netherite§r](image:minecraft:textures/item/netherite_ingot.png:32:32).\n\n§8§oEach marks a step forward, from humble beginnings to the finest materials the world can offer.",
@@ -38,6 +38,7 @@
   "left_panel_width": 300,
   "panel_height": 240,
   "details_open_by_default": false,
-  "disable_details_button": false,
-  "right_panel_width": 210
+  "disable_details_button": true,
+  "right_panel_width": 210,
+  "hide_when_completed": true
 }

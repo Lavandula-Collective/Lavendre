@@ -1,9 +1,9 @@
 {
   "title": "Pasta with Meatballs",
-  "sort_order": 128,
+  "sort_order": 131,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Pasta with Meatballs§r, soft pasta served with savory meatballs. The combination makes a substantial, familiar meal.\n\n§8§oA generous plate for a relaxed supper at home.§r",
+  "description": "You've discovered §5Pasta with Meatballs§r, soft pasta served with savory meatballs. The combination makes a substantial, familiar meal.\n\n§8§oA generous plate for a relaxed supper at home.§r",
   "icon": {
     "item": "farmersdelight:pasta_with_meatballs"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:pasta_with_meatballs"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

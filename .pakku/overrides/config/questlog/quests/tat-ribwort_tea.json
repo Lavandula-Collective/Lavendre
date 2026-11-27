@@ -3,7 +3,7 @@
   "sort_order": 90,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Ribwort Tea§r, an herbal infusion made with ribwort. It's another simple use for a plant gathered from the fields.\n\n§8§oA quiet drink after a morning spent outdoors.§r",
+  "description": "You've discovered §5Ribwort Tea§r, an herbal infusion made with ribwort. It's another simple use for a plant gathered from the fields.\n\n§8§oA quiet drink after a morning spent outdoors.§r",
   "icon": {
     "item": "farm_and_charm:ribwort_tea"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:ribwort_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

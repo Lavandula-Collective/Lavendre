@@ -3,7 +3,7 @@
   "sort_order": 62,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Tuna§r, a strong-swimming fish suited to the open ocean.\n\n§8§oA little time by the water can be enough for a pleasant afternoon.§r",
+  "description": "You've obtained §5Tuna§r, a strong-swimming fish suited to the open ocean.\n\n§8§oA little time by the water can be enough for a pleasant afternoon.§r",
   "icon": {
     "item": "tide:tuna"
   },
@@ -75,9 +75,10 @@
       "item": "tide:tuna"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

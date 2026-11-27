@@ -3,8 +3,8 @@
   "sort_order": 14,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "Open your §3Angling Table§r and look over the rod, line, hook, and bobber options. The Fishing Journal is useful for planning a trip; there is more to preparation than upgrading the rod itself.\n\n§8§oA little preparation is worth doing before leaving for the water.§r",
-  "description_completed": "You've opened the §3Angling Table§r to look over your fishing equipment.\n\n§8§oA little preparation is worth doing before leaving for the water.§r",
+  "description": "Open your §5Angling Table§r and look over the rod, line, hook, and bobber options. The Fishing Journal is useful for planning a trip; there is more to preparation than upgrading the rod itself.\n\n§8§oA little preparation is worth doing before leaving for the water.§r",
+  "description_completed": "You've opened the §5Angling Table§r to look over your fishing equipment.\n\n§8§oA little preparation is worth doing before leaving for the water.§r",
   "icon": {
     "item": "tide:fishing_hook"
   },

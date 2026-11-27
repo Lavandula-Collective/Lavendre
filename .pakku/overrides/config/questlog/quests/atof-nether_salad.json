@@ -1,9 +1,9 @@
 {
   "title": "Nether Salad",
-  "sort_order": 113,
+  "sort_order": 116,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Nether Salad§r, an unusual salad that uses ingredients beyond the ordinary garden. It offers something different from a familiar bowl of greens.\n\n§8§oNot the usual choice for a garden lunch.§r",
+  "description": "You've obtained §5Nether Salad§r, an unusual salad that uses ingredients beyond the ordinary garden. It offers something different from a familiar bowl of greens.\n\n§8§oNot the usual choice for a garden lunch.§r",
   "icon": {
     "item": "farmersdelight:nether_salad"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:nether_salad"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

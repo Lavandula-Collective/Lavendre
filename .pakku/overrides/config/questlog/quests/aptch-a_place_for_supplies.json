@@ -3,8 +3,8 @@
   "sort_order": 3,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Cupboard§r for household supplies. Any wood variant counts; where it belongs in the room is up to you.\n\n§8§oA few useful pieces can make a room comfortable.§r",
-  "description_completed": "You've prepared a §3Cupboard§r for household storage.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Cupboard§r for household supplies. Any wood variant counts; where it belongs in the room is up to you.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §5Cupboard§r for household storage.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_cupboard"
   },
@@ -189,8 +189,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
   "panel_height": 240

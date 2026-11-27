@@ -1,9 +1,9 @@
 {
   "title": "The Roaster",
-  "sort_order": 23,
+  "sort_order": 25,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Roaster§r has its own recipes for hearty dishes. Open the station to prepare the listed ingredients, including a serving container when the recipe calls for one.\n\nA dish made here may use familiar ingredients in a different combination. Check the Roaster's recipes when deciding what to do with a well-stocked pantry.\n\n§8§oA few vegetables can round out a generous meal.§r",
+  "description": "The §5Roaster§r has its own recipes for hearty dishes. Open the station to prepare the listed ingredients, including a serving container when the recipe calls for one.\n\nA dish made here may use familiar ingredients in a different combination. Check the Roaster's recipes when deciding what to do with a well-stocked pantry.\n\n§8§oA few vegetables can round out a generous meal.§r",
   "icon": {
     "item": "farm_and_charm:roaster"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 220,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 220
 }

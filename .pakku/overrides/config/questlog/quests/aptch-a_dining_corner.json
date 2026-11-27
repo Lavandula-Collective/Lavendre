@@ -12,10 +12,7 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-pull_up_a_chair"
     }
   ],
   "objectives": [
@@ -41,8 +38,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
   "panel_height": 200

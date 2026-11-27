@@ -3,7 +3,7 @@
   "sort_order": 16,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "Some catches deserve more than a place in your inventory. Craft a §3Fish Display§r to give your favorite finds a place to be admired.\n\n§8§oNot every prized catch is meant to be eaten.§r",
+  "description": "Some catches deserve more than a place in your inventory. Craft a §5Fish Display§r to give your favorite finds a place to be admired.\n\n§8§oNot every prized catch is meant to be eaten.§r",
   "icon": {
     "item": "tide:fish_display"
   },

@@ -1,9 +1,9 @@
 {
   "title": "Braised Beef with Potatoes",
-  "sort_order": 205,
+  "sort_order": 208,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Braised Beef with Potatoes§r, a hearty pairing of meat and a familiar vegetable. The braised preparation brings them together in a rich, savory dish.\n\n§8§oA supper that suits a little time at the table.§r",
+  "description": "You've discovered §5Braised Beef with Potatoes§r, a hearty pairing of meat and a familiar vegetable. The braised preparation brings them together in a rich, savory dish.\n\n§8§oA supper that suits a little time at the table.§r",
   "icon": {
     "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:braised_beef_with_potatoes"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

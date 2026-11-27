@@ -3,8 +3,8 @@
   "sort_order": 1,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "A few ingredients are a good beginning, but every aspiring cook needs a proper place to prepare their meals. Craft a §3Stove§r to establish the foundation of your kitchen.\n\nUnlike an ordinary campfire, the Stove provides a dedicated cooking surface and can support a Cooking Pot for preparing more elaborate dishes.\n\n§8§oA warm kitchen is where simple ingredients begin to become something wonderful.§r",
-  "description_completed": "With a §3Stove§r of your own, you've taken the first step toward setting up a proper kitchen. Unlike a simple campfire, the Stove provides a dedicated place to cook food and heat a Cooking Pot, making it an essential part of preparing more elaborate meals.\n\n§8§oEvery good kitchen begins with a little warmth and a place to bring ingredients together.§r",
+  "description": "A few ingredients are a good beginning, but every aspiring cook needs a proper place to prepare their meals. Craft a §5Stove§r to establish the foundation of your kitchen.\n\nUnlike an ordinary campfire, the Stove provides a dedicated cooking surface and can support a Cooking Pot for preparing more elaborate dishes.\n\n§8§oA warm kitchen is where simple ingredients begin to become something wonderful.§r",
+  "description_completed": "With a §5Stove§r of your own, you've taken the first step toward setting up a proper kitchen. Unlike a simple campfire, the Stove provides a dedicated place to cook food and heat a Cooking Pot, making it an essential part of preparing more elaborate meals.\n\n§8§oEvery good kitchen begins with a little warmth and a place to bring ingredients together.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stove"
   },
@@ -61,8 +61,8 @@
       "count": 3
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
   "panel_height": 220

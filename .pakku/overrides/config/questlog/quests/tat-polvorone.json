@@ -3,7 +3,7 @@
   "sort_order": 225,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Polvorone§r, a small, crumbly sweet. Its compact shape makes an easy individual treat.\n\n§8§oA little care keeps the crumbs on the plate.§r",
+  "description": "You've discovered §5Polvorone§r, a small, crumbly sweet. Its compact shape makes an easy individual treat.\n\n§8§oA little care keeps the crumbs on the plate.§r",
   "icon": {
     "item": "ubesdelight:polvorone"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:polvorone"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

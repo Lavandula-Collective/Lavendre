@@ -1,9 +1,9 @@
 {
   "title": "Oat Pancake",
-  "sort_order": 167,
+  "sort_order": 170,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained an §3Oat Pancake§r, a simple pancake made with oats. It gives the familiar grain another place at breakfast.\n\n§8§oA warm pancake makes a pleasant start to the morning.§r",
+  "description": "You've obtained an §5Oat Pancake§r, a simple pancake made with oats. It gives the familiar grain another place at breakfast.\n\n§8§oA warm pancake makes a pleasant start to the morning.§r",
   "icon": {
     "item": "farm_and_charm:oat_pancake"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:oat_pancake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

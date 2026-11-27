@@ -3,7 +3,7 @@
   "sort_order": 81,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Hopia Munggo Leaf Feast§r, a generous leaf-lined serving of filled pastries. The mung bean filling gives these small bakes their familiar identity.\n\n§8§oA few filled pastries make a welcoming afternoon snack.§r",
+  "description": "You've obtained a §5Hopia Munggo Leaf Feast§r, a generous leaf-lined serving of filled pastries. The mung bean filling gives these small bakes their familiar identity.\n\n§8§oA few filled pastries make a welcoming afternoon snack.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_hopia_munggo"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_hopia_munggo"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

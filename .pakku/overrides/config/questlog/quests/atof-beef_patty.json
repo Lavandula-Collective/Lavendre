@@ -1,9 +1,9 @@
 {
   "title": "Beef Patty",
-  "sort_order": 17,
+  "sort_order": 20,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Beef Patty§r, made from beef shaped into a small, flat portion. It's a familiar filling for a burger, but a perfectly good bite on its own.\n\n§8§oA little work at the chopping board goes a long way.§r",
+  "description": "You've obtained a §5Beef Patty§r, made from beef shaped into a small, flat portion. It's a familiar filling for a burger, but a perfectly good bite on its own.\n\n§8§oA little work at the chopping board goes a long way.§r",
   "icon": {
     "item": "farmersdelight:beef_patty"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:beef_patty"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

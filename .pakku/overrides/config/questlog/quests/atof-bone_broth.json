@@ -1,9 +1,9 @@
 {
   "title": "Bone Broth",
-  "sort_order": 114,
+  "sort_order": 117,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Bone Broth§r, a simple broth made with bones. It's a practical way to get more from the ingredients already in the kitchen.\n\n§8§oA patient simmer is sometimes all a pot needs.§r",
+  "description": "You've discovered §5Bone Broth§r, a simple broth made with bones. It's a practical way to get more from the ingredients already in the kitchen.\n\n§8§oA patient simmer is sometimes all a pot needs.§r",
   "icon": {
     "item": "farmersdelight:bone_broth"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:bone_broth"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

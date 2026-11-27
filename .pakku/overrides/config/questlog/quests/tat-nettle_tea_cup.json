@@ -3,7 +3,7 @@
   "sort_order": 92,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3Nettle Tea Cup§r, a serving of a simple herbal infusion. The nettles give this cup a different character from ordinary leaf tea.\n\n§8§oA modest cup for a quiet moment at home.§r",
+  "description": "You've discovered a §5Nettle Tea Cup§r, a serving of a simple herbal infusion. The nettles give this cup a different character from ordinary leaf tea.\n\n§8§oA modest cup for a quiet moment at home.§r",
   "icon": {
     "item": "farm_and_charm:nettle_tea_cup"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:nettle_tea_cup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

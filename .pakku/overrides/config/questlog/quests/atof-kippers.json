@@ -1,9 +1,9 @@
 {
   "title": "Kippers",
-  "sort_order": 51,
+  "sort_order": 54,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Kippers§r, smoked fish with a distinctly savory flavor. It's a different way to prepare a catch from grilling or frying.\n\n§8§oThe smoky scent makes this meal easy to recognize.§r",
+  "description": "You've discovered §5Kippers§r, smoked fish with a distinctly savory flavor. It's a different way to prepare a catch from grilling or frying.\n\n§8§oThe smoky scent makes this meal easy to recognize.§r",
   "icon": {
     "item": "brewinandchewin:kippers"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:kippers"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

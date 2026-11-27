@@ -1,0 +1,55 @@
+{
+  "title": "Super Frost Moon Echoes: I",
+  "sort_order": 24,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oThe quietest night in Canon's stories came after the stores were filled and the last travelers had reached shelter. The watchers remained at their posts, but the darkness gave them little cause to raise an alarm. Near dawn, those indoors found them still waiting beneath the pale moon. This was the endurance people remembered in her name: keeping a place for others through the long hours, until there was light enough for everyone to go on.§r\n\n§8§oAnother night in that stillness may reveal what the watchers could still hear.§r",
+  "icon": {
+    "item": "minecraft:blue_ice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-super_frost_moon",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon/echo_i",
+      "name": "Witness Super Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon/echo_i",
+      "name": "Witness Super Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

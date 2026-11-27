@@ -2,7 +2,7 @@
   "title": "Fair Fight",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Not every battle needs to be forced. §3Press K§r to enable PvP and allow yourself to fight other players who have also enabled it.\n\nWhen PvP is active, a §3skull§r will appear below your screen as a reminder. Press §3K§r again to disable it. The keybind can be changed at any time through Minecraft's §3Key Binds§r settings.",
+  "description": "Not every battle needs to be forced. §5Press K§r to enable PvP and allow yourself to fight other players who have also enabled it.\n\nWhen PvP is active, a §5skull§r will appear below your screen as a reminder. Press §5K§r again to disable it. The keybind can be changed at any time through Minecraft's §5Key Binds§r settings.",
   "icon": {
     "item": "minecraft:copper_sword"
   },
@@ -28,8 +28,8 @@
   ],
   "left_panel_width": 300,
   "panel_height": 200,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "right_panel_width": 200,
-  "sort_order": 10
+  "right_panel_width": 170,
+  "sort_order": 12,
+  "requirements": [],
+  "disable_details_button": true
 }

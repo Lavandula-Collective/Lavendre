@@ -1,9 +1,9 @@
 {
   "title": "Fish Stew",
-  "sort_order": 118,
+  "sort_order": 121,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Fish Stew§r, a hearty fish dish served in a bowl. It makes a change from a grilled or fried fillet.\n\n§8§oA warming supper after time by the water.§r",
+  "description": "You've discovered §5Fish Stew§r, a hearty fish dish served in a bowl. It makes a change from a grilled or fried fillet.\n\n§8§oA warming supper after time by the water.§r",
   "icon": {
     "item": "farmersdelight:fish_stew"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:fish_stew"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

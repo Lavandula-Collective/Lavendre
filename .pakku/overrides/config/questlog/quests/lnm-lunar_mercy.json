@@ -1,9 +1,9 @@
 {
   "title": "Lunar Mercy",
-  "sort_order": 13,
+  "sort_order": 34,
   "chapter": "lullaby_of_the_new_moon",
   "translatable": true,
-  "description": "You've received §3Lunar Mercy§r from the §3Moonbloom Monument§r. Its restorative blessing is bound to the cherry blossoms remembered in the sisters' journey across the night.\n\n§8§oThe Moonbloom tale begins with three sisters crossing the sky in a silver chariot. Cherry trees opened beneath their passing light, and people gathered where the blossoms had fallen. Those who came weary found a place to recover before returning to the road. The monument keeps that part of the story close to the earth: a blessing for the body and mind, given where a traveler could stop beneath the branches while the journey above continued beyond sight.§r\n\n§8§oThe sisters were said to have paused their chariot above a clearing where people had laid their injured beneath bare branches. By morning, blossoms rested upon the blankets. No account preserves all the names of those who recovered there, though their families carried the story into other places. Some planted cherry trees beside a new home before they built its walls. Beneath the Moonbloom branches, the shared gift of the sisters was remembered through people who had been given time to begin again.§r\n\n§8§o“Stay beneath the branches until the trembling leaves you. The road will not vanish because you have stopped beside it. My sisters are waiting above the clouds, but there is time enough for one more blossom to open here. You need not rise before you are ready.”\n— Attributed to Sonnet§r",
+  "description": "You've received §5Lunar Mercy§r from the §5Moonbloom Monument§r. Its restorative blessing is bound to the cherry blossoms remembered in the sisters' journey across the night.\n\n§8§oThe Moonbloom tale begins with three sisters crossing the sky in a silver chariot. Cherry trees opened beneath their passing light, and people gathered where the blossoms had fallen. Those who came weary found a place to recover before returning to the road. The monument keeps that part of the story close to the earth: a blessing for the body and mind, given where a traveler could stop beneath the branches while the journey above continued beyond sight.§r\n\n§8§oThe sisters were said to have paused their chariot above a clearing where people had laid their injured beneath bare branches. By morning, blossoms rested upon the blankets. No account preserves all the names of those who recovered there, though their families carried the story into other places. Some planted cherry trees beside a new home before they built its walls. Beneath the Moonbloom branches, the shared gift of the sisters was remembered through people who had been given time to begin again.§r\n\n§8§o“Stay beneath the branches until the trembling leaves you. The road will not vanish because you have stopped beside it. My sisters are waiting above the clouds, but there is time enough for one more blossom to open here. You need not rise before you are ready.”\n— Attributed to Sonnet§r",
   "icon": {
     "item": "minecraft:cherry_sapling"
   },
@@ -44,5 +44,6 @@
   "panel_height": 360,
   "details_open_by_default": false,
   "disable_details_button": false,
-  "right_panel_width": 190
+  "right_panel_width": 190,
+  "hide_when_completed": false
 }

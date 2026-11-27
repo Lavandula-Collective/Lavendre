@@ -1,9 +1,9 @@
 {
   "title": "Sandwich",
-  "sort_order": 89,
+  "sort_order": 92,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Sandwich§r, a filling held between slices of bread. It's a familiar way to turn a few ingredients into lunch.\n\n§8§oSomething simple to wrap up and take along.§r",
+  "description": "You've discovered a §5Sandwich§r, a filling held between slices of bread. It's a familiar way to turn a few ingredients into lunch.\n\n§8§oSomething simple to wrap up and take along.§r",
   "icon": {
     "item": "bakery:sandwich"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:sandwich"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

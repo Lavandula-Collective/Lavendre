@@ -3,8 +3,8 @@
   "sort_order": 6,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Couch§r. A quiet corner near the things you enjoy is a perfectly good plan for the space.\n\n§8§oA few useful pieces can make a room comfortable.§r",
-  "description_completed": "You've prepared a §3Couch§r for a comfortable corner.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Couch§r. A quiet corner near the things you enjoy is a perfectly good plan for the space.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §5Couch§r for a comfortable corner.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_couch"
   },
@@ -12,10 +12,98 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-making_room"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-pull_up_a_chair"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_couch",
+              "icon": {
+                "item": "handcrafted:acacia_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_couch",
+              "icon": {
+                "item": "handcrafted:bamboo_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_couch",
+              "icon": {
+                "item": "handcrafted:birch_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_couch",
+              "icon": {
+                "item": "handcrafted:cherry_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_couch",
+              "icon": {
+                "item": "handcrafted:crimson_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_couch",
+              "icon": {
+                "item": "handcrafted:dark_oak_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_couch",
+              "icon": {
+                "item": "handcrafted:jungle_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_couch",
+              "icon": {
+                "item": "handcrafted:mangrove_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_couch",
+              "icon": {
+                "item": "handcrafted:oak_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_couch",
+              "icon": {
+                "item": "handcrafted:spruce_couch"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_couch",
+              "icon": {
+                "item": "handcrafted:warped_couch"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectives": [
@@ -189,8 +277,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
   "panel_height": 240

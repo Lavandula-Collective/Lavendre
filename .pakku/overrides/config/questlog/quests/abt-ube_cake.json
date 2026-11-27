@@ -3,7 +3,7 @@
   "sort_order": 36,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered §3Ube Cake§r, a whole cake made with ube. Its distinctive color makes it easy to recognize among the other bakes.\n\n§8§oA cheerful cake for an afternoon gathering.§r",
+  "description": "You've discovered §5Ube Cake§r, a whole cake made with ube. Its distinctive color makes it easy to recognize among the other bakes.\n\n§8§oA cheerful cake for an afternoon gathering.§r",
   "icon": {
     "item": "ubesdelight:ube_cake"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:ube_cake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

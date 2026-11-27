@@ -1,9 +1,9 @@
 {
   "title": "Sticky Candy",
-  "sort_order": 62,
+  "sort_order": 65,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Sticky Candy§r, a chewy little sweet. Its sticky texture makes it quite different from a crisp biscuit.\n\n§8§oA small treat for a slow afternoon.§r",
+  "description": "You've discovered §5Sticky Candy§r, a chewy little sweet. Its sticky texture makes it quite different from a crisp biscuit.\n\n§8§oA small treat for a slow afternoon.§r",
   "icon": {
     "item": "kaleidoscope_cookery:sticky_candy"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:sticky_candy"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Oatmeal with Strawberries",
-  "sort_order": 149,
+  "sort_order": 152,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Oatmeal with Strawberries§r, soft oats served with sweet fruit. Strawberries add color and a fresh contrast to a plain breakfast.\n\n§8§oA small bowl worth taking a quiet morning over.§r",
+  "description": "You've obtained §5Oatmeal with Strawberries§r, soft oats served with sweet fruit. Strawberries add color and a fresh contrast to a plain breakfast.\n\n§8§oA small bowl worth taking a quiet morning over.§r",
   "icon": {
     "item": "farm_and_charm:oatmeal_with_strawberries"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:oatmeal_with_strawberries"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

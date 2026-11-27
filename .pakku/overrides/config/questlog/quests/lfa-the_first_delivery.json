@@ -3,7 +3,7 @@
   "sort_order": 391,
   "chapter": "letters_from_afar",
   "translatable": true,
-  "description": "Arrange a mail delivery when you have a recipient. Put addressed mail and seeds in your connected Mailbox for a nearby pigeon to carry. This milestone follows your recorded §3Mail Deliveries§r.\n\n§8§oThere is something pleasant about mail arriving.§r",
+  "description": "Arrange a mail delivery when you have a recipient. Put addressed mail and seeds in your connected Mailbox for a nearby pigeon to carry. This milestone follows your recorded §5Mail Deliveries§r.\n\n§8§oThere is something pleasant about mail arriving.§r",
   "description_completed": "Your first recorded mail delivery has been made.\n\n§8§oThere is something pleasant about mail arriving.§r",
   "icon": {
     "item": "envelope:mailbox"

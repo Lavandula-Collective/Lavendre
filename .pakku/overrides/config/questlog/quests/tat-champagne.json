@@ -3,7 +3,7 @@
   "sort_order": 41,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Champagne§r, a grape brew made with an addition of sugar. It brings another familiar name to the cellar's selection.\n\n§8§oThere's no need to wait for a grand occasion to enjoy a gathering.§r",
+  "description": "You've obtained §5Champagne§r, a grape brew made with an addition of sugar. It brings another familiar name to the cellar's selection.\n\n§8§oThere's no need to wait for a grand occasion to enjoy a gathering.§r",
   "icon": {
     "item": "kaleidoscope_tavern:champagne"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:champagne"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

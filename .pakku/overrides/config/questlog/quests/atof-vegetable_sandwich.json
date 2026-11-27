@@ -1,9 +1,9 @@
 {
   "title": "Vegetable Sandwich",
-  "sort_order": 90,
+  "sort_order": 93,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Vegetable Sandwich§r, bringing garden ingredients into an easy bread-based meal. The vegetables add color and variety to the filling.\n\n§8§oFresh vegetables make a pleasant change at lunchtime.§r",
+  "description": "You've obtained a §5Vegetable Sandwich§r, bringing garden ingredients into an easy bread-based meal. The vegetables add color and variety to the filling.\n\n§8§oFresh vegetables make a pleasant change at lunchtime.§r",
   "icon": {
     "item": "bakery:vegetable_sandwich"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:vegetable_sandwich"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

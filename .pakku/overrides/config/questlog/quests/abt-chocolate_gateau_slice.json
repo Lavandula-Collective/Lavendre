@@ -3,7 +3,7 @@
   "sort_order": 29,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Slice of Chocolate Gateau§r, a serving cut from a more elaborate chocolate dessert. The smaller portion keeps the rich cake easy to share.\n\n§8§oA carefully cut slice is a welcoming thing to offer.§r",
+  "description": "You've obtained a §5Slice of Chocolate Gateau§r, a serving cut from a more elaborate chocolate dessert. The smaller portion keeps the rich cake easy to share.\n\n§8§oA carefully cut slice is a welcoming thing to offer.§r",
   "icon": {
     "item": "bakery:chocolate_gateau_slice"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:chocolate_gateau_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

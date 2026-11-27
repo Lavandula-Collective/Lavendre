@@ -3,19 +3,25 @@
   "sort_order": 8,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Tea leaves, flowers, and herbs give the kitchen plenty to brew. Set up a §3Tea Kettle or Teapot§r for the drink you plan to prepare. Check its recipe for the leaves and serving container it needs.\n\nTea leaves can be prepared on a §3Bamboo Tray§r or in a §3Wooden or Copper Silo§r: fresh green leaves become dried green tea, then oolong, then black tea through further drying. Flowers and other herbs still follow their own drink recipes.\n\n§8§oA warm cup fits comfortably into an ordinary afternoon.§r",
-  "description_completed": "You've set up a place to brew §3Tea§r. A few leaves and a little time are a good reason to take a break.\n\n§8§oA warm cup fits comfortably into an ordinary afternoon.§r",
+  "description": "Tea leaves, flowers, and herbs give the kitchen plenty to brew. Set up a §5Tea Kettle or Teapot§r for the drink you plan to prepare. Check its recipe for the leaves and serving container it needs.\n\nTea leaves can be prepared on a §5Bamboo Tray§r or in a §5Wooden or Copper Silo§r: fresh green leaves become dried green tea, then oolong, then black tea through further drying. Flowers and other herbs still follow their own drink recipes.\n\n§8§oA warm cup fits comfortably into an ordinary afternoon.§r",
+  "description_completed": "You've set up a place to brew §5Tea§r. A few leaves and a little time are a good reason to take a break.\n\n§8§oA warm cup fits comfortably into an ordinary afternoon.§r",
   "icon": {
     "item": "herbalbrews:tea_kettle"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -188,8 +194,8 @@
       "count": 3
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 320,
   "right_panel_width": 280,
   "panel_height": 250

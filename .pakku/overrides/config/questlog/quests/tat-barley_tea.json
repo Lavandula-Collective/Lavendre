@@ -3,7 +3,7 @@
   "sort_order": 103,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Wheat Aroma Oolong Tea§r, an oolong tea with a grain-like aroma. It adds a different variation to the leaf teas you've found.\n\n§8§oA quiet drink to enjoy while the kitchen settles down.§r",
+  "description": "You've obtained §5Wheat Aroma Oolong Tea§r, an oolong tea with a grain-like aroma. It adds a different variation to the leaf teas you've found.\n\n§8§oA quiet drink to enjoy while the kitchen settles down.§r",
   "icon": {
     "item": "kaleidoscope_cookery:barley_tea"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:barley_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

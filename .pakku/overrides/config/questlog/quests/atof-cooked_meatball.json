@@ -1,9 +1,9 @@
 {
   "title": "Cooked Meatball",
-  "sort_order": 26,
+  "sort_order": 29,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Cooked Meatball§r. Shaping the meat into a small round makes a neat, savory bite.\n\n§8§oCareful hands make even small dishes worth noticing.§r",
+  "description": "You've obtained a §5Cooked Meatball§r. Shaping the meat into a small round makes a neat, savory bite.\n\n§8§oCareful hands make even small dishes worth noticing.§r",
   "icon": {
     "item": "kaleidoscope_cookery:cooked_meatball"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:cooked_meatball"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

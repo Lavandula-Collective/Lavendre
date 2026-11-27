@@ -1,9 +1,9 @@
 {
   "title": "Tosilog",
-  "sort_order": 101,
+  "sort_order": 104,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Tosilog§r, a plate of tocino, garlic rice, and egg. The three parts make a satisfying meal together.\n\n§8§oBreakfast is worth taking a little time over.§r",
+  "description": "You've discovered §5Tosilog§r, a plate of tocino, garlic rice, and egg. The three parts make a satisfying meal together.\n\n§8§oBreakfast is worth taking a little time over.§r",
   "icon": {
     "item": "ubesdelight:tosilog"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:tosilog"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

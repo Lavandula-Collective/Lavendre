@@ -3,7 +3,7 @@
   "sort_order": 125,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3Flaxen Cheese Wheel§r, a whole cheese ready to divide into smaller portions. The wheel makes a generous addition to a shared table.\n\n§8§oA little cheese is welcome beside the bread basket.§r",
+  "description": "You've discovered a §5Flaxen Cheese Wheel§r, a whole cheese ready to divide into smaller portions. The wheel makes a generous addition to a shared table.\n\n§8§oA little cheese is welcome beside the bread basket.§r",
   "icon": {
     "item": "brewinandchewin:flaxen_cheese_wheel"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:flaxen_cheese_wheel"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

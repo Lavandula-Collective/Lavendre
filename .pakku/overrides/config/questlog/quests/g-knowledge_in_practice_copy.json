@@ -1,9 +1,9 @@
 {
   "title": "Knowledge in Practice",
-  "sort_order": 6,
+  "sort_order": 8,
   "chapter": "main",
   "translatable": true,
-  "description": "An enchantment is not mastered the moment it is placed upon an item. Its power grows through continued use.\n\nEnchanted tools, weapons, and armor gain enchantment experience as you use them. As that experience accumulates, their enchantments can increase in level and become more powerful.\n\nHold §3Left Ctrl§r while viewing an item to check its progress. Newly enchanted items may have more potential than they first reveal. Keep using them to unlock it.",
+  "description": "An enchantment is not mastered the moment it is placed upon an item. Its power grows through continued use.\n\nEnchanted tools, weapons, and armor gain enchantment experience as you use them. As that experience accumulates, their enchantments can increase in level and become more powerful.\n\nHold §5Left Ctrl§r while viewing an item to check its progress. Newly enchanted items may have more potential than they first reveal. Keep using them to unlock it.",
   "icon": {
     "item": "minecraft:light"
   },
@@ -52,6 +52,6 @@
   "left_panel_width": 300,
   "panel_height": 240,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 190
 }

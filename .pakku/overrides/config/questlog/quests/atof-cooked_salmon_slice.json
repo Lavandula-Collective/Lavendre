@@ -1,9 +1,9 @@
 {
   "title": "Cooked Salmon Slice",
-  "sort_order": 34,
+  "sort_order": 37,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Salmon Slice§r, a modest portion of rich salmon. The smaller cut keeps things simple while leaving plenty of flavor.\n\n§8§oA little fish makes a pleasant light meal.§r",
+  "description": "You've discovered §5Cooked Salmon Slice§r, a modest portion of rich salmon. The smaller cut keeps things simple while leaving plenty of flavor.\n\n§8§oA little fish makes a pleasant light meal.§r",
   "icon": {
     "item": "farmersdelight:cooked_salmon_slice"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:cooked_salmon_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

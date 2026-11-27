@@ -3,7 +3,7 @@
   "sort_order": 36,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Dread Nog§r, an unusual variation built on Egg Grog. Turtle egg and fermented spider eye are among the additions that set it apart.\n\n§8§oNot the usual recipe for an evening drink.§r",
+  "description": "You've obtained §5Dread Nog§r, an unusual variation built on Egg Grog. Turtle egg and fermented spider eye are among the additions that set it apart.\n\n§8§oNot the usual recipe for an evening drink.§r",
   "icon": {
     "item": "brewinandchewin:dread_nog"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:dread_nog"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "The Caking Station",
-  "sort_order": 27,
+  "sort_order": 29,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Caking Station§r is for assembling and finishing baked treats. Bring the prepared components called for by its recipes, such as baked sheets or shells, along with their fillings and toppings.\n\nSome preparation happens at the Crafting Bowl and baking stove first. Check the finished treat's recipe to see which components to make.\n\n§8§oThe filling is often the part everyone has been waiting for.§r",
+  "description": "The §5Caking Station§r is for assembling and finishing baked treats. Bring the prepared components called for by its recipes, such as baked sheets or shells, along with their fillings and toppings.\n\nSome preparation happens at the Crafting Bowl and baking stove first. Check the finished treat's recipe to see which components to make.\n\n§8§oThe filling is often the part everyone has been waiting for.§r",
   "icon": {
     "item": "bakery:baker_station"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 250
 }

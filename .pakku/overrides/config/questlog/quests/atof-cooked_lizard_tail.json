@@ -1,9 +1,9 @@
 {
   "title": "Cooked Lizard Tail",
-  "sort_order": 43,
+  "sort_order": 46,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Cooked Lizard Tail§r, an uncommon cut prepared as a cooked dish. It's one of the more unusual foods you've come across.\n\n§8§oA small discovery for a curious cook.§r",
+  "description": "You've obtained §5Cooked Lizard Tail§r, an uncommon cut prepared as a cooked dish. It's one of the more unusual foods you've come across.\n\n§8§oA small discovery for a curious cook.§r",
   "icon": {
     "item": "naturalist:cooked_lizard_tail"
   },
@@ -75,9 +75,10 @@
       "item": "naturalist:cooked_lizard_tail"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

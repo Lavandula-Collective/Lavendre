@@ -3,7 +3,7 @@
   "sort_order": 229,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Ube Milk Tea§r, a creamy drink made with ube. It adds a distinctive variation to the familiar pairing of tea and milk.\n\n§8§oA sweet drink to enjoy while the afternoon slows down.§r",
+  "description": "You've discovered §5Ube Milk Tea§r, a creamy drink made with ube. It adds a distinctive variation to the familiar pairing of tea and milk.\n\n§8§oA sweet drink to enjoy while the afternoon slows down.§r",
   "icon": {
     "item": "ubesdelight:milk_tea_ube"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:milk_tea_ube"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 34,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered a §3Slice of Chocolate Tart§r, a small serving of rich chocolate and pastry. It keeps the larger tart's flavor in an individual portion.\n\n§8§oA little chocolate can be enough.§r",
+  "description": "You've discovered a §5Slice of Chocolate Tart§r, a small serving of rich chocolate and pastry. It keeps the larger tart's flavor in an individual portion.\n\n§8§oA little chocolate can be enough.§r",
   "icon": {
     "item": "bakery:chocolate_tart_slice"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:chocolate_tart_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

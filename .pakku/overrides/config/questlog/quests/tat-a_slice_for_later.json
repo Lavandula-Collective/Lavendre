@@ -3,8 +3,8 @@
   "sort_order": 15,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "A finished wheel is ready to share. Cut a §3Cheese Wheel§r with a knife on a cutting board to make smaller wedges.\n\n§8§oA little cheese goes nicely beside the bread.§r",
-  "description_completed": "You've portioned a §3Cheese Wheel§r into wedges, ready for a small snack or a larger meal.\n\n§8§oA little cheese goes nicely beside the bread.§r",
+  "description": "A finished wheel is ready to share. Cut a §5Cheese Wheel§r with a knife on a cutting board to make smaller wedges.\n\n§8§oA little cheese goes nicely beside the bread.§r",
+  "description_completed": "You've portioned a §5Cheese Wheel§r into wedges, ready for a small snack or a larger meal.\n\n§8§oA little cheese goes nicely beside the bread.§r",
   "icon": {
     "item": "brewinandchewin:flaxen_cheese_wedge"
   },
@@ -63,8 +63,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 240

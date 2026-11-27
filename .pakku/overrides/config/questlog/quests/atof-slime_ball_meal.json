@@ -1,9 +1,9 @@
 {
   "title": "Slime Ball Meal",
-  "sort_order": 220,
+  "sort_order": 223,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Slime Ball Meal§r, a preparation built around a very unusual ingredient. It's certainly different from an ordinary plate of meat and vegetables.\n\n§8§oA curious result of trying something different in the kitchen.§r",
+  "description": "You've found §5Slime Ball Meal§r, a preparation built around a very unusual ingredient. It's certainly different from an ordinary plate of meat and vegetables.\n\n§8§oA curious result of trying something different in the kitchen.§r",
   "icon": {
     "item": "kaleidoscope_cookery:slime_ball_meal"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:slime_ball_meal"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

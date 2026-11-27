@@ -1,9 +1,9 @@
 {
   "title": "Eternal Moon",
-  "sort_order": 4,
+  "sort_order": 7,
   "chapter": "lullaby_of_the_new_moon",
   "translatable": true,
-  "description": "You've experienced the §3Eternal Moon§r, and the fields offered a fuller harvest. Aria's blessing left more to carry home, store for later, and keep for another planting.\n\n§8§oThe harvest tales remember Aria, keeper of the largest moon, by the fields that fed the forest settlements. Her pull was said to raise the tides, and people learned to count their seasons beneath her light. When a lean season ended, the first grain was divided between the table and the next sowing. No household could spend the whole blessing at once. Some had to be kept for those who would work the land after them.§r\n\n§8§oAlong the coast, Aria was remembered for a different harvest. When boats lay stranded beyond a broken shore, she was said to have drawn the tide high enough to carry them home. The people who watched understood why the same name belonged to their fields and their sea. Her strength moved what they could never move alone, yet the boats still needed hands upon their oars. In their songs, she remained beside that effort until the last vessel reached its landing.§r\n\n§8§o“The tide returns because it has somewhere to go. Keep a little grain for the earth, and a place at your table for the one still on the road. I would have my light find you living here again, long after this harvest has been forgotten.”\n— Attributed to Aria§r",
+  "description": "You've experienced the §5Eternal Moon§r, and the fields offered a fuller harvest. Aria's blessing left more to carry home, store for later, and keep for another planting.\n\n§8§oAnother night beneath Aria’s moon may bring back the story of the people who kept its harvest.§r",
   "icon": {
     "item": "minecraft:wheat"
   },
@@ -36,9 +36,10 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "left_panel_width": 430,
-  "panel_height": 360,
+  "left_panel_width": 320,
+  "panel_height": 220,
   "details_open_by_default": false,
   "disable_details_button": false,
-  "right_panel_width": 190
+  "right_panel_width": 190,
+  "hide_when_completed": false
 }

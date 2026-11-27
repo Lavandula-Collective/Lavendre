@@ -3,8 +3,8 @@
   "sort_order": 6,
   "chapter": "moments_worth_keeping",
   "translatable": true,
-  "description": "Print a frame at the Lightroom and collect the §3Photograph§r. Choose the frame you would most like to see again; you can return to the developed roll for other prints.\n\n§8§oA print is a small thing to bring back from a long day.§r",
-  "description_completed": "You've collected a §3Photograph§r to display, share, or keep.\n\n§8§oA print is a small thing to bring back from a long day.§r",
+  "description": "Print a frame at the Lightroom and collect the §5Photograph§r. Choose the frame you would most like to see again; you can return to the developed roll for other prints.\n\n§8§oA print is a small thing to bring back from a long day.§r",
+  "description_completed": "You've collected a §5Photograph§r to display, share, or keep.\n\n§8§oA print is a small thing to bring back from a long day.§r",
   "icon": {
     "item": "exposure:photograph"
   },
@@ -49,8 +49,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
   "panel_height": 200

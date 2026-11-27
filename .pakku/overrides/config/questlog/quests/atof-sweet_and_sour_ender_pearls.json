@@ -1,9 +1,9 @@
 {
   "title": "Sweet and Sour Ender Pearls",
-  "sort_order": 230,
+  "sort_order": 233,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Sweet and Sour Ender Pearls§r, an unusual ingredient given a familiar sweet-and-sour preparation. It's one of the more curious dishes you've come across.\n\n§8§oNot an ingredient usually found beside the cooking pot.§r",
+  "description": "You've found §5Sweet and Sour Ender Pearls§r, an unusual ingredient given a familiar sweet-and-sour preparation. It's one of the more curious dishes you've come across.\n\n§8§oNot an ingredient usually found beside the cooking pot.§r",
   "icon": {
     "item": "kaleidoscope_cookery:sweet_and_sour_ender_pearls"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:sweet_and_sour_ender_pearls"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

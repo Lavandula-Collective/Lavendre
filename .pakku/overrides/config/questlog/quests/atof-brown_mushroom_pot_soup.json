@@ -1,9 +1,9 @@
 {
   "title": "Brown Mushroom Pot Soup",
-  "sort_order": 253,
+  "sort_order": 256,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Brown Mushroom Pot Soup§r, a small pot of soup made with brown mushrooms. The familiar woodland ingredient gives it an earthy flavor.\n\n§8§oA warm little pot for a cool afternoon.§r",
+  "description": "You've obtained §5Brown Mushroom Pot Soup§r, a small pot of soup made with brown mushrooms. The familiar woodland ingredient gives it an earthy flavor.\n\n§8§oA warm little pot for a cool afternoon.§r",
   "icon": {
     "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:brown_mushroom_pot_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

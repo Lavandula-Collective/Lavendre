@@ -3,7 +3,7 @@
   "sort_order": 77,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Pandesal Leaf Feast§r, arranging soft bread rolls together on leaves. It's a generous way to serve an everyday staple.\n\n§8§oBread is an easy thing to share.§r",
+  "description": "You've obtained a §5Pandesal Leaf Feast§r, arranging soft bread rolls together on leaves. It's a generous way to serve an everyday staple.\n\n§8§oBread is an easy thing to share.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_pandesal"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_pandesal"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

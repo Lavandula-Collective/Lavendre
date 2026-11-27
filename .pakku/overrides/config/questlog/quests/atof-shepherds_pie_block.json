@@ -1,9 +1,9 @@
 {
   "title": "Shepherd's Pie",
-  "sort_order": 143,
+  "sort_order": 146,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Shepherd's Pie§r, a hearty bake with a potato topping over a savory filling. The larger dish is ready to divide into portions.\n\n§8§oA warm bake makes a shared supper easy.§r",
+  "description": "You've obtained §5Shepherd's Pie§r, a hearty bake with a potato topping over a savory filling. The larger dish is ready to divide into portions.\n\n§8§oA warm bake makes a shared supper easy.§r",
   "icon": {
     "item": "farmersdelight:shepherds_pie_block"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:shepherds_pie_block"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

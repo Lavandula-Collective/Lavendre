@@ -1,9 +1,9 @@
 {
   "title": "Chicken Inasal",
-  "sort_order": 53,
+  "sort_order": 56,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Chicken Inasal§r, an aromatic chicken dish made with lemongrass. It's a fragrant change from plain cooked chicken.\n\n§8§oThe aroma gives everyone a reason to linger near the kitchen.§r",
+  "description": "You've discovered §5Chicken Inasal§r, an aromatic chicken dish made with lemongrass. It's a fragrant change from plain cooked chicken.\n\n§8§oThe aroma gives everyone a reason to linger near the kitchen.§r",
   "icon": {
     "item": "ubesdelight:chicken_inasal"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:chicken_inasal"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

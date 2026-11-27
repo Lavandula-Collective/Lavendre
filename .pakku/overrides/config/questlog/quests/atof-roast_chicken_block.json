@@ -1,9 +1,9 @@
 {
   "title": "Roast Chicken",
-  "sort_order": 137,
+  "sort_order": 140,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Roast Chicken§r, a whole roast presented for serving. It's a generous centerpiece with enough to divide into smaller portions.\n\n§8§oA good dish to set out when there's company.§r",
+  "description": "You've obtained §5Roast Chicken§r, a whole roast presented for serving. It's a generous centerpiece with enough to divide into smaller portions.\n\n§8§oA good dish to set out when there's company.§r",
   "icon": {
     "item": "farmersdelight:roast_chicken_block"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:roast_chicken_block"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

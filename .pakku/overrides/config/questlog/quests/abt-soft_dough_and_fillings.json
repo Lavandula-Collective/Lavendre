@@ -3,8 +3,8 @@
   "sort_order": 7,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "Use the §3Baking Mat§r and a rolling pin to prepare dough for Pandesal, Ensaymada, or Hopia. The raw pieces and their finished bakes have separate recipes, so follow the preparation for the treat you chose.\n\n§8§oA few small rolls are easy to gather around.§r",
-  "description_completed": "You've prepared dough or a finished bake for §3Pandesal, Ensaymada, or Hopia§r.\n\n§8§oA few small rolls are easy to gather around.§r",
+  "description": "Use the §5Baking Mat§r and a rolling pin to prepare dough for Pandesal, Ensaymada, or Hopia. The raw pieces and their finished bakes have separate recipes, so follow the preparation for the treat you chose.\n\n§8§oA few small rolls are easy to gather around.§r",
+  "description_completed": "You've prepared dough or a finished bake for §5Pandesal, Ensaymada, or Hopia§r.\n\n§8§oA few small rolls are easy to gather around.§r",
   "icon": {
     "item": "ubesdelight:pandesal"
   },

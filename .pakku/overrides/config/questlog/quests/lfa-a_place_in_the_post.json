@@ -73,6 +73,10 @@
       "icon": {
         "item": "envelope:mailbox"
       }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:g-where_the_lavender_blooms"
     }
   ],
   "objectives": [

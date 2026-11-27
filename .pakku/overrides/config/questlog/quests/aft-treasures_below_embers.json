@@ -11,10 +11,11 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-a_humble_fishing_rod",
-      "icon": {
-        "item": "minecraft:fishing_rod"
-      }
+      "quest": "questlog:aft-treasures_below_waves"
+    },
+    {
+      "type": "questlog:visit_dimension",
+      "dimension": "minecraft:the_nether"
     }
   ],
   "objectives": [

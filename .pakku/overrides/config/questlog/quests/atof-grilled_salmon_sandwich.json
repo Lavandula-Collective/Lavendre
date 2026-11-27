@@ -1,9 +1,9 @@
 {
   "title": "Grilled Salmon Sandwich",
-  "sort_order": 91,
+  "sort_order": 94,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Grilled Salmon Sandwich§r, with grilled fish as its filling. Rich salmon makes a substantial change from an ordinary sandwich.\n\n§8§oA fish lunch, with no need for a knife and fork.§r",
+  "description": "You've discovered a §5Grilled Salmon Sandwich§r, with grilled fish as its filling. Rich salmon makes a substantial change from an ordinary sandwich.\n\n§8§oA fish lunch, with no need for a knife and fork.§r",
   "icon": {
     "item": "bakery:grilled_salmon_sandwich"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:grilled_salmon_sandwich"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

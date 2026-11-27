@@ -3,7 +3,7 @@
   "sort_order": 30,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered a §3Slice of Bundt Cake§r, a wedge from the familiar ring-shaped cake. The curved edge shows a little of the mold that shaped it.\n\n§8§oA plain cake can still look thoughtfully made.§r",
+  "description": "You've discovered a §5Slice of Bundt Cake§r, a wedge from the familiar ring-shaped cake. The curved edge shows a little of the mold that shaped it.\n\n§8§oA plain cake can still look thoughtfully made.§r",
   "icon": {
     "item": "bakery:bundt_cake_slice"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:bundt_cake_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

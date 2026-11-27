@@ -1,9 +1,9 @@
 {
   "title": "Stir-fried Pork with Peppers on Rice",
-  "sort_order": 192,
+  "sort_order": 195,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Stir-fried Pork with Peppers on Rice§r, serving the pork and peppers over plain rice. It's a straightforward way to turn the stir-fry into a full meal.\n\n§8§oA little rice makes room for the rest of supper.§r",
+  "description": "You've obtained §5Stir-fried Pork with Peppers on Rice§r, serving the pork and peppers over plain rice. It's a straightforward way to turn the stir-fry into a full meal.\n\n§8§oA little rice makes room for the rest of supper.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers_rice_bowl"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

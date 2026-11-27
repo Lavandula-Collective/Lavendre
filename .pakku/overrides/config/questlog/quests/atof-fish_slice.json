@@ -1,9 +1,9 @@
 {
   "title": "Fish Slice",
-  "sort_order": 31,
+  "sort_order": 34,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Fish Slice§r, a neat portion cut from a larger fish. It's still uncooked, showing one of the steps between a whole catch and a meal.\n\n§8§oA sharp knife makes the work a little tidier.§r",
+  "description": "You've obtained a §5Fish Slice§r, a neat portion cut from a larger fish. It's still uncooked, showing one of the steps between a whole catch and a meal.\n\n§8§oA sharp knife makes the work a little tidier.§r",
   "icon": {
     "item": "tide:fish_slice"
   },
@@ -75,9 +75,10 @@
       "item": "tide:fish_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

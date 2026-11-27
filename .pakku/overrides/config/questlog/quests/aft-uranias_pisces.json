@@ -3,7 +3,7 @@
   "sort_order": 76,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Urania's Pisces§r, an unusual fish counted among the ocean's more elusive discoveries.\n\n§8§oThere is always something worth noticing along the shore.§r",
+  "description": "You've obtained §5Urania's Pisces§r, an unusual fish counted among the ocean's more elusive discoveries.\n\n§8§oThere is always something worth noticing along the shore.§r",
   "icon": {
     "item": "tide:uranias_pisces"
   },
@@ -81,9 +81,10 @@
       "count": 16
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

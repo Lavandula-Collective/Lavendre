@@ -3,8 +3,8 @@
   "sort_order": 17,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Let your §3Seed Drill§r plant a crop on prepared farmland. Keep suitable seeds in its storage and pull it over a ready row. A successful planting is enough to begin; you can extend the rows when the farm needs them.\n\n§8§oA well-prepared tool soon finds its place in the field.§r",
-  "description_completed": "Your §3Seed Drill§r has planted a crop. The cart is ready to help with the rest of the rows.\n\n§8§oA well-prepared tool soon finds its place in the field.§r",
+  "description": "Let your §5Seed Drill§r plant a crop on prepared farmland. Keep suitable seeds in its storage and pull it over a ready row. A successful planting is enough to begin; you can extend the rows when the farm needs them.\n\n§8§oA well-prepared tool soon finds its place in the field.§r",
+  "description_completed": "Your §5Seed Drill§r has planted a crop. The cart is ready to help with the rest of the rows.\n\n§8§oA well-prepared tool soon finds its place in the field.§r",
   "icon": {
     "item": "niftycarts:oak_seed_drill"
   },

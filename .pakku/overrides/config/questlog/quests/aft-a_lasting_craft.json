@@ -4,7 +4,7 @@
   "chapter": "a_fishermans_tale",
   "translatable": true,
   "hide_when_completed": true,
-  "description": "Take your craftsmanship further by upgrading your §dCrystal Fishing Rod§r into a §bDiamond Fishing Rod§r, made with one of the world's most enduring materials.\n\n§8§oSome things are worth the effort to perfect, and your fishing craft is no exception.§r",
+  "description": "Prepare a §5Diamond Fishing Rod§r at a Smithing Table with §5String§r and §5Diamond§r. A basic Fishing Rod can be upgraded directly; you can choose the material you have without crafting every earlier tier.\n\n§8§oA familiar rod can take a different shape in practiced hands.§r",
   "icon": {
     "item": "tide:diamond_fishing_rod"
   },
@@ -13,10 +13,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-a_clearer_view",
-      "icon": {
-        "item": "tide:crystal_fishing_rod"
-      }
+      "quest": "questlog:aft-a_humble_fishing_rod"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:diamond",
+          "icon": {
+            "item": "minecraft:diamond"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:diamond_fishing_rod",
+          "icon": {
+            "item": "tide:diamond_fishing_rod"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

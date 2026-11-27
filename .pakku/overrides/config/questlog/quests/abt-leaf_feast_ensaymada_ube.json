@@ -3,7 +3,7 @@
   "sort_order": 75,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained an §3Ube Ensaymada Leaf Feast§r, a generous serving of ube-flavored sweet buns. The leaves give the colorful bakes a simple setting.\n\n§8§oSomething sweet to set out for an afternoon gathering.§r",
+  "description": "You've obtained an §5Ube Ensaymada Leaf Feast§r, a generous serving of ube-flavored sweet buns. The leaves give the colorful bakes a simple setting.\n\n§8§oSomething sweet to set out for an afternoon gathering.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_ensaymada_ube"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_ensaymada_ube"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

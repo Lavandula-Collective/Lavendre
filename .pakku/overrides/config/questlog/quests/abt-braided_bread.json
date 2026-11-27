@@ -3,7 +3,7 @@
   "sort_order": 17,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained §3Braided Bread§r, with strands of dough worked into a patterned loaf. The braid gives a plain staple a carefully finished appearance.\n\n§8§oA little shaping makes the loaf look especially inviting.§r",
+  "description": "You've obtained §5Braided Bread§r, with strands of dough worked into a patterned loaf. The braid gives a plain staple a carefully finished appearance.\n\n§8§oA little shaping makes the loaf look especially inviting.§r",
   "icon": {
     "item": "bakery:braided_bread"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:braided_bread"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

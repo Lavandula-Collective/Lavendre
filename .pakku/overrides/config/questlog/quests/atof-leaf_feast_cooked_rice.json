@@ -1,9 +1,9 @@
 {
   "title": "Cooked Rice Leaf Feast",
-  "sort_order": 72,
+  "sort_order": 75,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Cooked Rice Leaf Feast§r, a generous spread of plain rice laid out on leaves. It's a simple staple presented with sharing in mind.\n\n§8§oThere is plenty of room for company around this meal.§r",
+  "description": "You've obtained a §5Cooked Rice Leaf Feast§r, a generous spread of plain rice laid out on leaves. It's a simple staple presented with sharing in mind.\n\n§8§oThere is plenty of room for company around this meal.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_cooked_rice"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_cooked_rice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

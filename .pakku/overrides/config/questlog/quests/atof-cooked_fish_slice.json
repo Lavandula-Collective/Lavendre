@@ -1,9 +1,9 @@
 {
   "title": "Cooked Fish Slice",
-  "sort_order": 32,
+  "sort_order": 35,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Cooked Fish Slice§r, a small portion of fish already cooked. It makes a simple bite without needing a whole fish on the plate.\n\n§8§oA small helping can be quite enough.§r",
+  "description": "You've discovered a §5Cooked Fish Slice§r, a small portion of fish already cooked. It makes a simple bite without needing a whole fish on the plate.\n\n§8§oA small helping can be quite enough.§r",
   "icon": {
     "item": "tide:cooked_fish_slice"
   },
@@ -75,9 +75,10 @@
       "item": "tide:cooked_fish_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

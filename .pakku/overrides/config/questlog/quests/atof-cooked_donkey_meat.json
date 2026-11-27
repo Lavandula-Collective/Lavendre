@@ -1,9 +1,9 @@
 {
   "title": "Cooked Donkey Meat",
-  "sort_order": 24,
+  "sort_order": 27,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Donkey Meat§r, another kind of meat prepared as a simple cooked dish. It's a change from the more familiar cuts in the kitchen.\n\n§8§oThere's room for something different at the table.§r",
+  "description": "You've discovered §5Cooked Donkey Meat§r, another kind of meat prepared as a simple cooked dish. It's a change from the more familiar cuts in the kitchen.\n\n§8§oThere's room for something different at the table.§r",
   "icon": {
     "item": "kaleidoscope_cookery:cooked_donkey_meat"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:cooked_donkey_meat"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

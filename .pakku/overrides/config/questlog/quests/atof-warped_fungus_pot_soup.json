@@ -1,9 +1,9 @@
 {
   "title": "Warped Fungus Pot Soup",
-  "sort_order": 255,
+  "sort_order": 258,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Warped Fungus Pot Soup§r, a pot soup made with an unusual fungus. The familiar serving style gives this ingredient a straightforward preparation.\n\n§8§oA different ingredient in a familiar little pot.§r",
+  "description": "You've found §5Warped Fungus Pot Soup§r, a pot soup made with an unusual fungus. The familiar serving style gives this ingredient a straightforward preparation.\n\n§8§oA different ingredient in a familiar little pot.§r",
   "icon": {
     "item": "kaleidoscope_cookery:warped_fungus_pot_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:warped_fungus_pot_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

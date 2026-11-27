@@ -3,7 +3,7 @@
   "sort_order": 73,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained an §3Ensaymada Leaf Feast§r, a leaf-lined spread of sweet buns. The larger serving makes this soft bake a welcoming choice for company.\n\n§8§oEnough buns for everyone to have one.§r",
+  "description": "You've obtained an §5Ensaymada Leaf Feast§r, a leaf-lined spread of sweet buns. The larger serving makes this soft bake a welcoming choice for company.\n\n§8§oEnough buns for everyone to have one.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_ensaymada"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_ensaymada"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

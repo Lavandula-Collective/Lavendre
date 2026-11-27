@@ -1,9 +1,9 @@
 {
   "title": "Brewing in a Teapot",
-  "sort_order": 36,
+  "sort_order": 38,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Teapot§r brews tea from a fluid base and the tea ingredient shown in its recipe. Add the required fluid first, then the ingredient, and allow the preparation to finish. The pot cannot be picked up while it is processing.\n\nBring the correct prepared leaves or tea bag for the drink. Green, oolong, and black tea leaves are successive drying stages made on a Bamboo Tray or in a Wooden or Copper Silo. Check the serving cup or container before collecting the finished tea.\n\n§8§oThere is time to put out a cup while the tea brews.§r",
+  "description": "The §5Teapot§r brews tea from a fluid base and the tea ingredient shown in its recipe. Add the required fluid first, then the ingredient, and allow the preparation to finish. The pot cannot be picked up while it is processing.\n\nBring the correct prepared leaves or tea bag for the drink. Green, oolong, and black tea leaves are successive drying stages made on a Bamboo Tray or in a Wooden or Copper Silo. Check the serving cup or container before collecting the finished tea.\n\n§8§oThere is time to put out a cup while the tea brews.§r",
   "icon": {
     "item": "kaleidoscope_cookery:teapot"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 320,
   "panel_height": 260,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 270
 }

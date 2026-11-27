@@ -1,9 +1,9 @@
 {
   "title": "Beetroot Soup",
-  "sort_order": 104,
+  "sort_order": 107,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Beetroot Soup§r, a simple soup made from a familiar garden root. Beetroot gives the bowl its deep red color and earthy flavor.\n\n§8§oA warm bowl is welcome on a cool evening.§r",
+  "description": "You've discovered §5Beetroot Soup§r, a simple soup made from a familiar garden root. Beetroot gives the bowl its deep red color and earthy flavor.\n\n§8§oA warm bowl is welcome on a cool evening.§r",
   "icon": {
     "item": "minecraft:beetroot_soup"
   },
@@ -75,9 +75,10 @@
       "item": "minecraft:beetroot_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

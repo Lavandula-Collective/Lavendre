@@ -3,7 +3,7 @@
   "sort_order": 113,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Wheat Aroma Oolong Tea Bag§r, a packet of the grain-scented oolong preparation. The serving is kept neatly together until brewing.\n\n§8§oA modest packet can be enough for a quiet break.§r",
+  "description": "You've obtained a §5Wheat Aroma Oolong Tea Bag§r, a packet of the grain-scented oolong preparation. The serving is kept neatly together until brewing.\n\n§8§oA modest packet can be enough for a quiet break.§r",
   "icon": {
     "item": "kaleidoscope_cookery:barley_tea_bag"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:barley_tea_bag"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "A Recipe to Keep",
-  "sort_order": 18,
+  "sort_order": 20,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Recipe Record§r keeps a Wok or Stockpot preparation handy. Use it on the cookware to record its ingredients. For another batch, the cookware must be empty, open, and ready, with the correct base already prepared.\n\nThe record helps add ingredients for a repeated recipe. Keep the required ingredients in your inventory and continue tending the dish as usual.\n\n§8§oSome recipes soon become part of the household routine.§r",
+  "description": "A §5Recipe Record§r keeps a Wok or Stockpot preparation handy. Use it on the cookware to record its ingredients. For another batch, the cookware must be empty, open, and ready, with the correct base already prepared.\n\nThe record helps add ingredients for a repeated recipe. Keep the required ingredients in your inventory and continue tending the dish as usual.\n\n§8§oSome recipes soon become part of the household routine.§r",
   "icon": {
     "item": "kaleidoscope_cookery:recipe_item"
   },
@@ -69,6 +69,7 @@
   "left_panel_width": 300,
   "panel_height": 240,
   "details_open_by_default": false,
-  "disable_details_button": false,
-  "right_panel_width": 220
+  "disable_details_button": true,
+  "right_panel_width": 220,
+  "hide_when_completed": true
 }

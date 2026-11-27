@@ -3,7 +3,7 @@
   "sort_order": 123,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Hot Cocoa§r, a warm chocolate drink. Its rich, sweet flavor makes a comforting change from tea or coffee.\n\n§8§oA good cup to hold while the rain passes.§r",
+  "description": "You've obtained §5Hot Cocoa§r, a warm chocolate drink. Its rich, sweet flavor makes a comforting change from tea or coffee.\n\n§8§oA good cup to hold while the rain passes.§r",
   "icon": {
     "item": "farmersdelight:hot_cocoa"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:hot_cocoa"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

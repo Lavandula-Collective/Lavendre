@@ -1,9 +1,9 @@
 {
   "title": "Spicy Chicken",
-  "sort_order": 226,
+  "sort_order": 229,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Spicy Chicken§r, a bolder preparation of a familiar poultry dish. The spicy flavor sets it apart from plain cooked chicken.\n\n§8§oSomething lively for an otherwise ordinary supper.§r",
+  "description": "You've discovered §5Spicy Chicken§r, a bolder preparation of a familiar poultry dish. The spicy flavor sets it apart from plain cooked chicken.\n\n§8§oSomething lively for an otherwise ordinary supper.§r",
   "icon": {
     "item": "kaleidoscope_cookery:spicy_chicken"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:spicy_chicken"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 221,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Ensaymada§r, a soft sweet bun. It's a simple bake to enjoy on its own alongside a warm drink.\n\n§8§oA quiet morning is a good time for a favorite bun.§r",
+  "description": "You've discovered §5Ensaymada§r, a soft sweet bun. It's a simple bake to enjoy on its own alongside a warm drink.\n\n§8§oA quiet morning is a good time for a favorite bun.§r",
   "icon": {
     "item": "ubesdelight:ensaymada"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:ensaymada"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 85,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Iron Tetra§r, a fish with a protective metallic frame.\n\n§8§oThe water is quiet beneath the stone.§r",
+  "description": "You've discovered §5Iron Tetra§r, a fish with a protective metallic frame.\n\n§8§oThe water is quiet beneath the stone.§r",
   "icon": {
     "item": "tide:iron_tetra"
   },
@@ -75,9 +75,10 @@
       "item": "tide:iron_tetra"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

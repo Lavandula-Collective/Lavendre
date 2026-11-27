@@ -3,19 +3,25 @@
   "sort_order": 3,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Fruit and sugar make a good beginning for preserves. Prepare a §3Jam, Jelly, Marmalade, or Chocolate Spread§r using its recipe. Different preserves use different preparations, so there is no need to make every kind at once.\n\n§8§oA small jar is a useful thing to have ready.§r",
-  "description_completed": "You've prepared your first §3Preserve§r. A jar on the shelf makes plain bread a little more inviting.\n\n§8§oA small jar is a useful thing to have ready.§r",
+  "description": "Fruit and sugar make a good beginning for preserves. Prepare a §5Jam, Jelly, Marmalade, or Chocolate Spread§r using its recipe. Different preserves use different preparations, so there is no need to make every kind at once.\n\n§8§oA small jar is a useful thing to have ready.§r",
+  "description_completed": "You've prepared your first §5Preserve§r. A jar on the shelf makes plain bread a little more inviting.\n\n§8§oA small jar is a useful thing to have ready.§r",
   "icon": {
     "item": "bakery:strawberry_jam"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -202,8 +208,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 240

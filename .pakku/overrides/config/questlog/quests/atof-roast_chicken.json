@@ -1,9 +1,9 @@
 {
   "title": "Plate of Roast Chicken",
-  "sort_order": 138,
+  "sort_order": 141,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Plate of Roast Chicken§r, a serving taken from the larger roast. It makes the familiar chicken dish into an individual meal.\n\n§8§oThere's something welcoming about being handed a full plate.§r",
+  "description": "You've discovered a §5Plate of Roast Chicken§r, a serving taken from the larger roast. It makes the familiar chicken dish into an individual meal.\n\n§8§oThere's something welcoming about being handed a full plate.§r",
   "icon": {
     "item": "farmersdelight:roast_chicken"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:roast_chicken"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

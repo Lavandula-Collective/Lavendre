@@ -3,7 +3,7 @@
   "sort_order": 17,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "The moon has long guided those who make their living by the water. Craft a §3Lunar Calendar§r to keep track of its phases and observe the changing nights.\n\n§8§oEven the quietest waters follow the rhythm of the moon.§r",
+  "description": "The moon has long guided those who make their living by the water. Craft a §5Lunar Calendar§r to keep track of its phases and observe the changing nights.\n\n§8§oEven the quietest waters follow the rhythm of the moon.§r",
   "icon": {
     "item": "tide:lunar_calendar"
   },
@@ -11,9 +11,13 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-the_anglers_workbench",
+      "quest": "questlog:aft-a_little_tackle"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "item": "minecraft:ink_sac",
       "icon": {
-        "item": "tide:angling_table"
+        "item": "minecraft:ink_sac"
       }
     }
   ],

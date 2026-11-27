@@ -3,7 +3,7 @@
   "sort_order": 120,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Cherry Blossom Coffee§r, a floral variation on a familiar coffee. It offers a different combination from the usual honey or chocolate additions.\n\n§8§oA small change can make a daily cup feel special.§r",
+  "description": "You've discovered §5Cherry Blossom Coffee§r, a floral variation on a familiar coffee. It offers a different combination from the usual honey or chocolate additions.\n\n§8§oA small change can make a daily cup feel special.§r",
   "icon": {
     "item": "rusticdelight:cherry_blossom_coffee"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:cherry_blossom_coffee"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

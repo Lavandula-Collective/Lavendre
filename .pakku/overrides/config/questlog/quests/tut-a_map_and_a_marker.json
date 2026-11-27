@@ -2,7 +2,7 @@
   "title": "A Map and a Marker",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Press §3M§r to open the §3World Map§r and look over the places you have explored. Press §3U§r while in the world to open your §3Waypoints§r, where you can manage markers for home, a useful stop, or somewhere you want to return to.\n\nA few named markers can make a long route easier to follow. The map records your travels as you explore; there is still plenty beyond its familiar edges to find.\n\n§8§oIt is comforting to know the way home.§r",
+  "description": "Press §5M§r to open the §5World Map§r and look over the places you have explored. Press §5U§r while in the world to open your §5Waypoints§r, where you can manage markers for home, a useful stop, or somewhere you want to return to.\n\nA few named markers can make a long route easier to follow. The map records your travels as you explore; there is still plenty beyond its familiar edges to find.\n\n§8§oIt is comforting to know the way home.§r",
   "icon": {
     "item": "minecraft:filled_map"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "left_panel_width": 320,
-  "right_panel_width": 240,
+  "right_panel_width": 170,
   "panel_height": 220,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "sort_order": 4
+  "sort_order": 6,
+  "requirements": [],
+  "disable_details_button": true
 }

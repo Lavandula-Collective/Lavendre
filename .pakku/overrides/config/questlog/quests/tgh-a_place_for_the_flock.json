@@ -3,8 +3,8 @@
   "sort_order": 20,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "A §3Chicken Coop§r adds a dedicated shelter and egg collection point to the farm. Prepare a nest and the coop using their recipes, then work with the coop's own chicken-handling features.\n\n§8§oA little shelter makes an animal area feel well kept.§r",
-  "description_completed": "You've set up or inspected a §3Chicken Coop§r.\n\n§8§oA little shelter makes an animal area feel well kept.§r",
+  "description": "A §5Chicken Coop§r adds a dedicated shelter and egg collection point to the farm. Prepare a nest and the coop using their recipes, then work with the coop's own chicken-handling features.\n\n§8§oA little shelter makes an animal area feel well kept.§r",
+  "description_completed": "You've set up or inspected a §5Chicken Coop§r.\n\n§8§oA little shelter makes an animal area feel well kept.§r",
   "icon": {
     "item": "farm_and_charm:chicken_coop"
   },
@@ -16,6 +16,32 @@
       "icon": {
         "item": "farmersdelight:tomato_seeds"
       }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:egg",
+          "icon": {
+            "item": "minecraft:egg"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:feather",
+          "icon": {
+            "item": "minecraft:feather"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:chicken_coop",
+          "icon": {
+            "item": "farm_and_charm:chicken_coop"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -63,8 +89,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 240

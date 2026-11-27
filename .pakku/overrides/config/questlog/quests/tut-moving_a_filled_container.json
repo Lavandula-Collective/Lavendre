@@ -2,7 +2,7 @@
   "title": "Moving a Filled Container",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Some storage can be moved without emptying it first. With §3both hands empty§r, stand close, §3sneak§r, and §3right-click§r a suitable chest, barrel, or permitted storage furnishing to pick it up. Right-click a suitable spot to set it down again.\n\nCarrying something heavy slows your movement. This works with selected storage pieces, rather than every block, so try it when rearranging a pantry or workshop.\n\n§8§oMoving a cupboard need not mean unpacking the whole room.§r",
+  "description": "Some storage can be moved without emptying it first. With §5both hands empty§r, stand close, §5sneak§r, and §5right-click§r a suitable chest, barrel, or permitted storage furnishing to pick it up. Right-click a suitable spot to set it down again.\n\nCarrying something heavy slows your movement. This works with selected storage pieces, rather than every block, so try it when rearranging a pantry or workshop.\n\n§8§oMoving a cupboard need not mean unpacking the whole room.§r",
   "icon": {
     "item": "minecraft:chest"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "left_panel_width": 320,
-  "right_panel_width": 240,
+  "right_panel_width": 170,
   "panel_height": 240,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "sort_order": 6
+  "sort_order": 8,
+  "requirements": [],
+  "disable_details_button": true
 }

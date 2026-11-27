@@ -2,7 +2,7 @@
   "title": "A Closer Look",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Use §3C§r to zoom in when you want a closer look at the landscape, a distant build, or something moving beyond the trees. It is a convenient way to study a view while choosing where to go.\n\nFor recording distant discoveries in the §3Field Guide§r, use a §3Spyglass§r and keep looking at your subject. The ordinary zoom control is a viewing aid; the Spyglass provides the guide's longer discovery range.\n\n§8§oThere is time to look before choosing a path.§r",
+  "description": "Use §5C§r to zoom in when you want a closer look at the landscape, a distant build, or something moving beyond the trees. It is a convenient way to study a view while choosing where to go.\n\nFor recording distant discoveries in the §5Field Guide§r, use a §5Spyglass§r and keep looking at your subject. The ordinary zoom control is a viewing aid; the Spyglass provides the guide's longer discovery range.\n\n§8§oThere is time to look before choosing a path.§r",
   "icon": {
     "item": "minecraft:spyglass"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "left_panel_width": 320,
-  "right_panel_width": 240,
+  "right_panel_width": 170,
   "panel_height": 240,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "sort_order": 8
+  "sort_order": 10,
+  "requirements": [],
+  "disable_details_button": true
 }

@@ -3,8 +3,8 @@
   "sort_order": 9,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "Not every meal belongs in a pot or pan. The §3Shawarma Spit§r offers another way to prepare food, slowly roasting ingredients over heat as they turn.\n\nCraft a §3Shawarma Spit§r and bring the art of roasting into your growing kitchen.\n\n§8§oSome of the finest flavors are worth turning and waiting for.§r",
-  "description_completed": "You've crafted a §3Shawarma Spit§r, adding a new way to prepare roasted dishes to your kitchen. With patience and a steady source of heat, even simple ingredients can become something worth savoring.\n\n§8§oGood things take time, especially when they're roasting over a warm fire.§r",
+  "description": "Not every meal belongs in a pot or pan. The §5Shawarma Spit§r offers another way to prepare food, slowly roasting ingredients over heat as they turn.\n\nCraft a §5Shawarma Spit§r and bring the art of roasting into your growing kitchen.\n\n§8§oSome of the finest flavors are worth turning and waiting for.§r",
+  "description_completed": "You've crafted a §5Shawarma Spit§r, adding a new way to prepare roasted dishes to your kitchen. With patience and a steady source of heat, even simple ingredients can become something worth savoring.\n\n§8§oGood things take time, especially when they're roasting over a warm fire.§r",
   "icon": {
     "item": "kaleidoscope_cookery:shawarma_spit"
   },
@@ -12,17 +12,42 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:atof-let_them_cook_now",
-      "icon": {
-        "item": "farmersdelight:cooking_pot"
-      }
+      "quest": "questlog:atof-the_first_ingredient"
     },
     {
-      "type": "questlog:item_use",
-      "item": "farmersdelight:steak_and_potatoes",
-      "icon": {
-        "item": "farmersdelight:steak_and_potatoes"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-a_cut_above"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:shawarma_spit",
+          "icon": {
+            "item": "kaleidoscope_cookery:shawarma_spit"
+          }
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:shawarma_spit",
+          "icon": {
+            "item": "kaleidoscope_cookery:shawarma_spit"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

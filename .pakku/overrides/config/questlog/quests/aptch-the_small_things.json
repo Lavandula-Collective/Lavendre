@@ -3,7 +3,7 @@
   "sort_order": 5,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Drawer§r unit. A place for smaller supplies can make a busy room easier to keep in order.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Drawer§r unit. A place for smaller supplies can make a busy room easier to keep in order.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "description_completed": "You've prepared drawers for household supplies.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_drawer"
@@ -12,10 +12,98 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-making_room"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-a_place_for_supplies"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_drawer",
+              "icon": {
+                "item": "handcrafted:acacia_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_drawer",
+              "icon": {
+                "item": "handcrafted:bamboo_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_drawer",
+              "icon": {
+                "item": "handcrafted:birch_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_drawer",
+              "icon": {
+                "item": "handcrafted:cherry_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_drawer",
+              "icon": {
+                "item": "handcrafted:crimson_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_drawer",
+              "icon": {
+                "item": "handcrafted:dark_oak_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_drawer",
+              "icon": {
+                "item": "handcrafted:jungle_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_drawer",
+              "icon": {
+                "item": "handcrafted:mangrove_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_drawer",
+              "icon": {
+                "item": "handcrafted:oak_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_drawer",
+              "icon": {
+                "item": "handcrafted:spruce_drawer"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_drawer",
+              "icon": {
+                "item": "handcrafted:warped_drawer"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectives": [
@@ -189,8 +277,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
   "panel_height": 240

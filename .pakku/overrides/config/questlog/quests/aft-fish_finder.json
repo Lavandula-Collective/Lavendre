@@ -3,7 +3,7 @@
   "sort_order": 21,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "Knowing where to cast your line can make all the difference. Craft a §3Fish Finder§r to help locate fish beneath the water and make the most of every fishing trip.\n\n§8§oSometimes, the best catches begin with knowing where to look.§r",
+  "description": "Knowing where to cast your line can make all the difference. Craft a §5Fish Finder§r to help locate fish beneath the water and make the most of every fishing trip.\n\n§8§oSometimes, the best catches begin with knowing where to look.§r",
   "icon": {
     "item": "tide:fish_finder"
   },

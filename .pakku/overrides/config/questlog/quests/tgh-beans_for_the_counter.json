@@ -3,8 +3,8 @@
   "sort_order": 12,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Gather §3Coffee Beans§r or begin with wild coffee. Save some of the harvest for the kitchen; the coffee branch in The Artisan's Touch explores the drinks you can prepare.\n\n§8§oA little coffee patch is a pleasant addition to the garden.§r",
-  "description_completed": "You've gathered the pack's shared §3Coffee Beans§r.\n\n§8§oA little coffee patch is a pleasant addition to the garden.§r",
+  "description": "Gather §5Coffee Beans§r or begin with wild coffee. Save some of the harvest for the kitchen; the coffee branch in The Artisan's Touch explores the drinks you can prepare.\n\n§8§oA little coffee patch is a pleasant addition to the garden.§r",
+  "description_completed": "You've gathered the pack's shared §5Coffee Beans§r.\n\n§8§oA little coffee patch is a pleasant addition to the garden.§r",
   "icon": {
     "item": "rusticdelight:coffee_beans"
   },
@@ -16,6 +16,25 @@
       "icon": {
         "item": "farmersdelight:tomato_seeds"
       }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_coffee",
+          "icon": {
+            "item": "rusticdelight:wild_coffee"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:coffee_beans",
+          "icon": {
+            "item": "rusticdelight:coffee_beans"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -49,8 +68,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
   "panel_height": 200

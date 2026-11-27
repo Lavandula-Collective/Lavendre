@@ -1,9 +1,9 @@
 {
   "title": "Bowl of Stuffed Pumpkin",
-  "sort_order": 140,
+  "sort_order": 143,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Bowl of Stuffed Pumpkin§r, a smaller serving of the filled pumpkin dish. It's a comfortable portion of a generous harvest meal.\n\n§8§oA warm helping is just as welcome in a small bowl.§r",
+  "description": "You've discovered a §5Bowl of Stuffed Pumpkin§r, a smaller serving of the filled pumpkin dish. It's a comfortable portion of a generous harvest meal.\n\n§8§oA warm helping is just as welcome in a small bowl.§r",
   "icon": {
     "item": "farmersdelight:stuffed_pumpkin"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:stuffed_pumpkin"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

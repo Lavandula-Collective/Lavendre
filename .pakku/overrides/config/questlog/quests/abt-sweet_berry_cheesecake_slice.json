@@ -3,7 +3,7 @@
   "sort_order": 23,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Slice of Sweet Berry Cheesecake§r, pairing a rich filling with sweet berries. A smaller portion is a comfortable way to enjoy this creamy dessert.\n\n§8§oA little cheesecake is plenty for a quiet treat.§r",
+  "description": "You've obtained a §5Slice of Sweet Berry Cheesecake§r, pairing a rich filling with sweet berries. A smaller portion is a comfortable way to enjoy this creamy dessert.\n\n§8§oA little cheesecake is plenty for a quiet treat.§r",
   "icon": {
     "item": "farmersdelight:sweet_berry_cheesecake_slice"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:sweet_berry_cheesecake_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

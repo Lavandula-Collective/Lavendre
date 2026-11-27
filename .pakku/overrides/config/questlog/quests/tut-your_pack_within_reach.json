@@ -2,7 +2,7 @@
   "title": "Your Pack Within Reach",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Your starting §3Backpack§r can be equipped and used throughout your travels. Press §3N§r to open backpack management, then equip a pack you want to carry. Press §3B§r to open an equipped pack's inventory.\n\nThe management screen also gives you a way to unequip your pack when you want to put it on a shelf or into a Backpack Dock. You can keep the same pack useful between journeys without obtaining another one for a quest.\n\n§8§oA well-packed bag leaves room for the things you find.§r",
+  "description": "Your starting §5Backpack§r can be equipped and used throughout your travels. Press §5N§r to open backpack management, then equip a pack you want to carry. Press §5B§r to open an equipped pack's inventory.\n\nThe management screen also gives you a way to unequip your pack when you want to put it on a shelf or into a Backpack Dock. You can keep the same pack useful between journeys without obtaining another one for a quest.\n\n§8§oA well-packed bag leaves room for the things you find.§r",
   "icon": {
     "item": "backpacked:backpack"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "left_panel_width": 320,
-  "right_panel_width": 240,
+  "right_panel_width": 170,
   "panel_height": 250,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "sort_order": 5
+  "sort_order": 7,
+  "requirements": [],
+  "disable_details_button": true
 }

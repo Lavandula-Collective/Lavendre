@@ -3,8 +3,8 @@
   "sort_order": 8,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Desk§r. Letters, journals, and plans can each have their own corner of the house.\n\n§8§oA few useful pieces can make a room comfortable.§r",
-  "description_completed": "You've prepared a §3Desk§r for a small workspace.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Desk§r. Letters, journals, and plans can each have their own corner of the house.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §5Desk§r for a small workspace.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_desk"
   },
@@ -12,10 +12,98 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-making_room"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-within_easy_reach"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_desk",
+              "icon": {
+                "item": "handcrafted:acacia_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_desk",
+              "icon": {
+                "item": "handcrafted:bamboo_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_desk",
+              "icon": {
+                "item": "handcrafted:birch_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_desk",
+              "icon": {
+                "item": "handcrafted:cherry_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_desk",
+              "icon": {
+                "item": "handcrafted:crimson_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_desk",
+              "icon": {
+                "item": "handcrafted:dark_oak_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_desk",
+              "icon": {
+                "item": "handcrafted:jungle_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_desk",
+              "icon": {
+                "item": "handcrafted:mangrove_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_desk",
+              "icon": {
+                "item": "handcrafted:oak_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_desk",
+              "icon": {
+                "item": "handcrafted:spruce_desk"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_desk",
+              "icon": {
+                "item": "handcrafted:warped_desk"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectives": [
@@ -189,8 +277,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 240

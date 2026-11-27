@@ -3,7 +3,7 @@
   "sort_order": 13,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained §3Grandma's Strawberry Cake§r, a sweet bake made with strawberries. The fruit gives this familiar dessert a bright, inviting finish.\n\n§8§oA generous cake suits an afternoon with company.§r",
+  "description": "You've obtained §5Grandma's Strawberry Cake§r, a sweet bake made with strawberries. The fruit gives this familiar dessert a bright, inviting finish.\n\n§8§oA generous cake suits an afternoon with company.§r",
   "icon": {
     "item": "farm_and_charm:grandmothers_strawberry_cake"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:grandmothers_strawberry_cake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Golden Salad",
-  "sort_order": 258,
+  "sort_order": 261,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Golden Salad§r, a mixture of golden apples, golden carrots, and glistering melon. These ingredients make a particularly bright variation on a fruit-and-vegetable salad.\n\n§8§oA colorful bowl makes the table look inviting.§r",
+  "description": "You've found §5Golden Salad§r, a mixture of golden apples, golden carrots, and glistering melon. These ingredients make a particularly bright variation on a fruit-and-vegetable salad.\n\n§8§oA colorful bowl makes the table look inviting.§r",
   "icon": {
     "item": "kaleidoscope_cookery:golden_salad"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:golden_salad"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

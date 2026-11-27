@@ -3,7 +3,7 @@
   "sort_order": 110,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Obsidian Pike§r, a pike with an unusually hard, stone-like body.\n\n§8§oThe banks here are rather warmer than usual.§r",
+  "description": "You've discovered §5Obsidian Pike§r, a pike with an unusually hard, stone-like body.\n\n§8§oThe banks here are rather warmer than usual.§r",
   "icon": {
     "item": "tide:obsidian_pike"
   },
@@ -75,9 +75,10 @@
       "item": "tide:obsidian_pike"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

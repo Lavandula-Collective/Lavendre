@@ -3,7 +3,7 @@
   "sort_order": 60,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Whiskey§r, a spirit with a familiar name. This version begins with wheat, offering a grain-based alternative to the fruit brews.\n\n§8§oA small serving suits an evening without hurry.§r",
+  "description": "You've discovered §5Whiskey§r, a spirit with a familiar name. This version begins with wheat, offering a grain-based alternative to the fruit brews.\n\n§8§oA small serving suits an evening without hurry.§r",
   "icon": {
     "item": "kaleidoscope_tavern:whiskey"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:whiskey"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

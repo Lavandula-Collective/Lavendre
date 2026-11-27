@@ -3,7 +3,7 @@
   "sort_order": 50,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered §3Chocolate Tart§r, a rich chocolate filling served in pastry. The shallow bake makes it easy to divide into small portions.\n\n§8§oA small slice goes a long way with something this rich.§r",
+  "description": "You've discovered §5Chocolate Tart§r, a rich chocolate filling served in pastry. The shallow bake makes it easy to divide into small portions.\n\n§8§oA small slice goes a long way with something this rich.§r",
   "icon": {
     "item": "bakery:chocolate_tart"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:chocolate_tart"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

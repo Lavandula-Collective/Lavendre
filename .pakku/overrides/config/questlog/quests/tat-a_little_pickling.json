@@ -3,19 +3,25 @@
   "sort_order": 14,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Sea pickles make an unusual preserved snack. Use a §3Keg§r with honey, sea pickles, and glow berries to prepare §3Pickled Pickles§r. This recipe calls for cool conditions.\n\n§8§oA little variety is welcome beside a simple lunch.§r",
-  "description_completed": "You've prepared §3Pickled Pickles§r, another savory jar for the table.\n\n§8§oA little variety is welcome beside a simple lunch.§r",
+  "description": "Sea pickles make an unusual preserved snack. Use a §5Keg§r with honey, sea pickles, and glow berries to prepare §5Pickled Pickles§r. This recipe calls for cool conditions.\n\n§8§oA little variety is welcome beside a simple lunch.§r",
+  "description_completed": "You've prepared §5Pickled Pickles§r, another savory jar for the table.\n\n§8§oA little variety is welcome beside a simple lunch.§r",
   "icon": {
     "item": "brewinandchewin:pickled_pickles"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -91,8 +97,8 @@
       "count": 2
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
   "panel_height": 240

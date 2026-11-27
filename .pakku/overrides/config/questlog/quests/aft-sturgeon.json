@@ -3,7 +3,7 @@
   "sort_order": 53,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Sturgeon§r, a long-snouted fish with tough scales.\n\n§8§oA simple fishing trip can be a good way to spend the day.§r",
+  "description": "You've discovered §5Sturgeon§r, a long-snouted fish with tough scales.\n\n§8§oA simple fishing trip can be a good way to spend the day.§r",
   "icon": {
     "item": "tide:sturgeon"
   },
@@ -81,9 +81,10 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

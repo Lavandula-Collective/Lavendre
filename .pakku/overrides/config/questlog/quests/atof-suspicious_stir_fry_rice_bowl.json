@@ -1,9 +1,9 @@
 {
   "title": "Suspicious Stir-Fry on Rice",
-  "sort_order": 200,
+  "sort_order": 203,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Suspicious Stir-Fry on Rice§r, an unusual stir-fry served over a familiar staple. The rice makes it look rather like an ordinary supper, despite the name.\n\n§8§oNot quite the usual topping for a bowl of rice.§r",
+  "description": "You've obtained §5Suspicious Stir-Fry on Rice§r, an unusual stir-fry served over a familiar staple. The rice makes it look rather like an ordinary supper, despite the name.\n\n§8§oNot quite the usual topping for a bowl of rice.§r",
   "icon": {
     "item": "kaleidoscope_cookery:suspicious_stir_fry_rice_bowl"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:suspicious_stir_fry_rice_bowl"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

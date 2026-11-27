@@ -3,7 +3,7 @@
   "sort_order": 13,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "A good angler needs more than a fishing rod. Craft an §3Angling Table§r to prepare specialized fishing equipment and make the most of your time by the water.\n\n§8§oEvery seasoned angler has a place where their craft begins.§r",
+  "description": "A good angler needs more than a fishing rod. Craft an §5Angling Table§r to prepare specialized fishing equipment and make the most of your time by the water.\n\n§8§oEvery seasoned angler has a place where their craft begins.§r",
   "icon": {
     "item": "tide:angling_table"
   },
@@ -12,10 +12,7 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-a_humble_fishing_rod",
-      "icon": {
-        "item": "minecraft:fishing_rod"
-      }
+      "quest": "questlog:aft-a_bountiful_haul_1"
     }
   ],
   "objectives": [

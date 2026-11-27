@@ -3,7 +3,7 @@
   "sort_order": 41,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained §3Bundt Cake§r, a cake shaped in a ring mold. The molded shape gives this familiar bake its own simple decoration.\n\n§8§oA cake doesn't need much icing to look inviting.§r",
+  "description": "You've obtained §5Bundt Cake§r, a cake shaped in a ring mold. The molded shape gives this familiar bake its own simple decoration.\n\n§8§oA cake doesn't need much icing to look inviting.§r",
   "icon": {
     "item": "bakery:bundt_cake"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:bundt_cake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

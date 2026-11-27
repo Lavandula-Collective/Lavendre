@@ -3,7 +3,7 @@
   "sort_order": 74,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered an §3Ensaymada Half Leaf Feast§r, a smaller leaf-lined serving of sweet buns. It keeps the simple presentation in a more modest portion.\n\n§8§oA smaller spread can be just as welcoming.§r",
+  "description": "You've discovered an §5Ensaymada Half Leaf Feast§r, a smaller leaf-lined serving of sweet buns. It keeps the simple presentation in a more modest portion.\n\n§8§oA smaller spread can be just as welcoming.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_ensaymada_half"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_ensaymada_half"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -4,7 +4,7 @@
   "chapter": "a_fishermans_tale",
   "translatable": true,
   "hide_when_completed": true,
-  "description": "A humble fishing rod can only take you so far. Upgrade your §3Stone Fishing Rod§r into an §fIron Fishing Rod§r for a sturdier companion on your fishing trips.\n\n§8§oStronger equipment may help you reel in catches that once got away.§r",
+  "description": "Prepare a §5Iron Fishing Rod§r at a Smithing Table with §5String§r and §5Iron Ingot§r. A basic Fishing Rod can be upgraded directly; you can choose the material you have without crafting every earlier tier.\n\n§8§oA familiar rod can take a different shape in practiced hands.§r",
   "icon": {
     "item": "tide:iron_fishing_rod"
   },
@@ -13,10 +13,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-a_firmer_foundation",
-      "icon": {
-        "item": "tide:stone_fishing_rod"
-      }
+      "quest": "questlog:aft-a_humble_fishing_rod"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:iron_fishing_rod",
+          "icon": {
+            "item": "tide:iron_fishing_rod"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

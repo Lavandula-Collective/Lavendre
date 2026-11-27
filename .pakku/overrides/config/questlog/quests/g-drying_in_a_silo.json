@@ -1,9 +1,9 @@
 {
   "title": "Drying in a Silo",
-  "sort_order": 39,
+  "sort_order": 41,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Wooden or Copper Silo§r dries suitable ingredients in batches. Use tea leaves on the silo to load them; several portions can dry together. Right-click with an empty hand to open or close the hatch. An open hatch lets finished contents out; sneak and right-click with an empty hand to retrieve a finished portion.\n\nFresh green leaves become §3Dried Green Tea§r. Load the dried green leaves again for §3Dried Oolong Tea§r, then load oolong for §3Dried Black Tea§r. Each step preserves the number of leaves. A sheltered §3Bamboo Tray§r offers the same sequence in an open work area.\n\n§8§oA batch put aside now can be ready for the next kettle.§r",
+  "description": "A §5Wooden or Copper Silo§r dries suitable ingredients in batches. Use tea leaves on the silo to load them; several portions can dry together. Right-click with an empty hand to open or close the hatch. An open hatch lets finished contents out; sneak and right-click with an empty hand to retrieve a finished portion.\n\nFresh green leaves become §5Dried Green Tea§r. Load the dried green leaves again for §5Dried Oolong Tea§r, then load oolong for §5Dried Black Tea§r. Each step preserves the number of leaves. A sheltered §5Bamboo Tray§r offers the same sequence in an open work area.\n\n§8§oA batch put aside now can be ready for the next kettle.§r",
   "icon": {
     "item": "farm_and_charm:silo_wood"
   },
@@ -69,6 +69,6 @@
   "left_panel_width": 320,
   "panel_height": 290,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 240
 }

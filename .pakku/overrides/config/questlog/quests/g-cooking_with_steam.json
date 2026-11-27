@@ -1,9 +1,9 @@
 {
   "title": "Cooking with Steam",
-  "sort_order": 24,
+  "sort_order": 26,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Steamer§r prepares food in stacked layers. Up to eight layers can be used together. Load a suitable steaming recipe and §3sneak while using the Steamer§r to start the process.\n\nCheck the recipe for the ingredients and preparation it needs before filling the layers.\n\n§8§oThere is room for another helping in the layer above.§r",
+  "description": "A §5Steamer§r prepares food in stacked layers. Up to eight layers can be used together. Load a suitable steaming recipe and §5sneak while using the Steamer§r to start the process.\n\nCheck the recipe for the ingredients and preparation it needs before filling the layers.\n\n§8§oThere is room for another helping in the layer above.§r",
   "icon": {
     "item": "kaleidoscope_cookery:steamer"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 220,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 220
 }

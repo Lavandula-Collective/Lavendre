@@ -3,8 +3,8 @@
   "sort_order": 5,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "A §3Skillet§r gives you another way to prepare food over heat. Set one up when you are ready to try its recipes alongside the meals made in your cooking pot.\n\n§8§oA small pan can be enough for a simple meal.§r",
-  "description_completed": "You've added a §3Skillet§r to your cookware.\n\n§8§oA small pan can be enough for a simple meal.§r",
+  "description": "A §5Skillet§r gives you another way to prepare food over heat. Set one up when you are ready to try its recipes alongside the meals made in your cooking pot.\n\n§8§oA small pan can be enough for a simple meal.§r",
+  "description_completed": "You've added a §5Skillet§r to your cookware.\n\n§8§oA small pan can be enough for a simple meal.§r",
   "icon": {
     "item": "farmersdelight:skillet"
   },
@@ -12,10 +12,42 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:atof-let_them_cook_now",
-      "icon": {
-        "item": "farmersdelight:cooking_pot"
-      }
+      "quest": "questlog:atof-the_first_ingredient"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-a_cut_above"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:skillet",
+          "icon": {
+            "item": "farmersdelight:skillet"
+          }
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:skillet",
+          "icon": {
+            "item": "farmersdelight:skillet"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -54,8 +86,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
   "panel_height": 210

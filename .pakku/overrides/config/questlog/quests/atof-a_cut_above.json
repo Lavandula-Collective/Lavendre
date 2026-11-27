@@ -3,8 +3,8 @@
   "sort_order": 8,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "Good cooking often begins with careful preparation. Craft a §3Cutting Board§r to process ingredients using different tools, allowing you to prepare food more efficiently and discover additional uses for what you've gathered.\n\n§8§oA little preparation goes a long way toward making something delicious.§r",
-  "description_completed": "You've crafted a §3Cutting Board§r, an essential tool for preparing ingredients before they find their way into a meal. With the right tools and a little care, even the simplest ingredients can be put to good use.\n\n§8§oEvery wonderful dish begins with a little preparation.§r",
+  "description": "Good cooking often begins with careful preparation. Craft a §5Cutting Board§r to process ingredients using different tools, allowing you to prepare food more efficiently and discover additional uses for what you've gathered.\n\n§8§oA little preparation goes a long way toward making something delicious.§r",
+  "description_completed": "You've crafted a §5Cutting Board§r, an essential tool for preparing ingredients before they find their way into a meal. With the right tools and a little care, even the simplest ingredients can be put to good use.\n\n§8§oEvery wonderful dish begins with a little preparation.§r",
   "icon": {
     "item": "farmersdelight:cutting_board"
   },
@@ -13,17 +13,54 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:atof-let_them_cook_now",
-      "icon": {
-        "item": "farmersdelight:cooking_pot"
-      }
+      "quest": "questlog:atof-the_first_ingredient"
     },
     {
-      "type": "questlog:item_use",
-      "item": "farmersdelight:steak_and_potatoes",
-      "icon": {
-        "item": "farmersdelight:steak_and_potatoes"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_first_ingredient"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cutting_board",
+          "icon": {
+            "item": "farmersdelight:cutting_board"
+          }
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "minecraft:flint",
+              "icon": {
+                "item": "minecraft:flint"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "minecraft:iron_ingot",
+              "icon": {
+                "item": "minecraft:iron_ingot"
+              }
+            }
+          ]
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farmersdelight:cutting_board",
+          "icon": {
+            "item": "farmersdelight:cutting_board"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

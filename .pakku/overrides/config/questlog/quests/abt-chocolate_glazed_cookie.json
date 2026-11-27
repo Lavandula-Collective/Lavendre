@@ -3,7 +3,7 @@
   "sort_order": 59,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Chocolate Glazed Cookie§r, a biscuit with an extra layer of chocolate sweetness. The glaze gives a familiar snack a richer finish.\n\n§8§oSometimes a little more chocolate is welcome.§r",
+  "description": "You've obtained a §5Chocolate Glazed Cookie§r, a biscuit with an extra layer of chocolate sweetness. The glaze gives a familiar snack a richer finish.\n\n§8§oSometimes a little more chocolate is welcome.§r",
   "icon": {
     "item": "bakery:chocolate_glazed_cookie"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:chocolate_glazed_cookie"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

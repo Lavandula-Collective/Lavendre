@@ -1,9 +1,9 @@
 {
   "title": "The Pottery Table",
-  "sort_order": 28,
+  "sort_order": 30,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Pottery Table§r gives claywork its own place in the workshop. It also shapes a §3Terracotta Block§r into terracotta decorations, such as dishes and vessels.\n\nThose terracotta decorations have colored and glazed variants made at a §3Crafting Table§r using the base decoration. Other pots and vases are colored in a Kiln; check the individual recipe when choosing a finish.\n\n§8§oA few handmade pieces can make a shelf feel like home.§r",
+  "description": "The §5Pottery Table§r gives claywork its own place in the workshop. It also shapes a §5Terracotta Block§r into terracotta decorations, such as dishes and vessels.\n\nThose terracotta decorations have colored and glazed variants made at a §5Crafting Table§r using the base decoration. Other pots and vases are colored in a Kiln; check the individual recipe when choosing a finish.\n\n§8§oA few handmade pieces can make a shelf feel like home.§r",
   "icon": {
     "item": "lilis_pottery:pottery_table"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 250
 }

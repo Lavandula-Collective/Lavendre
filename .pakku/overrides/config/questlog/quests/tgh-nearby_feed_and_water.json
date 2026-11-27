@@ -3,8 +3,8 @@
   "sort_order": 22,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Set out §3Feeding and Water Troughs§r for the animal area. The feeding trough accepts seeds for nearby animals. Inspect both troughs to organize their care in one place.\n\n§8§oA tidy animal area is easier to look after.§r",
-  "description_completed": "You've set up or inspected §3Feeding and Water Troughs§r.\n\n§8§oA tidy animal area is easier to look after.§r",
+  "description": "Set out §5Feeding and Water Troughs§r for the animal area. The feeding trough accepts seeds for nearby animals. Inspect both troughs to organize their care in one place.\n\n§8§oA tidy animal area is easier to look after.§r",
+  "description_completed": "You've set up or inspected §5Feeding and Water Troughs§r.\n\n§8§oA tidy animal area is easier to look after.§r",
   "icon": {
     "item": "farm_and_charm:feeding_trough"
   },
@@ -12,10 +12,7 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:tgh-beyond_the_wheat_field",
-      "icon": {
-        "item": "farmersdelight:tomato_seeds"
-      }
+      "quest": "questlog:tgh-a_place_for_the_flock"
     }
   ],
   "objectives": [
@@ -99,8 +96,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
   "panel_height": 240

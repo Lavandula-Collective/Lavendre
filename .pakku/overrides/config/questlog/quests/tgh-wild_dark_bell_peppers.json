@@ -3,7 +3,7 @@
   "sort_order": 88,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Wild Dark Bell Peppers§r, a wild plant found beyond the planted rows.\n\n§8§oA little variety makes a field worth tending.§r",
+  "description": "You've discovered §5Wild Dark Bell Peppers§r, a wild plant found beyond the planted rows.\n\n§8§oA little variety makes a field worth tending.§r",
   "icon": {
     "item": "rusticdelight:wild_dark_bell_peppers"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:wild_dark_bell_peppers"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

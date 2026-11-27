@@ -1,9 +1,9 @@
 {
   "title": "Rabbit Stew",
-  "sort_order": 105,
+  "sort_order": 108,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Rabbit Stew§r, a hearty mixture of rabbit and vegetables. It's a substantial meal gathered into a single bowl.\n\n§8§oA good supper after a day spent outdoors.§r",
+  "description": "You've obtained §5Rabbit Stew§r, a hearty mixture of rabbit and vegetables. It's a substantial meal gathered into a single bowl.\n\n§8§oA good supper after a day spent outdoors.§r",
   "icon": {
     "item": "minecraft:rabbit_stew"
   },
@@ -75,9 +75,10 @@
       "item": "minecraft:rabbit_stew"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

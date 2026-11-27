@@ -1,9 +1,9 @@
 {
   "title": "Noodle Soup",
-  "sort_order": 122,
+  "sort_order": 125,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Noodle Soup§r, with soft noodles served in a warming broth. The strands give a simple soup a little more substance.\n\n§8§oA bowl to enjoy while the rain taps at the window.§r",
+  "description": "You've discovered §5Noodle Soup§r, with soft noodles served in a warming broth. The strands give a simple soup a little more substance.\n\n§8§oA bowl to enjoy while the rain taps at the window.§r",
   "icon": {
     "item": "farmersdelight:noodle_soup"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:noodle_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

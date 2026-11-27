@@ -3,19 +3,25 @@
   "sort_order": 10,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Cocoa beans can become something warm to drink. Prepare §3Hot Cocoa§r with the milk and sweet ingredients its recipe calls for.\n\n§8§oSomething warm to hold while the rain passes.§r",
-  "description_completed": "You've prepared §3Hot Cocoa§r, a comforting drink for a quiet break.\n\n§8§oSomething warm to hold while the rain passes.§r",
+  "description": "Cocoa beans can become something warm to drink. Prepare §5Hot Cocoa§r with the milk and sweet ingredients its recipe calls for.\n\n§8§oSomething warm to hold while the rain passes.§r",
+  "description_completed": "You've prepared §5Hot Cocoa§r, a comforting drink for a quiet break.\n\n§8§oSomething warm to hold while the rain passes.§r",
   "icon": {
     "item": "farmersdelight:hot_cocoa"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -69,8 +75,8 @@
       "count": 3
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
   "panel_height": 200

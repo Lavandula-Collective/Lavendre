@@ -3,7 +3,7 @@
   "sort_order": 53,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained an §3Ube Cookie§r, a small sweet flavored with ube. It brings a different ingredient to a familiar cookie shape.\n\n§8§oA little variety in the cookie tin is always welcome.§r",
+  "description": "You've obtained an §5Ube Cookie§r, a small sweet flavored with ube. It brings a different ingredient to a familiar cookie shape.\n\n§8§oA little variety in the cookie tin is always welcome.§r",
   "icon": {
     "item": "ubesdelight:cookie_ube"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:cookie_ube"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

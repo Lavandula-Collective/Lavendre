@@ -1,9 +1,9 @@
 {
   "title": "Farmer Salad",
-  "sort_order": 148,
+  "sort_order": 151,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Farmer Salad§r, a simple dish built around garden produce. Its mixture makes a fresh, colorful meal.\n\n§8§oA pleasant lunch after a morning in the garden.§r",
+  "description": "You've discovered §5Farmer Salad§r, a simple dish built around garden produce. Its mixture makes a fresh, colorful meal.\n\n§8§oA pleasant lunch after a morning in the garden.§r",
   "icon": {
     "item": "farm_and_charm:farmer_salad"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:farmer_salad"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

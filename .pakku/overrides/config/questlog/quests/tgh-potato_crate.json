@@ -3,7 +3,7 @@
   "sort_order": 160,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Potato Crate§r, a gathered storage form of a familiar farm ingredient.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "description": "You've discovered §5Potato Crate§r, a gathered storage form of a familiar farm ingredient.\n\n§8§oA useful addition to the things gathered from the land.§r",
   "icon": {
     "item": "farmersdelight:potato_crate"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:potato_crate"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

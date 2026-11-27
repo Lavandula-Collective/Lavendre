@@ -1,9 +1,9 @@
 {
   "title": "Stir-fried Pork with Peppers",
-  "sort_order": 191,
+  "sort_order": 194,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Stir-fried Pork with Peppers§r, a savory mixture of meat and vegetables. The peppers give the pork a lively accompaniment.\n\n§8§oA colorful pan makes supper look inviting.§r",
+  "description": "You've discovered §5Stir-fried Pork with Peppers§r, a savory mixture of meat and vegetables. The peppers give the pork a lively accompaniment.\n\n§8§oA colorful pan makes supper look inviting.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:stir_fried_pork_with_peppers"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Honey Glazed Ham",
-  "sort_order": 141,
+  "sort_order": 144,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Honey Glazed Ham§r, a whole ham finished with a sweet glaze. Honey adds a gentle sweetness to the savory meat.\n\n§8§oA centerpiece worth making a little space for.§r",
+  "description": "You've obtained §5Honey Glazed Ham§r, a whole ham finished with a sweet glaze. Honey adds a gentle sweetness to the savory meat.\n\n§8§oA centerpiece worth making a little space for.§r",
   "icon": {
     "item": "farmersdelight:honey_glazed_ham_block"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:honey_glazed_ham_block"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 70,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered §3Leche Flan§r, a rich custard dessert presented as a larger serving. Its smooth texture makes a change from the kitchen's cakes and pastries.\n\n§8§oA shared dessert doesn't always need a crust.§r",
+  "description": "You've discovered §5Leche Flan§r, a rich custard dessert presented as a larger serving. Its smooth texture makes a change from the kitchen's cakes and pastries.\n\n§8§oA shared dessert doesn't always need a crust.§r",
   "icon": {
     "item": "ubesdelight:leche_flan_feast"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leche_flan_feast"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 63,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3Signature Cocktail§r, a mixed drink with a place of its own on the tavern menu. It makes a change from a plain bottle of wine or spirits.\n\n§8§oA well-made drink is a pleasant thing to be handed.§r",
+  "description": "You've discovered a §5Signature Cocktail§r, a mixed drink with a place of its own on the tavern menu. It makes a change from a plain bottle of wine or spirits.\n\n§8§oA well-made drink is a pleasant thing to be handed.§r",
   "icon": {
     "item": "kaleidoscope_tavern:signature_cocktail"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:signature_cocktail"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

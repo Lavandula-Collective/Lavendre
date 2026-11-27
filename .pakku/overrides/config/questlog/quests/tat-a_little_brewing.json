@@ -2,19 +2,25 @@
   "title": "A Little Brewing",
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Grain and mushrooms are the beginnings of a simple brew. Set up a §3Keg§r to try fermenting. Beer begins with water, wheat, wheat seeds, and a brown mushroom; other drinks use their own ingredients and conditions.\n\n§8§oSome kitchen work is best left to take its time.§r",
-  "description_completed": "You've set up a §3Keg§r. A little time and the right ingredients can turn an ordinary harvest into something new.\n\n§8§oSome kitchen work is best left to take its time.§r",
+  "description": "Grain and mushrooms are the beginnings of a simple brew. Set up a §5Keg§r to try fermenting. Beer begins with water, wheat, wheat seeds, and a brown mushroom; other drinks use their own ingredients and conditions.\n\n§8§oSome kitchen work is best left to take its time.§r",
+  "description_completed": "You've set up a §5Keg§r. A little time and the right ingredients can turn an ordinary harvest into something new.\n\n§8§oSome kitchen work is best left to take its time.§r",
   "icon": {
     "item": "brewinandchewin:keg"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -82,8 +88,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "sort_order": 0,
   "left_panel_width": 300,
   "right_panel_width": 200,

@@ -1,9 +1,9 @@
 {
   "title": "A Camera for the Journey",
-  "sort_order": 41,
+  "sort_order": 43,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Camera§r keeps photographs of the places and people you meet. Use it while §3sneaking§r to open its configuration and load a film roll. Film has a limited number of frames, so keep a spare roll for a long outing.\n\nAfter taking photographs, follow the film's developing instructions. A Lightroom can then print the developed frames.\n\n§8§oAn ordinary afternoon can be worth keeping.§r",
+  "description": "A §5Camera§r keeps photographs of the places and people you meet. Use it while §5sneaking§r to open its configuration and load a film roll. Film has a limited number of frames, so keep a spare roll for a long outing.\n\nAfter taking photographs, follow the film's developing instructions. A Lightroom can then print the developed frames.\n\n§8§oAn ordinary afternoon can be worth keeping.§r",
   "icon": {
     "item": "exposure:camera"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 220,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 200
 }

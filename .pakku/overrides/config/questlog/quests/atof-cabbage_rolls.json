@@ -1,9 +1,9 @@
 {
   "title": "Cabbage Rolls",
-  "sort_order": 67,
+  "sort_order": 70,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cabbage Rolls§r, cabbage leaves folded around a savory filling. The leaves are part of the meal as well as its wrapping.\n\n§8§oA useful way to make a few leaves into something filling.§r",
+  "description": "You've discovered §5Cabbage Rolls§r, cabbage leaves folded around a savory filling. The leaves are part of the meal as well as its wrapping.\n\n§8§oA useful way to make a few leaves into something filling.§r",
   "icon": {
     "item": "farmersdelight:cabbage_rolls"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:cabbage_rolls"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

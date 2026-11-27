@@ -11,10 +11,7 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-a_humble_fishing_rod",
-      "icon": {
-        "item": "minecraft:fishing_rod"
-      }
+      "quest": "questlog:aft-a_bountiful_haul_1"
     }
   ],
   "objectives": [

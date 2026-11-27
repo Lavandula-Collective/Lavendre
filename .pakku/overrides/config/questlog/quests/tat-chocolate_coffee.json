@@ -3,7 +3,7 @@
   "sort_order": 116,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Chocolate Coffee§r, bringing a cocoa flavor to a familiar brew. Chocolate gives the coffee a richer, sweeter variation.\n\n§8§oSomething warm to enjoy on a slow afternoon.§r",
+  "description": "You've discovered §5Chocolate Coffee§r, bringing a cocoa flavor to a familiar brew. Chocolate gives the coffee a richer, sweeter variation.\n\n§8§oSomething warm to enjoy on a slow afternoon.§r",
   "icon": {
     "item": "rusticdelight:chocolate_coffee"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:chocolate_coffee"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

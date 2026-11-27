@@ -3,8 +3,8 @@
   "sort_order": 4,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Tomato vines can climb §3Rope§r. Place rope above a growing vine, or inspect rope already set up for the patch. Leave room for the plant to grow upward.\n\n§8§oA little height gives the garden another shape.§r",
-  "description_completed": "You've set out or inspected §3Rope§r for a climbing patch.\n\n§8§oA little height gives the garden another shape.§r",
+  "description": "Tomato vines can climb §5Rope§r. Place rope above a growing vine, or inspect rope already set up for the patch. Leave room for the plant to grow upward.\n\n§8§oA little height gives the garden another shape.§r",
+  "description_completed": "You've set out or inspected §5Rope§r for a climbing patch.\n\n§8§oA little height gives the garden another shape.§r",
   "icon": {
     "item": "farmersdelight:rope"
   },
@@ -76,8 +76,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
   "panel_height": 200

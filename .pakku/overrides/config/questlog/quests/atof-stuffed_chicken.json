@@ -1,9 +1,9 @@
 {
   "title": "Stuffed Chicken",
-  "sort_order": 171,
+  "sort_order": 174,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Stuffed Chicken§r, a chicken dish made more substantial with a filling. A little extra preparation gives the familiar poultry a fuller meal's worth of flavor.\n\n§8§oA generous dish to bring to the supper table.§r",
+  "description": "You've obtained §5Stuffed Chicken§r, a chicken dish made more substantial with a filling. A little extra preparation gives the familiar poultry a fuller meal's worth of flavor.\n\n§8§oA generous dish to bring to the supper table.§r",
   "icon": {
     "item": "farm_and_charm:stuffed_chicken"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:stuffed_chicken"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

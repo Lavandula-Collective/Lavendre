@@ -3,7 +3,7 @@
   "sort_order": 124,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Violet Carp§r, a carp with a distinctive purple coloring.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
+  "description": "You've discovered §5Violet Carp§r, a carp with a distinctive purple coloring.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
   "icon": {
     "item": "tide:violet_carp"
   },
@@ -75,9 +75,10 @@
       "item": "tide:violet_carp"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,8 +3,8 @@
   "sort_order": 9,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Nightstand§r. A bedside surface gives a small room another useful detail.\n\n§8§oA few useful pieces can make a room comfortable.§r",
-  "description_completed": "You've prepared a §3Nightstand§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Nightstand§r. A bedside surface gives a small room another useful detail.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §5Nightstand§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_nightstand"
   },
@@ -12,10 +12,98 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-making_room"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-a_room_for_rest"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_nightstand",
+              "icon": {
+                "item": "handcrafted:acacia_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_nightstand",
+              "icon": {
+                "item": "handcrafted:bamboo_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_nightstand",
+              "icon": {
+                "item": "handcrafted:birch_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_nightstand",
+              "icon": {
+                "item": "handcrafted:cherry_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_nightstand",
+              "icon": {
+                "item": "handcrafted:crimson_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_nightstand",
+              "icon": {
+                "item": "handcrafted:dark_oak_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_nightstand",
+              "icon": {
+                "item": "handcrafted:jungle_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_nightstand",
+              "icon": {
+                "item": "handcrafted:mangrove_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_nightstand",
+              "icon": {
+                "item": "handcrafted:oak_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_nightstand",
+              "icon": {
+                "item": "handcrafted:spruce_nightstand"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_nightstand",
+              "icon": {
+                "item": "handcrafted:warped_nightstand"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectives": [
@@ -189,8 +277,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
   "panel_height": 240

@@ -3,7 +3,7 @@
   "sort_order": 22,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered a §3Slice of Apple Pie§r, with fruit filling and pastry together in one portion. The apples give this familiar bake its gentle sweetness.\n\n§8§oA warm slice makes a pleasant end to supper.§r",
+  "description": "You've discovered a §5Slice of Apple Pie§r, with fruit filling and pastry together in one portion. The apples give this familiar bake its gentle sweetness.\n\n§8§oA warm slice makes a pleasant end to supper.§r",
   "icon": {
     "item": "farmersdelight:apple_pie_slice"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:apple_pie_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

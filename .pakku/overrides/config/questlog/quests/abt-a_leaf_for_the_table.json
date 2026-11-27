@@ -3,8 +3,8 @@
   "sort_order": 8,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "A leaf feast is a simple way to set out food for company. Arrange a finished bake or rolls using its §3Leaf Feast§r recipe. Whole and half servings make room for different-sized meals.\n\n§8§oA shared meal need not have a formal setting.§r",
-  "description_completed": "You've arranged a §3Leaf Feast§r for serving.\n\n§8§oA shared meal need not have a formal setting.§r",
+  "description": "A leaf feast is a simple way to set out food for company. Arrange a finished bake or rolls using its §5Leaf Feast§r recipe. Whole and half servings make room for different-sized meals.\n\n§8§oA shared meal need not have a formal setting.§r",
+  "description_completed": "You've arranged a §5Leaf Feast§r for serving.\n\n§8§oA shared meal need not have a formal setting.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast"
   },

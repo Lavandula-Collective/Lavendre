@@ -1,9 +1,9 @@
 {
   "title": "Wild Mushroom Rabbit Soup",
-  "sort_order": 206,
+  "sort_order": 209,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Wild Mushroom Rabbit Soup§r, combining game meat with earthy mushrooms. The ingredients make a rustic, warming bowl.\n\n§8§oA pleasant supper after a walk through the woods.§r",
+  "description": "You've obtained §5Wild Mushroom Rabbit Soup§r, combining game meat with earthy mushrooms. The ingredients make a rustic, warming bowl.\n\n§8§oA pleasant supper after a walk through the woods.§r",
   "icon": {
     "item": "kaleidoscope_cookery:wild_mushroom_rabbit_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:wild_mushroom_rabbit_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

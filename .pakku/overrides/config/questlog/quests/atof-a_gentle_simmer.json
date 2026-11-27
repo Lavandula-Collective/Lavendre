@@ -3,8 +3,8 @@
   "sort_order": 10,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "Not every dish needs to be fried or roasted. A §3Steamer§r uses rising steam to gently cook ingredients, opening the door to delicate dishes and traditional steamed foods.\n\nCraft a §3Steamer§r to explore a quieter, more patient approach to cooking.\n\n§8§oSometimes, the gentlest methods bring out the finest flavors.§r",
-  "description_completed": "You've crafted a §3Steamer§r, bringing a gentler cooking method into your kitchen. From soft buns to carefully prepared dishes, steam offers a different way to transform simple ingredients.\n\n§8§oA little warmth and patience can turn the simplest ingredients into something delightful.§r",
+  "description": "Not every dish needs to be fried or roasted. A §5Steamer§r uses rising steam to gently cook ingredients, opening the door to delicate dishes and traditional steamed foods.\n\nCraft a §5Steamer§r to explore a quieter, more patient approach to cooking.\n\n§8§oSometimes, the gentlest methods bring out the finest flavors.§r",
+  "description_completed": "You've crafted a §5Steamer§r, bringing a gentler cooking method into your kitchen. From soft buns to carefully prepared dishes, steam offers a different way to transform simple ingredients.\n\n§8§oA little warmth and patience can turn the simplest ingredients into something delightful.§r",
   "icon": {
     "item": "kaleidoscope_cookery:steamer"
   },
@@ -12,17 +12,42 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:atof-let_them_cook_now",
-      "icon": {
-        "item": "farmersdelight:cooking_pot"
-      }
+      "quest": "questlog:atof-the_first_ingredient"
     },
     {
-      "type": "questlog:item_use",
-      "item": "farmersdelight:steak_and_potatoes",
-      "icon": {
-        "item": "farmersdelight:steak_and_potatoes"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-a_pot_of_potsibilities"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:steamer",
+          "icon": {
+            "item": "kaleidoscope_cookery:steamer"
+          }
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:steamer",
+          "icon": {
+            "item": "kaleidoscope_cookery:steamer"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

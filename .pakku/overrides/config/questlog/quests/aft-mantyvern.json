@@ -3,7 +3,7 @@
   "sort_order": 128,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Mantyvern§r, an unusual creature with prominent antennae.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
+  "description": "You've discovered §5Mantyvern§r, an unusual creature with prominent antennae.\n\n§8§oA memorable discovery from a rather unfamiliar fishing spot.§r",
   "icon": {
     "item": "tide:mantyvern"
   },
@@ -81,9 +81,10 @@
       "count": 16
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

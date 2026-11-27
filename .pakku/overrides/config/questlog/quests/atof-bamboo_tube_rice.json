@@ -1,9 +1,9 @@
 {
   "title": "Bamboo Tube Rice",
-  "sort_order": 64,
+  "sort_order": 67,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Bamboo Tube Rice§r, rice served in a length of bamboo. The simple container gives this staple a distinctive presentation.\n\n§8§oA meal doesn't always need a plate.§r",
+  "description": "You've discovered §5Bamboo Tube Rice§r, rice served in a length of bamboo. The simple container gives this staple a distinctive presentation.\n\n§8§oA meal doesn't always need a plate.§r",
   "icon": {
     "item": "kaleidoscope_cookery:bamboo_tube_rice"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:bamboo_tube_rice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

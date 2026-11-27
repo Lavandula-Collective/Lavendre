@@ -3,19 +3,25 @@
   "sort_order": 1,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "A grapevine is the beginning of a small vineyard. If you've found a vine rather than fruit, give it time to grow. Set up a §3Pressing Tub§r and §3Brewing Barrel§r, press grapes into juice, and use the barrel to begin a brew.\n\n§8§oA few vines can give a patient maker plenty to work with.§r",
-  "description_completed": "Your §3Pressing Tub§r and §3Brewing Barrel§r are ready. Grapes now have a use beyond a fresh snack.\n\n§8§oA few vines can give a patient maker plenty to work with.§r",
+  "description": "A grapevine is the beginning of a small vineyard. If you've found a vine rather than fruit, give it time to grow. Set up a §5Pressing Tub§r and §5Brewing Barrel§r, press grapes into juice, and use the barrel to begin a brew.\n\n§8§oA few vines can give a patient maker plenty to work with.§r",
+  "description_completed": "Your §5Pressing Tub§r and §5Brewing Barrel§r are ready. Grapes now have a use beyond a fresh snack.\n\n§8§oA few vines can give a patient maker plenty to work with.§r",
   "icon": {
     "item": "kaleidoscope_tavern:barrel"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -161,8 +167,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 240

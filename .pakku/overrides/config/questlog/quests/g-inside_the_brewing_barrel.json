@@ -1,9 +1,9 @@
 {
   "title": "Inside the Brewing Barrel",
-  "sort_order": 33,
+  "sort_order": 35,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Brewing Barrel§r turns fruit bases and recipe ingredients into drinks. Fill it with the required fluid before adding the other ingredients. Once brewing begins, the barrel stays closed while the drink develops.\n\nA §3Tap§r lets you draw drink into the appropriate container. Brews develop through quality levels, so check their progress before serving or saving some for a cocktail.\n\n§8§oThere is no need to serve the whole barrel at once.§r",
+  "description": "The §5Brewing Barrel§r turns fruit bases and recipe ingredients into drinks. Fill it with the required fluid before adding the other ingredients. Once brewing begins, the barrel stays closed while the drink develops.\n\nA §5Tap§r lets you draw drink into the appropriate container. Brews develop through quality levels, so check their progress before serving or saving some for a cocktail.\n\n§8§oThere is no need to serve the whole barrel at once.§r",
   "icon": {
     "item": "kaleidoscope_tavern:barrel"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 250,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 210
 }

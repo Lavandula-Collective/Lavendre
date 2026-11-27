@@ -3,7 +3,7 @@
   "sort_order": 5,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "Not every dish needs to be made out of necessity. Gather a few sweet ingredients and prepare a §3Dessert§r to enjoy after a long day of work or exploration.\n\nWhether it's a simple cake or a more elaborate treat, there's always room for something sweet.\n\n§8§oLife is a little sweeter when there's something to look forward to.§r",
+  "description": "Not every dish needs to be made out of necessity. Gather a few sweet ingredients and prepare a §5Dessert§r to enjoy after a long day of work or exploration.\n\nWhether it's a simple cake or a more elaborate treat, there's always room for something sweet.\n\n§8§oLife is a little sweeter when there's something to look forward to.§r",
   "description_completed": "Not every dish needs to be made for survival. You've prepared something sweet, a small treat to enjoy after a long day of exploring and gathering.\n\n§8§oA little sweetness can make an ordinary day feel special.§r",
   "icon": {
     "item": "bakery:strawberry_cake_slice"

@@ -3,7 +3,7 @@
   "sort_order": 33,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Slice of Glowberry Tart§r, a serving of a tart made with glow berries. The fruit gives this pastry a different character from an ordinary apple bake.\n\n§8§oA small change from the usual afternoon sweets.§r",
+  "description": "You've obtained a §5Slice of Glowberry Tart§r, a serving of a tart made with glow berries. The fruit gives this pastry a different character from an ordinary apple bake.\n\n§8§oA small change from the usual afternoon sweets.§r",
   "icon": {
     "item": "bakery:glowberry_pie_slice"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:glowberry_pie_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Pork Bone Soup",
-  "sort_order": 201,
+  "sort_order": 204,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Pork Bone Soup§r, a broth made using pork bones. It's a simple way to make use of more than the usual meat cuts.\n\n§8§oA gently simmering pot makes the kitchen feel occupied.§r",
+  "description": "You've discovered §5Pork Bone Soup§r, a broth made using pork bones. It's a simple way to make use of more than the usual meat cuts.\n\n§8§oA gently simmering pot makes the kitchen feel occupied.§r",
   "icon": {
     "item": "kaleidoscope_cookery:pork_bone_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:pork_bone_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

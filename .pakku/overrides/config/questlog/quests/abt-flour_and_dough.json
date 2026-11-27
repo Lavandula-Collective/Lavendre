@@ -3,8 +3,8 @@
   "sort_order": 1,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "Set out a §3Crafting Bowl§r and prepare some §3Dough§r. Flour is the starting ingredient: a plain dough uses yeast and water, while sweet dough and cake dough have their own egg, sugar, and liquid recipes.\n\n§8§oA little preparation makes the oven work easier.§r",
-  "description_completed": "You've prepared dough with a §3Crafting Bowl§r, ready for the next stage of baking.\n\n§8§oA little preparation makes the oven work easier.§r",
+  "description": "Set out a §5Crafting Bowl§r and prepare some §5Dough§r. Flour is the starting ingredient: a plain dough uses yeast and water, while sweet dough and cake dough have their own egg, sugar, and liquid recipes.\n\n§8§oA little preparation makes the oven work easier.§r",
+  "description_completed": "You've prepared dough with a §5Crafting Bowl§r, ready for the next stage of baking.\n\n§8§oA little preparation makes the oven work easier.§r",
   "icon": {
     "item": "farm_and_charm:crafting_bowl"
   },
@@ -111,8 +111,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 240

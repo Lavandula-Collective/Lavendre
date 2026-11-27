@@ -3,7 +3,7 @@
   "sort_order": 35,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained §3Cake§r, a whole bake ready to divide into servings. Its familiar shape makes a welcoming centerpiece for something sweet.\n\n§8§oA cake is nicer with a few people around the table.§r",
+  "description": "You've obtained §5Cake§r, a whole bake ready to divide into servings. Its familiar shape makes a welcoming centerpiece for something sweet.\n\n§8§oA cake is nicer with a few people around the table.§r",
   "icon": {
     "item": "minecraft:cake"
   },
@@ -75,9 +75,10 @@
       "item": "minecraft:cake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

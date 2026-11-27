@@ -3,7 +3,7 @@
   "sort_order": 71,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3Mojito§r, a mixed drink from the tavern. A few ingredients combined in the shaker make one carefully prepared glass.\n\n§8§oA pleasant choice for an evening spent in good company.§r",
+  "description": "You've discovered a §5Mojito§r, a mixed drink from the tavern. A few ingredients combined in the shaker make one carefully prepared glass.\n\n§8§oA pleasant choice for an evening spent in good company.§r",
   "icon": {
     "item": "kaleidoscope_tavern:mojito"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:mojito"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Seafood Miso Soup",
-  "sort_order": 202,
+  "sort_order": 205,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Seafood Miso Soup§r, bringing seafood and savory miso together in broth. The combination makes a warming bowl with a distinctive flavor.\n\n§8§oSomething warm to hold between both hands.§r",
+  "description": "You've found §5Seafood Miso Soup§r, bringing seafood and savory miso together in broth. The combination makes a warming bowl with a distinctive flavor.\n\n§8§oSomething warm to hold between both hands.§r",
   "icon": {
     "item": "kaleidoscope_cookery:seafood_miso_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:seafood_miso_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

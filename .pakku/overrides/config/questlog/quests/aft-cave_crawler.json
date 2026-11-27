@@ -3,7 +3,7 @@
   "sort_order": 79,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Cave Crawler§r, an unusual cave-dwelling creature with four legs.\n\n§8§oA little patience goes a long way beside an underground pool.§r",
+  "description": "You've discovered §5Cave Crawler§r, an unusual cave-dwelling creature with four legs.\n\n§8§oA little patience goes a long way beside an underground pool.§r",
   "icon": {
     "item": "tide:cave_crawler"
   },
@@ -75,9 +75,10 @@
       "item": "tide:cave_crawler"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

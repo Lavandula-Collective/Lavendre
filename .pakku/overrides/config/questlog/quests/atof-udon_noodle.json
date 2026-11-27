@@ -1,9 +1,9 @@
 {
   "title": "Udon Noodle",
-  "sort_order": 216,
+  "sort_order": 219,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Udon Noodle§r, a noodle dish with thick, substantial strands. Their texture makes it a little different from finer pasta and noodles.\n\n§8§oA comfortable choice for an unhurried lunch.§r",
+  "description": "You've obtained §5Udon Noodle§r, a noodle dish with thick, substantial strands. Their texture makes it a little different from finer pasta and noodles.\n\n§8§oA comfortable choice for an unhurried lunch.§r",
   "icon": {
     "item": "kaleidoscope_cookery:udon_noodle"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:udon_noodle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

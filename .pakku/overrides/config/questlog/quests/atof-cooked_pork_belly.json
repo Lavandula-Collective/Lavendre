@@ -1,9 +1,9 @@
 {
   "title": "Cooked Pork Belly",
-  "sort_order": 19,
+  "sort_order": 22,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Pork Belly§r, a rich cut with layers of meat and fat. Those layers give it a fuller flavor than leaner pork cuts.\n\n§8§oA little goes a long way on the plate.§r",
+  "description": "You've discovered §5Cooked Pork Belly§r, a rich cut with layers of meat and fat. Those layers give it a fuller flavor than leaner pork cuts.\n\n§8§oA little goes a long way on the plate.§r",
   "icon": {
     "item": "kaleidoscope_cookery:cooked_pork_belly"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:cooked_pork_belly"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

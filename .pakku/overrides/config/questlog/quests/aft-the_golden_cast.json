@@ -4,7 +4,7 @@
   "chapter": "a_fishermans_tale",
   "translatable": true,
   "hide_when_completed": true,
-  "description": "Your iron fishing rod has served you well. Upgrade it into a §6Gold Fishing Rod§r and bring a little refinement to your fishing equipment.\n\n§8§oGold may be softer than iron, but its unusual qualities make it worth a place in any fisherman's collection.§r",
+  "description": "Prepare a §5Golden Fishing Rod§r at a Smithing Table with §5String§r and §5Gold Ingot§r. A basic Fishing Rod can be upgraded directly; you can choose the material you have without crafting every earlier tier.\n\n§8§oA familiar rod can take a different shape in practiced hands.§r",
   "icon": {
     "item": "tide:golden_fishing_rod"
   },
@@ -13,10 +13,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-a_better_catch",
-      "icon": {
-        "item": "tide:iron_fishing_rod"
-      }
+      "quest": "questlog:aft-a_humble_fishing_rod"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:gold_ingot",
+          "icon": {
+            "item": "minecraft:gold_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:golden_fishing_rod",
+          "icon": {
+            "item": "tide:golden_fishing_rod"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

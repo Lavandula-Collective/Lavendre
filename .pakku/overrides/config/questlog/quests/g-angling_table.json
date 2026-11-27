@@ -1,9 +1,9 @@
 {
   "title": "Angling Table",
-  "sort_order": 11,
+  "sort_order": 13,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Angling Table§r is an essential workstation for any aspiring angler. Here, you can craft specialized fishing equipment and useful instruments to make the most of your time by the water. From tools that help you understand fishing conditions to equipment that reveals what lies beneath the surface, each offers a different way to improve your fishing experience.\n\n§8§oA well-prepared angler knows that there's more to fishing than the rod alone.§r",
+  "description": "The §5Angling Table§r is an essential workstation for any aspiring angler. Here, you can craft specialized fishing equipment and useful instruments to make the most of your time by the water. From tools that help you understand fishing conditions to equipment that reveals what lies beneath the surface, each offers a different way to improve your fishing experience.\n\n§8§oA well-prepared angler knows that there's more to fishing than the rod alone.§r",
   "icon": {
     "item": "tide:angling_table"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 220,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 240
 }

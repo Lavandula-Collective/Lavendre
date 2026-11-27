@@ -3,7 +3,7 @@
   "sort_order": 98,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Rooibos Tea§r, a herbal tea with a character of its own. It offers another choice beyond the usual green and black teas.\n\n§8§oA simple cup, enjoyed without hurry.§r",
+  "description": "You've discovered §5Rooibos Tea§r, a herbal tea with a character of its own. It offers another choice beyond the usual green and black teas.\n\n§8§oA simple cup, enjoyed without hurry.§r",
   "icon": {
     "item": "herbalbrews:rooibos_tea"
   },
@@ -75,9 +75,10 @@
       "item": "herbalbrews:rooibos_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

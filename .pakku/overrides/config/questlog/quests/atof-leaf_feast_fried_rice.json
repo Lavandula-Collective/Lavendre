@@ -1,9 +1,9 @@
 {
   "title": "Fried Rice Leaf Feast",
-  "sort_order": 74,
+  "sort_order": 77,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Fried Rice Leaf Feast§r, a generous leaf-lined serving of savory fried rice. A familiar dish feels especially inviting laid out for a group.\n\n§8§oA shared meal doesn't need to be complicated.§r",
+  "description": "You've obtained a §5Fried Rice Leaf Feast§r, a generous leaf-lined serving of savory fried rice. A familiar dish feels especially inviting laid out for a group.\n\n§8§oA shared meal doesn't need to be complicated.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_fried_rice"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_fried_rice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

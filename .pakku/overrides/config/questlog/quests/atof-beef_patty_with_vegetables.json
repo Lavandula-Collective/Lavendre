@@ -1,9 +1,9 @@
 {
   "title": "Beef Patty with Vegetables",
-  "sort_order": 158,
+  "sort_order": 161,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Beef Patty with Vegetables§r, a savory meat portion with a garden accompaniment. The vegetables add variety to the full plate.\n\n§8§oA little of everything makes a satisfying supper.§r",
+  "description": "You've discovered §5Beef Patty with Vegetables§r, a savory meat portion with a garden accompaniment. The vegetables add variety to the full plate.\n\n§8§oA little of everything makes a satisfying supper.§r",
   "icon": {
     "item": "farm_and_charm:beef_patty_with_vegetables"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:beef_patty_with_vegetables"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

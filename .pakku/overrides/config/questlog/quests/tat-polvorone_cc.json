@@ -3,7 +3,7 @@
   "sort_order": 228,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Cookies and Cream Polvorone§r, adding a familiar dessert pairing to the small confection. Its compact portion makes an easy little treat.\n\n§8§oA small sweet can be plenty after lunch.§r",
+  "description": "You've obtained §5Cookies and Cream Polvorone§r, adding a familiar dessert pairing to the small confection. Its compact portion makes an easy little treat.\n\n§8§oA small sweet can be plenty after lunch.§r",
   "icon": {
     "item": "ubesdelight:polvorone_cc"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:polvorone_cc"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

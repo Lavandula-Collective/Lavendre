@@ -3,7 +3,7 @@
   "sort_order": 94,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Echo Snapper§r, a strange, sculk-covered discovery from underground waters.\n\n§8§oA small pool can hold something worth noticing.§r",
+  "description": "You've obtained §5Echo Snapper§r, a strange, sculk-covered discovery from underground waters.\n\n§8§oA small pool can hold something worth noticing.§r",
   "icon": {
     "item": "tide:echo_snapper"
   },
@@ -81,9 +81,10 @@
       "count": 16
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

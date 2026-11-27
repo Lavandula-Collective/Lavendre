@@ -3,7 +3,7 @@
   "sort_order": 96,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Hibiscus Tea§r, an infusion made from hibiscus. The flower gives it a different flavor from ordinary tea leaves.\n\n§8§oA change from the usual cup can be a small pleasure.§r",
+  "description": "You've discovered §5Hibiscus Tea§r, an infusion made from hibiscus. The flower gives it a different flavor from ordinary tea leaves.\n\n§8§oA change from the usual cup can be a small pleasure.§r",
   "icon": {
     "item": "herbalbrews:hibiscus_tea"
   },
@@ -75,9 +75,10 @@
       "item": "herbalbrews:hibiscus_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

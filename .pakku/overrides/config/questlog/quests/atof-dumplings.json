@@ -1,9 +1,9 @@
 {
   "title": "Dumplings",
-  "sort_order": 60,
+  "sort_order": 63,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Dumplings§r, little filled parcels made from dough. They turn a few ingredients into a plate of satisfying bites.\n\n§8§oMaking enough to share is time well spent.§r",
+  "description": "You've discovered §5Dumplings§r, little filled parcels made from dough. They turn a few ingredients into a plate of satisfying bites.\n\n§8§oMaking enough to share is time well spent.§r",
   "icon": {
     "item": "farmersdelight:dumplings"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:dumplings"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

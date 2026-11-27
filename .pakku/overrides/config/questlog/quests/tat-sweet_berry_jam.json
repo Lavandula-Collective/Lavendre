@@ -3,7 +3,7 @@
   "sort_order": 82,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Sweet Berry Jam§r, berries cooked with sugar into a sweet spread. A jar keeps this familiar fruit ready to enjoy with bread or pastry.\n\n§8§oA good preserve earns a place on the breakfast table.§r",
+  "description": "You've discovered §5Sweet Berry Jam§r, berries cooked with sugar into a sweet spread. A jar keeps this familiar fruit ready to enjoy with bread or pastry.\n\n§8§oA good preserve earns a place on the breakfast table.§r",
   "icon": {
     "item": "brewinandchewin:sweet_berry_jam"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:sweet_berry_jam"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

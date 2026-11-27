@@ -1,9 +1,9 @@
 {
   "title": "Fearsome Thick Soup",
-  "sort_order": 203,
+  "sort_order": 206,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Fearsome Thick Soup§r, a substantial soup with an unusual name. Its thick texture sets it apart from a light broth.\n\n§8§oA rather dramatic name for something served with a spoon.§r",
+  "description": "You've obtained §5Fearsome Thick Soup§r, a substantial soup with an unusual name. Its thick texture sets it apart from a light broth.\n\n§8§oA rather dramatic name for something served with a spoon.§r",
   "icon": {
     "item": "kaleidoscope_cookery:fearsome_thick_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:fearsome_thick_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,8 +3,8 @@
   "sort_order": 385,
   "chapter": "letters_from_afar",
   "translatable": true,
-  "description": "Write and fold a §3Letter§r. This milestone records folding a letter, including any you folded earlier. An Address Tag helps choose where it will go.\n\n§8§oA few words can travel a long way.§r",
-  "description_completed": "You've folded a §3Letter§r, ready to prepare for its recipient.\n\n§8§oA few words can travel a long way.§r",
+  "description": "Write and fold a §5Letter§r. This milestone records folding a letter, including any you folded earlier. An Address Tag helps choose where it will go.\n\n§8§oA few words can travel a long way.§r",
+  "description_completed": "You've folded a §5Letter§r, ready to prepare for its recipient.\n\n§8§oA few words can travel a long way.§r",
   "icon": {
     "item": "envelope:letter"
   },

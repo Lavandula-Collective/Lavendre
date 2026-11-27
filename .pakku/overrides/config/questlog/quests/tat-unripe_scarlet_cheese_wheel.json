@@ -3,7 +3,7 @@
   "sort_order": 126,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered an §3Unripe Scarlet Cheese Wheel§r, an early-stage cheese made with an unusual mixture. Its scarlet identity sets it apart from the plainer wheels.\n\n§8§oThere is room for another cheese on the pantry shelf.§r",
+  "description": "You've discovered an §5Unripe Scarlet Cheese Wheel§r, an early-stage cheese made with an unusual mixture. Its scarlet identity sets it apart from the plainer wheels.\n\n§8§oThere is room for another cheese on the pantry shelf.§r",
   "icon": {
     "item": "brewinandchewin:unripe_scarlet_cheese_wheel"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:unripe_scarlet_cheese_wheel"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

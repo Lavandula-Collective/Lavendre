@@ -3,8 +3,8 @@
   "sort_order": 14,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "A §3Water Sprinkler§r waters nearby farmland and helps keep it from drying out. Set one up or inspect an existing sprinkler to see its controls before expanding the patch.\n\n§8§oA little equipment can make a larger garden easier to tend.§r",
-  "description_completed": "You've set up or inspected a §3Water Sprinkler§r.\n\n§8§oA little equipment can make a larger garden easier to tend.§r",
+  "description": "A §5Water Sprinkler§r waters nearby farmland and helps keep it from drying out. Set one up or inspect an existing sprinkler to see its controls before expanding the patch.\n\n§8§oA little equipment can make a larger garden easier to tend.§r",
+  "description_completed": "You've set up or inspected a §5Water Sprinkler§r.\n\n§8§oA little equipment can make a larger garden easier to tend.§r",
   "icon": {
     "item": "farm_and_charm:water_sprinkler"
   },
@@ -16,6 +16,25 @@
       "icon": {
         "item": "farmersdelight:tomato_seeds"
       }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "farm_and_charm:water_sprinkler",
+          "icon": {
+            "item": "farm_and_charm:water_sprinkler"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -68,8 +87,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
   "panel_height": 240

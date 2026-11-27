@@ -3,7 +3,7 @@
   "sort_order": 106,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Dong Ding Oolong Tea§r, an oolong tea with a name of its own. It brings another leaf preparation to the kitchen's selection.\n\n§8§oA pleasant cup to enjoy while the afternoon passes.§r",
+  "description": "You've discovered §5Dong Ding Oolong Tea§r, an oolong tea with a name of its own. It brings another leaf preparation to the kitchen's selection.\n\n§8§oA pleasant cup to enjoy while the afternoon passes.§r",
   "icon": {
     "item": "kaleidoscope_cookery:oolong"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:oolong"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Printing in the Lightroom",
-  "sort_order": 42,
+  "sort_order": 44,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Lightroom§r prints photographs from §3Developed Film§r. Develop the roll first, then choose a frame at the station and supply the materials shown for printing.\n\nThe Lightroom needs enough light to work. If printing is unavailable, check the light around the station as well as its supplies. Finished photographs can be displayed or kept in an album.\n\n§8§oIt is nice to have a photograph to bring home.§r",
+  "description": "The §5Lightroom§r prints photographs from §5Developed Film§r. Develop the roll first, then choose a frame at the station and supply the materials shown for printing.\n\nThe Lightroom needs enough light to work. If printing is unavailable, check the light around the station as well as its supplies. Finished photographs can be displayed or kept in an album.\n\n§8§oIt is nice to have a photograph to bring home.§r",
   "icon": {
     "item": "exposure:lightroom"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 230
 }

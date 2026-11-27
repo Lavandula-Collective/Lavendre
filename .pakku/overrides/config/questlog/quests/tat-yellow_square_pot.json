@@ -3,7 +3,7 @@
   "sort_order": 165,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Yellow Square Pot§r, a pottery pot with straight sides and a square shape. The yellow finish gives it a bright appearance.\n\n§8§oA change of shape adds variety to a row of pots.§r",
+  "description": "You've obtained a §5Yellow Square Pot§r, a pottery pot with straight sides and a square shape. The yellow finish gives it a bright appearance.\n\n§8§oA change of shape adds variety to a row of pots.§r",
   "icon": {
     "item": "lilis_pottery:yellow_square_pot"
   },
@@ -75,9 +75,10 @@
       "item": "lilis_pottery:yellow_square_pot"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

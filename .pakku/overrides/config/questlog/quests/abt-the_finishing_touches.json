@@ -3,8 +3,8 @@
   "sort_order": 4,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "With some oven work behind you, set up a §3Caking Station§r. It gives you a dedicated place for its preparation and assembly recipes. Follow the recipe for your chosen cake or pastry; not every bake is finished in the same way.\n\n§8§oThere is pleasure in the last little details.§r",
-  "description_completed": "You've set up a §3Caking Station§r alongside your baking supplies.\n\n§8§oThere is pleasure in the last little details.§r",
+  "description": "With some oven work behind you, set up a §5Caking Station§r. It gives you a dedicated place for its preparation and assembly recipes. Follow the recipe for your chosen cake or pastry; not every bake is finished in the same way.\n\n§8§oThere is pleasure in the last little details.§r",
+  "description_completed": "You've set up a §5Caking Station§r alongside your baking supplies.\n\n§8§oThere is pleasure in the last little details.§r",
   "icon": {
     "item": "bakery:baker_station"
   },
@@ -61,8 +61,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 210

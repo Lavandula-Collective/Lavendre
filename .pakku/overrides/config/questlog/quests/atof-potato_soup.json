@@ -1,9 +1,9 @@
 {
   "title": "Potato Soup",
-  "sort_order": 153,
+  "sort_order": 156,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Potato Soup§r, a soft, substantial soup made from a humble root. It's an uncomplicated bowl with a familiar appeal.\n\n§8§oWarm soup makes a cold evening more comfortable.§r",
+  "description": "You've obtained §5Potato Soup§r, a soft, substantial soup made from a humble root. It's an uncomplicated bowl with a familiar appeal.\n\n§8§oWarm soup makes a cold evening more comfortable.§r",
   "icon": {
     "item": "farm_and_charm:potato_soup"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:potato_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 35,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Steel-Toe Stout§r, a specialty made from Strongroot Ale with grain and several unusual additions. Even an iron ingot has a place in this recipe.\n\n§8§oThe brewer keeps a rather different pantry from the baker.§r",
+  "description": "You've discovered §5Steel-Toe Stout§r, a specialty made from Strongroot Ale with grain and several unusual additions. Even an iron ingot has a place in this recipe.\n\n§8§oThe brewer keeps a rather different pantry from the baker.§r",
   "icon": {
     "item": "brewinandchewin:steel_toe_stout"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:steel_toe_stout"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

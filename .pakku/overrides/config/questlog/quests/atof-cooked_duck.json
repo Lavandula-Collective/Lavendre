@@ -1,9 +1,9 @@
 {
   "title": "Cooked Duck",
-  "sort_order": 38,
+  "sort_order": 41,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Duck§r, poultry with a richer flavor than chicken. It brings a little variety to a familiar kind of meal.\n\n§8§oA change on the supper plate can be a small pleasure.§r",
+  "description": "You've discovered §5Cooked Duck§r, poultry with a richer flavor than chicken. It brings a little variety to a familiar kind of meal.\n\n§8§oA change on the supper plate can be a small pleasure.§r",
   "icon": {
     "item": "naturalist:cooked_duck"
   },
@@ -75,9 +75,10 @@
       "item": "naturalist:cooked_duck"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

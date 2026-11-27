@@ -1,9 +1,9 @@
 {
   "title": "Mutton Wrap",
-  "sort_order": 93,
+  "sort_order": 96,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Mutton Wrap§r, a folded meal with a savory meat filling. The wrapping keeps the mutton gathered into a handy portion.\n\n§8§oA little care with the folding saves a few crumbs.§r",
+  "description": "You've discovered a §5Mutton Wrap§r, a folded meal with a savory meat filling. The wrapping keeps the mutton gathered into a handy portion.\n\n§8§oA little care with the folding saves a few crumbs.§r",
   "icon": {
     "item": "farmersdelight:mutton_wrap"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:mutton_wrap"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

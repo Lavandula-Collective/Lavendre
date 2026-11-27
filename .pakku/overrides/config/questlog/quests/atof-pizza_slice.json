@@ -1,9 +1,9 @@
 {
   "title": "Pizza Slice",
-  "sort_order": 95,
+  "sort_order": 98,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Pizza Slice§r, a wedge cut from the larger bake. It keeps the filling and a bit of crust together in one portion.\n\n§8§oA single slice makes an easy lunch.§r",
+  "description": "You've discovered a §5Pizza Slice§r, a wedge cut from the larger bake. It keeps the filling and a bit of crust together in one portion.\n\n§8§oA single slice makes an easy lunch.§r",
   "icon": {
     "item": "brewinandchewin:pizza_slice"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:pizza_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

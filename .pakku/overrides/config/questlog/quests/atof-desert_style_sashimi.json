@@ -1,9 +1,9 @@
 {
   "title": "Desert Style Sashimi",
-  "sort_order": 236,
+  "sort_order": 239,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Desert Style Sashimi§r, a sliced dish prepared with cactus. The unusual addition sets it apart from the other sashimi you've obtained.\n\n§8§oA different choice for a small, carefully served meal.§r",
+  "description": "You've found §5Desert Style Sashimi§r, a sliced dish prepared with cactus. The unusual addition sets it apart from the other sashimi you've obtained.\n\n§8§oA different choice for a small, carefully served meal.§r",
   "icon": {
     "item": "kaleidoscope_cookery:desert_style_sashimi"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:desert_style_sashimi"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

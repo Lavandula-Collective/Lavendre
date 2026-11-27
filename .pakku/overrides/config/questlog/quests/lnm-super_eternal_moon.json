@@ -1,9 +1,9 @@
 {
   "title": "Super Eternal Moon",
-  "sort_order": 7,
+  "sort_order": 19,
   "chapter": "lullaby_of_the_new_moon",
   "translatable": true,
-  "description": "You've witnessed the §3Super Eternal Moon§r. The blessing on the fields grew more generous, giving the harvest enough to fill stores and leave something for others.\n\n§8§oOne telling follows the people back from Aria's fields with more grain than a single household could keep. They filled their own stores, then carried the rest along paths between the trees. A settlement that had counted every portion could put food before a guest without first measuring what remained. Later generations remembered that evening for its open doors. The Eternal Moon's strength had reached beyond the hands that worked the soil, to everyone those hands could feed.§r\n\n§8§oAria's strength was not remembered only in the stores of people. The same songs place deer beneath the forest boughs and young animals beside their mothers when her light passed over the land. Those who called upon her were tending a world already inhabited. A field could be fruitful without claiming every tree around it, and a settlement could prosper with wild country still at its edge. The keepers of her harvest left such places standing when they returned to sow again.§r\n\n§8§o“I could draw the sea across this field, but a single seed asks for something more careful. Leave the roots beneath the trees. Let the young animals find their mothers. I have strength enough to move a tide, and patience enough to wait beside what is still growing.”\n— Attributed to Aria§r",
+  "description": "You've witnessed the §5Super Eternal Moon§r. The blessing on the fields grew more generous, giving the harvest enough to fill stores and leave something for others.\n\n§8§oWhen this moon rises again, its echo may tell where the overflowing harvest went.§r",
   "icon": {
     "item": "minecraft:golden_carrot"
   },
@@ -36,9 +36,10 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "left_panel_width": 430,
-  "panel_height": 360,
+  "left_panel_width": 320,
+  "panel_height": 220,
   "details_open_by_default": false,
   "disable_details_button": false,
-  "right_panel_width": 190
+  "right_panel_width": 190,
+  "hide_when_completed": false
 }

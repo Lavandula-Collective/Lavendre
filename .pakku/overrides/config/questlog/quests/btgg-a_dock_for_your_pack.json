@@ -3,8 +3,8 @@
   "sort_order": 2,
   "chapter": "beyond_the_garden_gate",
   "translatable": true,
-  "description": "Try a §3Backpack Dock§r to work with your pack's contents without wearing it. Unequip the backpack and put it into the open compartment at the front. With the pack docked, right-click the body of the dock to open its inventory. Hoppers can insert or extract items through the dock, letting you load supplies or unload a trip's finds. Use the front compartment again to remove the pack. Backpack Shelves are for storage and display.\n\n§8§oA little sorting makes the next departure easier.§r",
-  "description_completed": "You've tried a §3Backpack Dock§r, where a docked pack's inventory can be opened or connected to hoppers.\n\n§8§oA little sorting makes the next departure easier.§r",
+  "description": "Try a §5Backpack Dock§r to work with your pack's contents without wearing it. Unequip the backpack and put it into the open compartment at the front. With the pack docked, right-click the body of the dock to open its inventory. Hoppers can insert or extract items through the dock, letting you load supplies or unload a trip's finds. Use the front compartment again to remove the pack. Backpack Shelves are for storage and display.\n\n§8§oA little sorting makes the next departure easier.§r",
+  "description_completed": "You've tried a §5Backpack Dock§r, where a docked pack's inventory can be opened or connected to hoppers.\n\n§8§oA little sorting makes the next departure easier.§r",
   "icon": {
     "item": "backpacked:backpack_dock"
   },
@@ -16,6 +16,22 @@
       "icon": {
         "item": "backpacked:backpack"
       }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tut-your_pack_within_reach"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "backpacked:backpack_dock",
+          "icon": {
+            "item": "backpacked:backpack_dock"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

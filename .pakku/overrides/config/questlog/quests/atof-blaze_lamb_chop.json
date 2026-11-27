@@ -1,9 +1,9 @@
 {
   "title": "Blaze Lamb Chop",
-  "sort_order": 232,
+  "sort_order": 235,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Blaze Lamb Chop§r, a lamb preparation made with blaze powder. This is quite a change from an ordinary cooked chop.\n\n§8§oAn unusual addition to the usual seasonings.§r",
+  "description": "You've discovered a §5Blaze Lamb Chop§r, a lamb preparation made with blaze powder. This is quite a change from an ordinary cooked chop.\n\n§8§oAn unusual addition to the usual seasonings.§r",
   "icon": {
     "item": "kaleidoscope_cookery:blaze_lamb_chop"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:blaze_lamb_chop"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

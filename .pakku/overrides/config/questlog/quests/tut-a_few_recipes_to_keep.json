@@ -2,7 +2,7 @@
   "title": "A Few Recipes to Keep",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Keep useful items close at hand in the recipe browser. Hover over an item and press §3F§r to add it to your §3Favorites§r; use the same shortcut to remove it when you are finished.\n\nFavorites appear beside the browsing area, making a small list for a building project, a meal, or supplies for the next trip. Press §3Ctrl + F§r to focus the search bar when you want to look something up. These are inventory-menu shortcuts.\n\n§8§oA short list is easier to carry in mind.§r",
+  "description": "Keep useful items close at hand in the recipe browser. Hover over an item and press §5F§r to add it to your §5Favorites§r; use the same shortcut to remove it when you are finished.\n\nFavorites appear beside the browsing area, making a small list for a building project, a meal, or supplies for the next trip. Press §5Ctrl + F§r to focus the search bar when you want to look something up. These are inventory-menu shortcuts.\n\n§8§oA short list is easier to carry in mind.§r",
   "icon": {
     "item": "minecraft:paper"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "left_panel_width": 320,
-  "right_panel_width": 240,
+  "right_panel_width": 170,
   "panel_height": 230,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "sort_order": 3
+  "sort_order": 5,
+  "requirements": [],
+  "disable_details_button": true
 }

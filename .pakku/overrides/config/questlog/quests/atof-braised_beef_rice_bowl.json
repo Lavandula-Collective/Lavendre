@@ -1,9 +1,9 @@
 {
   "title": "Braised Beef on Rice",
-  "sort_order": 190,
+  "sort_order": 193,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Braised Beef on Rice§r, a rich beef dish served on a bed of rice. The simple grain makes a satisfying base for the meat.\n\n§8§oA warm bowl is a comfortable way to end the day.§r",
+  "description": "You've found §5Braised Beef on Rice§r, a rich beef dish served on a bed of rice. The simple grain makes a satisfying base for the meat.\n\n§8§oA warm bowl is a comfortable way to end the day.§r",
   "icon": {
     "item": "kaleidoscope_cookery:braised_beef_rice_bowl"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:braised_beef_rice_bowl"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

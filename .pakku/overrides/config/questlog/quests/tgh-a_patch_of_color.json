@@ -3,8 +3,8 @@
   "sort_order": 8,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Ordinary, pale, and dark §3Bell Pepper Seeds§r offer several colors for the garden. Find one of the seed varieties among wild peppers and explore the different crops they provide.\n\n§8§oA few peppers add color to a familiar garden.§r",
-  "description_completed": "You've found planting material for a §3Bell Pepper§r patch.\n\n§8§oA few peppers add color to a familiar garden.§r",
+  "description": "Ordinary, pale, and dark §5Bell Pepper Seeds§r offer several colors for the garden. Find one of the seed varieties among wild peppers and explore the different crops they provide.\n\n§8§oA few peppers add color to a familiar garden.§r",
+  "description_completed": "You've found planting material for a §5Bell Pepper§r patch.\n\n§8§oA few peppers add color to a familiar garden.§r",
   "icon": {
     "item": "rusticdelight:bell_pepper_seeds"
   },
@@ -16,6 +16,53 @@
       "icon": {
         "item": "farmersdelight:tomato_seeds"
       }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_bell_peppers",
+          "icon": {
+            "item": "rusticdelight:wild_bell_peppers"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_pale_bell_peppers",
+          "icon": {
+            "item": "rusticdelight:wild_pale_bell_peppers"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:wild_dark_bell_peppers",
+          "icon": {
+            "item": "rusticdelight:wild_dark_bell_peppers"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:bell_pepper_seeds",
+          "icon": {
+            "item": "rusticdelight:bell_pepper_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:pale_bell_pepper_seeds",
+          "icon": {
+            "item": "rusticdelight:pale_bell_pepper_seeds"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "rusticdelight:dark_bell_pepper_seeds",
+          "icon": {
+            "item": "rusticdelight:dark_bell_pepper_seeds"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -77,8 +124,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
   "panel_height": 240

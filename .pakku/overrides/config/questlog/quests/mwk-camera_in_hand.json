@@ -3,8 +3,8 @@
   "sort_order": 1,
   "chapter": "moments_worth_keeping",
   "translatable": true,
-  "description": "Prepare a §3Camera§r for your outings. Use it while sneaking to open its configuration and load film. Choose somewhere you would like to remember before using the first frame.\n\n§8§oA photograph can begin close to home.§r",
-  "description_completed": "You have a §3Camera§r ready for the places and moments you want to keep.\n\n§8§oA photograph can begin close to home.§r",
+  "description": "Prepare a §5Camera§r for your outings. Use it while sneaking to open its configuration and load film. Choose somewhere you would like to remember before using the first frame.\n\n§8§oA photograph can begin close to home.§r",
+  "description_completed": "You have a §5Camera§r ready for the places and moments you want to keep.\n\n§8§oA photograph can begin close to home.§r",
   "icon": {
     "item": "exposure:camera"
   },
@@ -54,8 +54,8 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
   "panel_height": 200

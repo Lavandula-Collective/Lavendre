@@ -3,8 +3,8 @@
   "sort_order": 390,
   "chapter": "letters_from_afar",
   "translatable": true,
-  "description": "Prepare a §3Pigeonhole§r near your mail setup. Any wood variant counts. Pigeons also need a safe place around the Mailbox; keep their supplies and surroundings in mind.\n\n§8§oA courier benefits from a comfortable stop too.§r",
-  "description_completed": "You've prepared a §3Pigeonhole§r for your mail setup.\n\n§8§oA courier benefits from a comfortable stop too.§r",
+  "description": "Prepare a §5Pigeonhole§r near your mail setup. Any wood variant counts. Pigeons also need a safe place around the Mailbox; keep their supplies and surroundings in mind.\n\n§8§oA courier benefits from a comfortable stop too.§r",
+  "description_completed": "You've prepared a §5Pigeonhole§r for your mail setup.\n\n§8§oA courier benefits from a comfortable stop too.§r",
   "icon": {
     "item": "envelope:oak_pigeonhole"
   },
@@ -194,8 +194,8 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
   "panel_height": 240

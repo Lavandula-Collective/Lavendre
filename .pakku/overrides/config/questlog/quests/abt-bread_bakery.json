@@ -3,7 +3,7 @@
   "sort_order": 86,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered §3Bakers Bread§r, a familiar loaf with a firm crust and a soft middle. It makes a simple meal on its own or a welcome addition to supper.\n\n§8§oFresh bread is a good reason to pause in the kitchen.§r",
+  "description": "You've discovered §5Bakers Bread§r, a familiar loaf with a firm crust and a soft middle. It makes a simple meal on its own or a welcome addition to supper.\n\n§8§oFresh bread is a good reason to pause in the kitchen.§r",
   "icon": {
     "item": "bakery:bread"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:bread"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

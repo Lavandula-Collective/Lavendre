@@ -3,7 +3,7 @@
   "sort_order": 142,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Roasted Coffee Beans§r, coffee beans prepared through roasting.\n\n§8§oA little variety makes a field worth tending.§r",
+  "description": "You've discovered §5Roasted Coffee Beans§r, coffee beans prepared through roasting.\n\n§8§oA little variety makes a field worth tending.§r",
   "icon": {
     "item": "rusticdelight:roasted_coffee_beans"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:roasted_coffee_beans"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Numbing Spicy Chicken",
-  "sort_order": 251,
+  "sort_order": 254,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Numbing Spicy Chicken§r, a boldly seasoned chicken dish. Its distinctive preparation offers a change from milder poultry meals.\n\n§8§oA lively choice for a shared table.§r",
+  "description": "You've discovered §5Numbing Spicy Chicken§r, a boldly seasoned chicken dish. Its distinctive preparation offers a change from milder poultry meals.\n\n§8§oA lively choice for a shared table.§r",
   "icon": {
     "item": "kaleidoscope_cookery:numbing_spicy_chicken"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:numbing_spicy_chicken"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

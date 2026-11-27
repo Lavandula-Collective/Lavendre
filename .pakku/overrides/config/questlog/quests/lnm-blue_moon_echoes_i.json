@@ -1,0 +1,55 @@
+{
+  "title": "Blue Moon Echoes: I",
+  "sort_order": 4,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oWhen Canon's moon wandered far from the world, the people below learned to recognize its blue light. They brought worn tools to the hearth and finished work that leaner days had left aside. In the stories, her distance never meant that she had forgotten them: a household still found enough good fortune to mend what it needed. Those nights were remembered alongside the harvests Aria blessed, when there was finally time to prepare for the seasons ahead.§r\n\n§8§oAnother blue night may bring an account of what that fortune once spared.§r",
+  "icon": {
+    "item": "minecraft:lapis_lazuli"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-blue_moon",
+      "icon": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/blue_moon/echo_i",
+      "name": "Witness Blue Moon on a later night",
+      "icon": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/blue_moon/echo_i",
+      "name": "Witness Blue Moon on a later night",
+      "icon": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

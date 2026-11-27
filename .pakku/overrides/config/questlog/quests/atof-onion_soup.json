@@ -1,9 +1,9 @@
 {
   "title": "Onion Soup",
-  "sort_order": 123,
+  "sort_order": 126,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Onion Soup§r, a savory soup that puts onions at the center of the meal. A common kitchen ingredient has made a satisfying bowl.\n\n§8§oAn ordinary pantry can hold the makings of a good supper.§r",
+  "description": "You've obtained §5Onion Soup§r, a savory soup that puts onions at the center of the meal. A common kitchen ingredient has made a satisfying bowl.\n\n§8§oAn ordinary pantry can hold the makings of a good supper.§r",
   "icon": {
     "item": "farmersdelight:onion_soup"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:onion_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

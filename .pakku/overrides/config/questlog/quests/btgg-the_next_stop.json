@@ -3,8 +3,8 @@
   "sort_order": 4,
   "chapter": "beyond_the_garden_gate",
   "translatable": true,
-  "description": "Interact with a §3Stagecoach§r stop, including one you placed from your starting supplies. Discovering stops gives you routes between familiar places. Keep emeralds for the fare when you choose to travel.\n\n§8§oA return journey can be a little easier than the first.§r",
-  "description_completed": "You've visited a §3Stagecoach§r stop. Discovered stops give you another way to travel between familiar places.\n\n§8§oA return journey can be a little easier than the first.§r",
+  "description": "Interact with a §5Stagecoach§r stop, including one you placed from your starting supplies. Discovering stops gives you routes between familiar places. Keep emeralds for the fare when you choose to travel.\n\n§8§oA return journey can be a little easier than the first.§r",
+  "description_completed": "You've visited a §5Stagecoach§r stop. Discovered stops give you another way to travel between familiar places.\n\n§8§oA return journey can be a little easier than the first.§r",
   "icon": {
     "item": "stagecoach:oak_stagecoach"
   },
@@ -12,10 +12,7 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:btgg-beyond_the_gate",
-      "icon": {
-        "item": "backpacked:backpack"
-      }
+      "quest": "questlog:btgg-a_bearing_to_follow"
     }
   ],
   "objectives": [
@@ -189,8 +186,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
   "panel_height": 240

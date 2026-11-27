@@ -3,7 +3,7 @@
   "sort_order": 23,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Gather a varied supply: §3four grains, four leafy vegetables, four roots or bulbs, and four fruits§r, choosing one crop from each group. Variety is useful to the kitchen without turning the farm into a checklist of every seed.\n\n§8§oDifferent rows give the kitchen more to work with.§r",
+  "description": "Gather a varied supply: §5four grains, four leafy vegetables, four roots or bulbs, and four fruits§r, choosing one crop from each group. Variety is useful to the kitchen without turning the farm into a checklist of every seed.\n\n§8§oDifferent rows give the kitchen more to work with.§r",
   "description_completed": "You've gathered a varied supply for the pantry.\n\n§8§oDifferent rows give the kitchen more to work with.§r",
   "icon": {
     "item": "farmersdelight:cabbage"
@@ -11,11 +11,25 @@
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:tgh-beyond_the_wheat_field",
-      "icon": {
-        "item": "farmersdelight:tomato_seeds"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-ground_worth_tending"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-from_panicle_to_grain"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-kernels_for_another_row"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-room_for_the_vines"
+        }
+      ]
     }
   ],
   "objectives": [
@@ -192,8 +206,8 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
   "panel_height": 240

@@ -3,7 +3,7 @@
   "sort_order": 70,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Screwdriver§r, adding another cocktail to the drinks you've found. The mixture is prepared as a single serving.\n\n§8§oA familiar place at the counter, with something new to try.§r",
+  "description": "You've obtained a §5Screwdriver§r, adding another cocktail to the drinks you've found. The mixture is prepared as a single serving.\n\n§8§oA familiar place at the counter, with something new to try.§r",
   "icon": {
     "item": "kaleidoscope_tavern:screwdriver"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:screwdriver"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

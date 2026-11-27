@@ -1,9 +1,9 @@
 {
   "title": "Fried Calamari",
-  "sort_order": 178,
+  "sort_order": 181,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Fried Calamari§r, squid prepared as a savory fried dish. It makes a change from the usual fish fillet.\n\n§8§oA warm plate of seafood is worth a short break.§r",
+  "description": "You've discovered §5Fried Calamari§r, squid prepared as a savory fried dish. It makes a change from the usual fish fillet.\n\n§8§oA warm plate of seafood is worth a short break.§r",
   "icon": {
     "item": "rusticdelight:fried_calamari"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:fried_calamari"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

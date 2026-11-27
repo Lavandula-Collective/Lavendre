@@ -3,19 +3,25 @@
   "sort_order": 12,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "A few portions of meat can become a different sort of snack. Use a §3Keg§r to prepare §3Jerky§r from suitable meat. Its fermentation recipe needs warm conditions.\n\n§8§oA handy bite for a long afternoon.§r",
-  "description_completed": "You've prepared §3Jerky§r, a savory addition to the foods kept for later.\n\n§8§oA handy bite for a long afternoon.§r",
+  "description": "A few portions of meat can become a different sort of snack. Use a §5Keg§r to prepare §5Jerky§r from suitable meat. Its fermentation recipe needs warm conditions.\n\n§8§oA handy bite for a long afternoon.§r",
+  "description_completed": "You've prepared §5Jerky§r, a savory addition to the foods kept for later.\n\n§8§oA handy bite for a long afternoon.§r",
   "icon": {
     "item": "brewinandchewin:jerky"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -91,8 +97,8 @@
       "count": 2
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
   "panel_height": 240

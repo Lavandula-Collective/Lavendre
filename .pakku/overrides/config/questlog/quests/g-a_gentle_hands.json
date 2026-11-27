@@ -1,6 +1,6 @@
 {
   "title": "A Gentle Hands",
-  "sort_order": 4,
+  "sort_order": 6,
   "chapter": "main",
   "translatable": true,
   "description": "Many flowers are too delicate to gather by hand. Use Shears to collect them intact, or they will break.\n\nWild plants are an exception and can be gathered normally.",
@@ -37,7 +37,7 @@
     }
   ],
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
   "panel_height": 200

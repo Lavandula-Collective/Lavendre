@@ -1,9 +1,9 @@
 {
   "title": "Venison",
-  "sort_order": 39,
+  "sort_order": 42,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Venison§r, an uncooked cut of deer meat. This game ingredient has a place of its own among the kitchen's meats.\n\n§8§oThere is care in preparing a meal from the beginning.§r",
+  "description": "You've obtained §5Venison§r, an uncooked cut of deer meat. This game ingredient has a place of its own among the kitchen's meats.\n\n§8§oThere is care in preparing a meal from the beginning.§r",
   "icon": {
     "item": "naturalist:venison"
   },
@@ -75,9 +75,10 @@
       "item": "naturalist:venison"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

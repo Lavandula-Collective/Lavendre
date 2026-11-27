@@ -1,9 +1,9 @@
 {
   "title": "Four Joy Meatball Soup",
-  "sort_order": 250,
+  "sort_order": 253,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Four Joy Meatball Soup§r, a hearty soup centered on shaped portions of meat. The meatballs give the bowl a substantial, savory bite.\n\n§8§oA cheerfully named dish for a relaxed supper.§r",
+  "description": "You've obtained §5Four Joy Meatball Soup§r, a hearty soup centered on shaped portions of meat. The meatballs give the bowl a substantial, savory bite.\n\n§8§oA cheerfully named dish for a relaxed supper.§r",
   "icon": {
     "item": "kaleidoscope_cookery:four_joy_meatball_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:four_joy_meatball_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

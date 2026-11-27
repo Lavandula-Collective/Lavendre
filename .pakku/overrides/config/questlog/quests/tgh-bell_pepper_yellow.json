@@ -3,7 +3,7 @@
   "sort_order": 62,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Yellow Bell Pepper§r, one of the garden's colorful bell pepper varieties.\n\n§8§oThere is room in the garden for another small discovery.§r",
+  "description": "You've discovered §5Yellow Bell Pepper§r, one of the garden's colorful bell pepper varieties.\n\n§8§oThere is room in the garden for another small discovery.§r",
   "icon": {
     "item": "rusticdelight:bell_pepper_yellow"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:bell_pepper_yellow"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

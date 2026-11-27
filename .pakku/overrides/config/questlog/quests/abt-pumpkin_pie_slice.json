@@ -3,7 +3,7 @@
   "sort_order": 25,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Slice of Pumpkin Pie§r, a modest helping of a familiar pumpkin bake. The soft filling and pastry make a comforting combination.\n\n§8§oA simple dessert for a cool evening.§r",
+  "description": "You've obtained a §5Slice of Pumpkin Pie§r, a modest helping of a familiar pumpkin bake. The soft filling and pastry make a comforting combination.\n\n§8§oA simple dessert for a cool evening.§r",
   "icon": {
     "item": "farmersdelight:pumpkin_pie_slice"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:pumpkin_pie_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

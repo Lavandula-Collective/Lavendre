@@ -1,9 +1,9 @@
 {
   "title": "Bangsilog",
-  "sort_order": 102,
+  "sort_order": 105,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Bangsilog§r, a fish meal served with garlic rice and egg. It's a hearty combination with plenty of variety on one plate.\n\n§8§oA generous breakfast can make a slow morning feel especially pleasant.§r",
+  "description": "You've obtained §5Bangsilog§r, a fish meal served with garlic rice and egg. It's a hearty combination with plenty of variety on one plate.\n\n§8§oA generous breakfast can make a slow morning feel especially pleasant.§r",
   "icon": {
     "item": "ubesdelight:bangsilog"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:bangsilog"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

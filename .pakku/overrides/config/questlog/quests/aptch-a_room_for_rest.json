@@ -3,8 +3,8 @@
   "sort_order": 7,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Fancy Bed§r. Choose whichever wood and room arrangement suits your home.\n\n§8§oA few useful pieces can make a room comfortable.§r",
-  "description_completed": "You've prepared a §3Fancy Bed§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Fancy Bed§r. Choose whichever wood and room arrangement suits your home.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §5Fancy Bed§r for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_fancy_bed"
   },
@@ -12,10 +12,98 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-making_room"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-a_comfortable_corner"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_fancy_bed",
+              "icon": {
+                "item": "handcrafted:acacia_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_fancy_bed",
+              "icon": {
+                "item": "handcrafted:bamboo_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_fancy_bed",
+              "icon": {
+                "item": "handcrafted:birch_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_fancy_bed",
+              "icon": {
+                "item": "handcrafted:cherry_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_fancy_bed",
+              "icon": {
+                "item": "handcrafted:crimson_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_fancy_bed",
+              "icon": {
+                "item": "handcrafted:dark_oak_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_fancy_bed",
+              "icon": {
+                "item": "handcrafted:jungle_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_fancy_bed",
+              "icon": {
+                "item": "handcrafted:mangrove_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_fancy_bed",
+              "icon": {
+                "item": "handcrafted:oak_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_fancy_bed",
+              "icon": {
+                "item": "handcrafted:spruce_fancy_bed"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_fancy_bed",
+              "icon": {
+                "item": "handcrafted:warped_fancy_bed"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectives": [
@@ -189,8 +277,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
   "panel_height": 240

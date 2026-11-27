@@ -1,9 +1,9 @@
 {
   "title": "Fried Rice Half Leaf Feast",
-  "sort_order": 75,
+  "sort_order": 78,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Fried Rice Half Leaf Feast§r, a smaller spread of fried rice served on leaves. It's a comfortable size for a more modest meal.\n\n§8§oEnough to share without making a grand occasion of it.§r",
+  "description": "You've discovered a §5Fried Rice Half Leaf Feast§r, a smaller spread of fried rice served on leaves. It's a comfortable size for a more modest meal.\n\n§8§oEnough to share without making a grand occasion of it.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_fried_rice_half"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_fried_rice_half"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

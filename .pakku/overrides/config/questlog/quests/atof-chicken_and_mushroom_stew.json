@@ -1,9 +1,9 @@
 {
   "title": "Chicken and Mushroom Stew",
-  "sort_order": 211,
+  "sort_order": 214,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Chicken and Mushroom Stew§r, a hearty mixture of poultry and earthy mushrooms. The two make a familiar, savory combination.\n\n§8§oA warm pot is especially welcome on a rainy day.§r",
+  "description": "You've discovered §5Chicken and Mushroom Stew§r, a hearty mixture of poultry and earthy mushrooms. The two make a familiar, savory combination.\n\n§8§oA warm pot is especially welcome on a rainy day.§r",
   "icon": {
     "item": "kaleidoscope_cookery:chicken_and_mushroom_stew"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:chicken_and_mushroom_stew"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

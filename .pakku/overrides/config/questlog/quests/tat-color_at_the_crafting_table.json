@@ -3,8 +3,8 @@
   "sort_order": 20,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Colored and glazed terracotta decorations are made at a §3Crafting Table§r using their base terracotta item and the matching recipe ingredients. Prepare one colored or glazed piece using its recipe.\n\n§8§oA small change of finish gives a piece a different look.§r",
-  "description_completed": "You've prepared a colored or glazed §3Terracotta Decoration§r using its plain base.\n\n§8§oA small change of finish gives a piece a different look.§r",
+  "description": "Colored and glazed terracotta decorations are made at a §5Crafting Table§r using their base terracotta item and the matching recipe ingredients. Prepare one colored or glazed piece using its recipe.\n\n§8§oA small change of finish gives a piece a different look.§r",
+  "description_completed": "You've prepared a colored or glazed §5Terracotta Decoration§r using its plain base.\n\n§8§oA small change of finish gives a piece a different look.§r",
   "icon": {
     "item": "handcrafted:white_glazed_thin_pot"
   },
@@ -435,8 +435,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
   "panel_height": 240

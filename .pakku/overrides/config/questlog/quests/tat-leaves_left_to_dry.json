@@ -3,19 +3,25 @@
   "sort_order": 5,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Prepare §3Dried Green Tea§r from fresh §3Green Tea Leaves§r. Lay the leaves on a sheltered §3Bamboo Tray§r or load a §3Wooden or Copper Silo§r, then collect the dried green leaves. One fresh leaf gives one dried leaf.\n\nGreen tea is the first stage in this preparation. Continuing with another drying step makes oolong; drying oolong once more makes black tea. Keep the kind your next drink needs. On the Bamboo Tray, each step takes about a minute and a half.\n\n§8§oThe first prepared leaves are enough for a quiet cup.§r",
-  "description_completed": "You've prepared §3Dried Green Tea§r, ready for a drink or another drying stage.\n\n§8§oThe first prepared leaves are enough for a quiet cup.§r",
+  "description": "Prepare §5Dried Green Tea§r from fresh §5Green Tea Leaves§r. Lay the leaves on a sheltered §5Bamboo Tray§r or load a §5Wooden or Copper Silo§r, then collect the dried green leaves. One fresh leaf gives one dried leaf.\n\nGreen tea is the first stage in this preparation. Continuing with another drying step makes oolong; drying oolong once more makes black tea. Keep the kind your next drink needs. On the Bamboo Tray, each step takes about a minute and a half.\n\n§8§oThe first prepared leaves are enough for a quiet cup.§r",
+  "description_completed": "You've prepared §5Dried Green Tea§r, ready for a drink or another drying stage.\n\n§8§oThe first prepared leaves are enough for a quiet cup.§r",
   "icon": {
     "item": "herbalbrews:dried_green_tea"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -99,8 +105,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 320,
   "right_panel_width": 280,
   "panel_height": 280

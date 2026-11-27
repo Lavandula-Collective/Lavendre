@@ -3,8 +3,8 @@
   "sort_order": 11,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "Some ingredients need a little more preparation before they can be put to use. The §3Millstone§r grinds materials through steady rotation, allowing you to process various resources for cooking and other purposes.\n\nCraft a §3Millstone§r to discover what a little effort and a turning stone can accomplish.\n\n§8§oEven the simplest tools can reveal something useful beneath the surface.§r",
-  "description_completed": "You've crafted a §3Millstone§r, opening up new possibilities for processing materials. Whether grinding ingredients or breaking down other resources, this humble machine proves that preparation is just as important as cooking itself.\n\n§8§oGreat things often begin with the slow turning of something small.§r",
+  "description": "Some ingredients need a little more preparation before they can be put to use. The §5Millstone§r grinds materials through steady rotation, allowing you to process various resources for cooking and other purposes.\n\nCraft a §5Millstone§r to discover what a little effort and a turning stone can accomplish.\n\n§8§oEven the simplest tools can reveal something useful beneath the surface.§r",
+  "description_completed": "You've crafted a §5Millstone§r, opening up new possibilities for processing materials. Whether grinding ingredients or breaking down other resources, this humble machine proves that preparation is just as important as cooking itself.\n\n§8§oGreat things often begin with the slow turning of something small.§r",
   "icon": {
     "item": "kaleidoscope_cookery:millstone"
   },
@@ -12,17 +12,51 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:atof-let_them_cook_now",
-      "icon": {
-        "item": "farmersdelight:cooking_pot"
-      }
+      "quest": "questlog:atof-the_first_ingredient"
     },
     {
-      "type": "questlog:item_use",
-      "item": "farmersdelight:steak_and_potatoes",
-      "icon": {
-        "item": "farmersdelight:steak_and_potatoes"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:abt-flour_and_dough"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:quest_complete",
+              "quest": "questlog:tgh-a_fiber_worth_keeping"
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "kaleidoscope_cookery:millstone",
+              "icon": {
+                "item": "kaleidoscope_cookery:millstone"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:millstone",
+          "icon": {
+            "item": "kaleidoscope_cookery:millstone"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

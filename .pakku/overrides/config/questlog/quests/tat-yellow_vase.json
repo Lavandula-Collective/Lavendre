@@ -3,7 +3,7 @@
   "sort_order": 163,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Yellow Vase§r, a pottery vase with a familiar decorative form. The yellow finish gives it a bright appearance.\n\n§8§oA vase is a pleasant addition to a well-used table.§r",
+  "description": "You've obtained a §5Yellow Vase§r, a pottery vase with a familiar decorative form. The yellow finish gives it a bright appearance.\n\n§8§oA vase is a pleasant addition to a well-used table.§r",
   "icon": {
     "item": "lilis_pottery:yellow_vase"
   },
@@ -75,9 +75,10 @@
       "item": "lilis_pottery:yellow_vase"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

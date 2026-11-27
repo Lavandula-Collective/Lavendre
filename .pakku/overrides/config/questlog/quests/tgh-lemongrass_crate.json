@@ -3,7 +3,7 @@
   "sort_order": 158,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Lemongrass Crate§r, a gathered storage form of a familiar farm ingredient.\n\n§8§oA little variety makes a field worth tending.§r",
+  "description": "You've discovered §5Lemongrass Crate§r, a gathered storage form of a familiar farm ingredient.\n\n§8§oA little variety makes a field worth tending.§r",
   "icon": {
     "item": "ubesdelight:lemongrass_crate"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:lemongrass_crate"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

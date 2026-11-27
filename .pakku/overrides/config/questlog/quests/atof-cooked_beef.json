@@ -1,9 +1,9 @@
 {
   "title": "Steak",
-  "sort_order": 15,
+  "sort_order": 18,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Steak§r, a hearty cut of cooked beef. It's a straightforward meal with a rich, savory flavor.\n\n§8§oSometimes a good supper is this simple.§r",
+  "description": "You've discovered §5Steak§r, a hearty cut of cooked beef. It's a straightforward meal with a rich, savory flavor.\n\n§8§oSometimes a good supper is this simple.§r",
   "icon": {
     "item": "minecraft:cooked_beef"
   },
@@ -75,9 +75,10 @@
       "item": "minecraft:cooked_beef"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

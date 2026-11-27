@@ -3,7 +3,7 @@
   "sort_order": 108,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Ember Koi§r, a small fish that makes its home in lava.\n\n§8§oA different sort of catch beside a very different pool.§r",
+  "description": "You've discovered §5Ember Koi§r, a small fish that makes its home in lava.\n\n§8§oA different sort of catch beside a very different pool.§r",
   "icon": {
     "item": "tide:ember_koi"
   },
@@ -75,9 +75,10 @@
       "item": "tide:ember_koi"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

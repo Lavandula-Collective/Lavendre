@@ -3,8 +3,8 @@
   "sort_order": 388,
   "chapter": "letters_from_afar",
   "translatable": true,
-  "description": "Prepare a §3Paper Box§r for a parcel. Choose something useful or pleasant to send, and leave room for the address and any sealing you want to do.\n\n§8§oA small package can hold a thoughtful choice.§r",
-  "description_completed": "You've prepared a §3Paper Box§r for a future parcel.\n\n§8§oA small package can hold a thoughtful choice.§r",
+  "description": "Prepare a §5Paper Box§r for a parcel. Choose something useful or pleasant to send, and leave room for the address and any sealing you want to do.\n\n§8§oA small package can hold a thoughtful choice.§r",
+  "description_completed": "You've prepared a §5Paper Box§r for a future parcel.\n\n§8§oA small package can hold a thoughtful choice.§r",
   "icon": {
     "item": "envelope:paper_box"
   },
@@ -12,10 +12,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:lfa-a_place_in_the_post",
-      "icon": {
-        "item": "envelope:letter_and_quill"
-      }
+      "quest": "questlog:lfa-a_place_in_the_post"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:paper",
+          "icon": {
+            "item": "minecraft:paper"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "envelope:paper_box",
+          "icon": {
+            "item": "envelope:paper_box"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -49,8 +65,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
   "panel_height": 200

@@ -3,7 +3,7 @@
   "sort_order": 119,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Pumpkin Coffee§r, adding a pumpkin variation to the coffee you've found. It makes a different choice from a plain morning brew.\n\n§8§oA comfortable drink for a cool afternoon.§r",
+  "description": "You've obtained §5Pumpkin Coffee§r, adding a pumpkin variation to the coffee you've found. It makes a different choice from a plain morning brew.\n\n§8§oA comfortable drink for a cool afternoon.§r",
   "icon": {
     "item": "rusticdelight:pumpkin_coffee"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:pumpkin_coffee"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

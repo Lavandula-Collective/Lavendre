@@ -1,9 +1,9 @@
 {
   "title": "Buddha Jumps Over the Wall",
-  "sort_order": 257,
+  "sort_order": 260,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Buddha Jumps Over the Wall§r, a pot dish with a particularly memorable name. This version combines eggs and lettuce with the unusual addition of phantom membrane.\n\n§8§oNot a recipe that's easy to forget.§r",
+  "description": "You've discovered §5Buddha Jumps Over the Wall§r, a pot dish with a particularly memorable name. This version combines eggs and lettuce with the unusual addition of phantom membrane.\n\n§8§oNot a recipe that's easy to forget.§r",
   "icon": {
     "item": "kaleidoscope_cookery:buddha_jumps_over_the_wall"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:buddha_jumps_over_the_wall"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

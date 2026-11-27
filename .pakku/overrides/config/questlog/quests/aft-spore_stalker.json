@@ -3,7 +3,7 @@
   "sort_order": 55,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Spore Stalker§r, a strange fungal creature associated with mushrooms.\n\n§8§oA good catch makes a day by the sea feel well spent.§r",
+  "description": "You've discovered §5Spore Stalker§r, a strange fungal creature associated with mushrooms.\n\n§8§oA good catch makes a day by the sea feel well spent.§r",
   "icon": {
     "item": "tide:spore_stalker"
   },
@@ -81,9 +81,10 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

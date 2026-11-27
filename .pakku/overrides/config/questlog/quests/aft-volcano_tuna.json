@@ -3,7 +3,7 @@
   "sort_order": 111,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Volcano Tuna§r, a long-lived fish from the lava fishing grounds.\n\n§8§oAn unusual fishing spot can make for a memorable trip.§r",
+  "description": "You've obtained §5Volcano Tuna§r, a long-lived fish from the lava fishing grounds.\n\n§8§oAn unusual fishing spot can make for a memorable trip.§r",
   "icon": {
     "item": "tide:volcano_tuna"
   },
@@ -75,9 +75,10 @@
       "item": "tide:volcano_tuna"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Dark Cuisine",
-  "sort_order": 218,
+  "sort_order": 221,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Dark Cuisine§r, a decidedly unusual-looking dish. It's quite a change from the more familiar meals you've found.\n\n§8§oNot every kitchen experiment turns out as expected.§r",
+  "description": "You've discovered §5Dark Cuisine§r, a decidedly unusual-looking dish. It's quite a change from the more familiar meals you've found.\n\n§8§oNot every kitchen experiment turns out as expected.§r",
   "icon": {
     "item": "kaleidoscope_cookery:dark_cuisine"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:dark_cuisine"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

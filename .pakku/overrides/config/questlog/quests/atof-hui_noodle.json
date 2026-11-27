@@ -1,9 +1,9 @@
 {
   "title": "Lamb Hui Noodles",
-  "sort_order": 215,
+  "sort_order": 218,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Lamb Hui Noodles§r, pairing lamb with noodles in a savory dish. It's a substantial meal made from a simple combination.\n\n§8§oA good bowl of noodles is worth a little extra time.§r",
+  "description": "You've discovered §5Lamb Hui Noodles§r, pairing lamb with noodles in a savory dish. It's a substantial meal made from a simple combination.\n\n§8§oA good bowl of noodles is worth a little extra time.§r",
   "icon": {
     "item": "kaleidoscope_cookery:hui_noodle"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:hui_noodle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

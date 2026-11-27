@@ -1,9 +1,9 @@
 {
   "title": "Crystal Lamb Chop",
-  "sort_order": 231,
+  "sort_order": 234,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Crystal Lamb Chop§r, a meat dish prepared with amethyst shards. It's an unusual pairing of a familiar cut and something more often found away from the kitchen.\n\n§8§oNot every ingredient in this kitchen comes from the pantry.§r",
+  "description": "You've obtained a §5Crystal Lamb Chop§r, a meat dish prepared with amethyst shards. It's an unusual pairing of a familiar cut and something more often found away from the kitchen.\n\n§8§oNot every ingredient in this kitchen comes from the pantry.§r",
   "icon": {
     "item": "kaleidoscope_cookery:crystal_lamb_chop"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:crystal_lamb_chop"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

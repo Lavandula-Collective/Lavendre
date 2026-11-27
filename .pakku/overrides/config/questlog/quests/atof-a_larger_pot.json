@@ -3,8 +3,8 @@
   "sort_order": 4,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "Some recipes call for a different vessel. Set up a §3Stockpot§r and have its §3Lid§r ready, then explore the soups and stews made with this cookware.\n\n§8§oThere is room for another pot beside the stove.§r",
-  "description_completed": "You've added a §3Stockpot and Lid§r to the kitchen.\n\n§8§oThere is room for another pot beside the stove.§r",
+  "description": "Some recipes call for a different vessel. Set up a §5Stockpot§r and have its §5Lid§r ready, then explore the soups and stews made with this cookware.\n\n§8§oThere is room for another pot beside the stove.§r",
+  "description_completed": "You've added a §5Stockpot and Lid§r to the kitchen.\n\n§8§oThere is room for another pot beside the stove.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stockpot"
   },
@@ -12,10 +12,42 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:atof-let_them_cook_now",
-      "icon": {
-        "item": "farmersdelight:cooking_pot"
-      }
+      "quest": "questlog:atof-the_first_ingredient"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-a_pot_of_potsibilities"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stockpot",
+          "icon": {
+            "item": "kaleidoscope_cookery:stockpot"
+          }
+        }
+      ]
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:stockpot",
+          "icon": {
+            "item": "kaleidoscope_cookery:stockpot"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -90,8 +122,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
   "panel_height": 240

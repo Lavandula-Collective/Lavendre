@@ -1,9 +1,9 @@
 {
   "title": "Fiery Fondue",
-  "sort_order": 182,
+  "sort_order": 185,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Fiery Fondue§r, a serving taken from the larger fondue pot. It brings the rich mixture into a bowl of its own.\n\n§8§oA small helping is a good way to enjoy something rich.§r",
+  "description": "You've discovered §5Fiery Fondue§r, a serving taken from the larger fondue pot. It brings the rich mixture into a bowl of its own.\n\n§8§oA small helping is a good way to enjoy something rich.§r",
   "icon": {
     "item": "brewinandchewin:fiery_fondue"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:fiery_fondue"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "The Baking Stove",
-  "sort_order": 13,
+  "sort_order": 15,
   "chapter": "main",
   "translatable": true,
-  "description": "This §3Stove§r prepares baking recipes in its own interface. Supply the listed ingredients and fuel, then give the batch time to bake. Bread, pastries, and some savory dishes belong here.\n\nLook at the station named by a recipe when choosing where to cook. A pot above a stove and a batch baking inside one are different preparations.\n\n§8§oThere is time to clear the counter while a batch bakes.§r",
+  "description": "This §5Stove§r prepares baking recipes in its own interface. Supply the listed ingredients and fuel, then give the batch time to bake. Bread, pastries, and some savory dishes belong here.\n\nLook at the station named by a recipe when choosing where to cook. A pot above a stove and a batch baking inside one are different preparations.\n\n§8§oThere is time to clear the counter while a batch bakes.§r",
   "icon": {
     "item": "farm_and_charm:stove"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 280
 }

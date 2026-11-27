@@ -3,8 +3,8 @@
   "sort_order": 3,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "Some bakes begin with a separate component. Bake a §3Sponge Sheet or Cornet Shell§r in the Stove: cake dough and sugar make a sheet, while sweet dough and sugar make shells. They are prepared pieces for later recipes, not complete filled desserts.\n\n§8§oA few prepared pieces make the next recipe easier.§r",
-  "description_completed": "You've prepared a §3Sponge Sheet or Cornet Shell§r for another bake.\n\n§8§oA few prepared pieces make the next recipe easier.§r",
+  "description": "Some bakes begin with a separate component. Bake a §5Sponge Sheet or Cornet Shell§r in the Stove: cake dough and sugar make a sheet, while sweet dough and sugar make shells. They are prepared pieces for later recipes, not complete filled desserts.\n\n§8§oA few prepared pieces make the next recipe easier.§r",
+  "description_completed": "You've prepared a §5Sponge Sheet or Cornet Shell§r for another bake.\n\n§8§oA few prepared pieces make the next recipe easier.§r",
   "icon": {
     "item": "bakery:sponge_sheet"
   },
@@ -68,8 +68,8 @@
       "count": 3
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
   "panel_height": 240

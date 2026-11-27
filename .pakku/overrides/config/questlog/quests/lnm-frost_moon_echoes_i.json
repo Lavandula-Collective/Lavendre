@@ -1,0 +1,55 @@
+{
+  "title": "Frost Moon Echoes: I",
+  "sort_order": 12,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oAfter the harvest had been carried indoors, Canon's pale light lay across the fields. Those who had worked since morning could rest while others kept watch, and the stories remember a night when fewer dangers came out of the dark. They did not praise her with a feast as they praised Aria. Her name was spoken softly beside sleeping children, tired travelers, and the doors people hoped to open again at dawn.§r\n\n§8§oAnother Frost Moon may carry the rest of the watchfire’s story.§r",
+  "icon": {
+    "item": "minecraft:snowball"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-frost_moon",
+      "icon": {
+        "item": "minecraft:snowball"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/frost_moon/echo_i",
+      "name": "Witness Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:snowball"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/frost_moon/echo_i",
+      "name": "Witness Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:snowball"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

@@ -1,6 +1,6 @@
 {
   "title": "Mending by Hand",
-  "sort_order": 8,
+  "sort_order": 10,
   "chapter": "main",
   "translatable": true,
   "include_in_main": false,
@@ -41,6 +41,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 200
 }

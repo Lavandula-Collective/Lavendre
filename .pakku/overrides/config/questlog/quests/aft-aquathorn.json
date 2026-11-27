@@ -3,7 +3,7 @@
   "sort_order": 70,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Aquathorn§r, an unusual ocean creature resembling a smaller guardian.\n\n§8§oA little time by the water can be enough for a pleasant afternoon.§r",
+  "description": "You've obtained §5Aquathorn§r, an unusual ocean creature resembling a smaller guardian.\n\n§8§oA little time by the water can be enough for a pleasant afternoon.§r",
   "icon": {
     "item": "tide:aquathorn"
   },
@@ -81,9 +81,10 @@
       "count": 16
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

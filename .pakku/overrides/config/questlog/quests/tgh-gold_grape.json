@@ -3,7 +3,7 @@
   "sort_order": 34,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Gold Grape§r, a golden variety of grape.\n\n§8§oA little variety makes a field worth tending.§r",
+  "description": "You've discovered §5Gold Grape§r, a golden variety of grape.\n\n§8§oA little variety makes a field worth tending.§r",
   "icon": {
     "item": "kaleidoscope_tavern:gold_grape"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:gold_grape"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 86,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Lapis Lanternfish§r, a small, blue mineral-like fish with a lively swimming pattern.\n\n§8§oA small pool can hold something worth noticing.§r",
+  "description": "You've obtained §5Lapis Lanternfish§r, a small, blue mineral-like fish with a lively swimming pattern.\n\n§8§oA small pool can hold something worth noticing.§r",
   "icon": {
     "item": "tide:lapis_lanternfish"
   },
@@ -75,9 +75,10 @@
       "item": "tide:lapis_lanternfish"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

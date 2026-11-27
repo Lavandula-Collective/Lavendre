@@ -3,7 +3,7 @@
   "sort_order": 227,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Ube Polvorone§r, a small confection flavored with ube. It brings a distinctive ingredient to a familiar crumbly treat.\n\n§8§oSomething sweet for a short afternoon rest.§r",
+  "description": "You've discovered §5Ube Polvorone§r, a small confection flavored with ube. It brings a distinctive ingredient to a familiar crumbly treat.\n\n§8§oSomething sweet for a short afternoon rest.§r",
   "icon": {
     "item": "ubesdelight:polvorone_ube"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:polvorone_ube"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

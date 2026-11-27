@@ -1,9 +1,9 @@
 {
   "title": "Sticky Rice Cake",
-  "sort_order": 63,
+  "sort_order": 66,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Sticky Rice Cake§r, a rice-based treat with a soft, chewy texture. It's a different sort of cake from a light, crumbly sponge.\n\n§8§oThere is comfort in a familiar, chewy bite.§r",
+  "description": "You've obtained §5Sticky Rice Cake§r, a rice-based treat with a soft, chewy texture. It's a different sort of cake from a light, crumbly sponge.\n\n§8§oThere is comfort in a familiar, chewy bite.§r",
   "icon": {
     "item": "kaleidoscope_cookery:sticky_rice_cake"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:sticky_rice_cake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

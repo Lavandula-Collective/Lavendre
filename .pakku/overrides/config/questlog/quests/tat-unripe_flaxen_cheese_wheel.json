@@ -3,7 +3,7 @@
   "sort_order": 124,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained an §3Unripe Flaxen Cheese Wheel§r, a cheese at an early stage of its preparation. The whole wheel has a different place in the pantry from a cut, finished serving.\n\n§8§oSome good things in the kitchen take a little time.§r",
+  "description": "You've obtained an §5Unripe Flaxen Cheese Wheel§r, a cheese at an early stage of its preparation. The whole wheel has a different place in the pantry from a cut, finished serving.\n\n§8§oSome good things in the kitchen take a little time.§r",
   "icon": {
     "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:unripe_flaxen_cheese_wheel"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

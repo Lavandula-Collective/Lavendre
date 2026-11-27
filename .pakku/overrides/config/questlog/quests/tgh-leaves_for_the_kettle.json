@@ -3,7 +3,7 @@
   "sort_order": 11,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Collect a §3Green Tea Leaf§r or one of the herbal leaves. For green, oolong, and black tea preparations, use a §3Bamboo Tray§r or §3Wooden or Copper Silo§r. Fresh green leaves dry into green tea; another pass prepares oolong, and one more prepares black tea.\n\nThe tea branch in The Artisan's Touch follows the drying stages and introduces the brewing vessels. Other herbs have their own uses, so check the drink you would like to make.\n\n§8§oA small harvest is enough for a quiet cup.§r",
+  "description": "Collect a §5Green Tea Leaf§r or one of the herbal leaves. For green, oolong, and black tea preparations, use a §5Bamboo Tray§r or §5Wooden or Copper Silo§r. Fresh green leaves dry into green tea; another pass prepares oolong, and one more prepares black tea.\n\nThe tea branch in The Artisan's Touch follows the drying stages and introduces the brewing vessels. Other herbs have their own uses, so check the drink you would like to make.\n\n§8§oA small harvest is enough for a quiet cup.§r",
   "description_completed": "You've collected leaves for the tea shelf.\n\n§8§oA small harvest is enough for a quiet cup.§r",
   "icon": {
     "item": "herbalbrews:green_tea_leaf"
@@ -77,8 +77,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 320,
   "right_panel_width": 240,
   "panel_height": 240

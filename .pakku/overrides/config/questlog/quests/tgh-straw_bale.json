@@ -3,7 +3,7 @@
   "sort_order": 167,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Straw Bale§r, a compact bundle of useful plant fiber.\n\n§8§oA little variety makes a field worth tending.§r",
+  "description": "You've discovered §5Straw Bale§r, a compact bundle of useful plant fiber.\n\n§8§oA little variety makes a field worth tending.§r",
   "icon": {
     "item": "farmersdelight:straw_bale"
   },
@@ -76,9 +76,10 @@
       "count": 2
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

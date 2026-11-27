@@ -1,9 +1,9 @@
 {
   "title": "The Pressing Tub",
-  "sort_order": 32,
+  "sort_order": 34,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Pressing Tub§r prepares fruit for brewing. Check its recipes for suitable fruit and the containers used to collect the result. Grapes and other fruit can lead to different bases for the Brewing Barrel.\n\nKeep the resulting fruit base for a barrel recipe; the choice of base matters as much as the ingredients added later.\n\n§8§oA basket of fruit can become more than a snack.§r",
+  "description": "The §5Pressing Tub§r prepares fruit for brewing. Check its recipes for suitable fruit and the containers used to collect the result. Grapes and other fruit can lead to different bases for the Brewing Barrel.\n\nKeep the resulting fruit base for a barrel recipe; the choice of base matters as much as the ingredients added later.\n\n§8§oA basket of fruit can become more than a snack.§r",
   "icon": {
     "item": "kaleidoscope_tavern:pressing_tub"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 240
 }

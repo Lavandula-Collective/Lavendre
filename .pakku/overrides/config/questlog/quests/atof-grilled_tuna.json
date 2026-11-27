@@ -1,9 +1,9 @@
 {
   "title": "Grilled Tuna",
-  "sort_order": 30,
+  "sort_order": 33,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Grilled Tuna§r, a substantial fish prepared on the grill. The direct heat gives it a savory finish.\n\n§8§oA warm plate is a good reason to put the fishing rod away.§r",
+  "description": "You've discovered §5Grilled Tuna§r, a substantial fish prepared on the grill. The direct heat gives it a savory finish.\n\n§8§oA warm plate is a good reason to put the fishing rod away.§r",
   "icon": {
     "item": "tide:grilled_tuna"
   },
@@ -75,9 +75,10 @@
       "item": "tide:grilled_tuna"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

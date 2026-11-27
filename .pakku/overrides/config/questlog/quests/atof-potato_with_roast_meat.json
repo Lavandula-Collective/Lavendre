@@ -1,9 +1,9 @@
 {
   "title": "Potato with Roast Meat",
-  "sort_order": 170,
+  "sort_order": 173,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Potato with Roast Meat§r, a straightforward combination of a humble vegetable and savory meat. The two make a substantial, familiar meal.\n\n§8§oA simple plate can be plenty after a long day.§r",
+  "description": "You've discovered §5Potato with Roast Meat§r, a straightforward combination of a humble vegetable and savory meat. The two make a substantial, familiar meal.\n\n§8§oA simple plate can be plenty after a long day.§r",
   "icon": {
     "item": "farm_and_charm:potato_with_roast_meat"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:potato_with_roast_meat"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

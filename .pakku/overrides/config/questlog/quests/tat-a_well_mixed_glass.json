@@ -3,19 +3,28 @@
   "sort_order": 2,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "With a barrel brew of your own, the next step is mixing. Set up a §3Shaker§r to prepare cocktails. Different combinations make different drinks, so start with the recipe for one that interests you.\n\n§8§oA carefully made glass is a welcoming thing to offer.§r",
-  "description_completed": "You've set up a §3Shaker§r. Your first barrel brews can now become part of a mixed drink.\n\n§8§oA carefully made glass is a welcoming thing to offer.§r",
+  "description": "With a barrel brew of your own, the next step is mixing. Set up a §5Shaker§r to prepare cocktails. Different combinations make different drinks, so start with the recipe for one that interests you.\n\n§8§oA carefully made glass is a welcoming thing to offer.§r",
+  "description_completed": "You've set up a §5Shaker§r. Your first barrel brews can now become part of a mixed drink.\n\n§8§oA carefully made glass is a welcoming thing to offer.§r",
   "icon": {
     "item": "kaleidoscope_tavern:shaker"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tat-from_vine_to_bottle"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_tavern:shaker",
+          "icon": {
+            "item": "kaleidoscope_tavern:shaker"
+          }
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -244,8 +253,8 @@
       "count": 2
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
   "panel_height": 210

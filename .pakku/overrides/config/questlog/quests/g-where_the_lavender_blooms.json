@@ -3,7 +3,7 @@
   "sort_order": 1,
   "chapter": "main",
   "translatable": true,
-  "description": "Every journey begins somewhere, though the place you now find yourself in remains unfamiliar. Beyond your first steps lies a vast world filled with distant lands, hidden wonders, and stories yet to be uncovered.\n\n§8§oThere is much to discover, and perhaps, somewhere along the way, you will find where the lavender blooms.",
+  "description": "Every journey begins somewhere, though the place you now find yourself in remains unfamiliar. Beyond these first steps lie quiet gardens, distant lands, and little wonders waiting to be found.\n\nPress §5J§r to open your §5Questbook§r. Quests are optional; explore and craft at your own pace.\n\n§8§oThere is much to discover, and perhaps, somewhere along the way, you will find where the lavender blooms.§r",
   "icon": {
     "item": "herbalbrews:lavender_blossom"
   },
@@ -46,7 +46,7 @@
     },
     {
       "type": "questlog:item",
-      "item": "bakery:bread",
+      "item": "minecraft:bread",
       "count": 16
     },
     {
@@ -56,9 +56,9 @@
       "item": "stagecoach:oak_stagecoach"
     }
   ],
+  "left_panel_width": 300,
+  "right_panel_width": 200,
   "panel_height": 240,
   "details_open_by_default": false,
-  "disable_details_button": false,
-  "left_panel_width": 300,
-  "right_panel_width": 200
+  "disable_details_button": false
 }

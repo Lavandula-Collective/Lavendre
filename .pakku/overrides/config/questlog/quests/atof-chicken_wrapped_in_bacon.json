@@ -1,9 +1,9 @@
 {
   "title": "Chicken Wrapped in Bacon with Noodles",
-  "sort_order": 164,
+  "sort_order": 167,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Chicken Wrapped in Bacon with Noodles§r, with bacon wrapped around chicken and noodles served alongside. The rich meat and plain strands make a substantial plate.\n\n§8§oA little extra preparation makes a familiar supper feel special.§r",
+  "description": "You've discovered §5Chicken Wrapped in Bacon with Noodles§r, with bacon wrapped around chicken and noodles served alongside. The rich meat and plain strands make a substantial plate.\n\n§8§oA little extra preparation makes a familiar supper feel special.§r",
   "icon": {
     "item": "farm_and_charm:chicken_wrapped_in_bacon"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:chicken_wrapped_in_bacon"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

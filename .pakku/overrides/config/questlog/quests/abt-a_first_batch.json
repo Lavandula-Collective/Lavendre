@@ -3,8 +3,8 @@
   "sort_order": 2,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "Bake a batch of §3four Bakers Bread§r in the Stove. The recipe combines suitable dough, sugar, and a water bottle. This is a useful first bake before moving on to smaller pastry components.\n\n§8§oA fresh batch leaves enough to share.§r",
-  "description_completed": "You've gathered a full batch of §3Bakers Bread§r, a simple result of your work with dough and the oven.\n\n§8§oA fresh batch leaves enough to share.§r",
+  "description": "Bake a batch of §5four Bakers Bread§r in the Stove. The recipe combines suitable dough, sugar, and a water bottle. This is a useful first bake before moving on to smaller pastry components.\n\n§8§oA fresh batch leaves enough to share.§r",
+  "description_completed": "You've gathered a full batch of §5Bakers Bread§r, a simple result of your work with dough and the oven.\n\n§8§oA fresh batch leaves enough to share.§r",
   "icon": {
     "item": "bakery:bread"
   },
@@ -56,8 +56,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
   "panel_height": 200

@@ -1,9 +1,9 @@
 {
   "title": "Cooked Calamari Slice",
-  "sort_order": 35,
+  "sort_order": 38,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Cooked Calamari Slice§r, a cooked portion of squid. It adds a different texture to the familiar choice of fish and shellfish.\n\n§8§oSeafood comes in more shapes than fillets.§r",
+  "description": "You've obtained a §5Cooked Calamari Slice§r, a cooked portion of squid. It adds a different texture to the familiar choice of fish and shellfish.\n\n§8§oSeafood comes in more shapes than fillets.§r",
   "icon": {
     "item": "rusticdelight:cooked_calamari_slice"
   },
@@ -75,9 +75,10 @@
       "item": "rusticdelight:cooked_calamari_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 222,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Ube Ensaymada§r, a sweet bun with an ube variation. It gives the familiar soft bake a different flavor and color.\n\n§8§oA small bun makes a pleasant afternoon treat.§r",
+  "description": "You've obtained §5Ube Ensaymada§r, a sweet bun with an ube variation. It gives the familiar soft bake a different flavor and color.\n\n§8§oA small bun makes a pleasant afternoon treat.§r",
   "icon": {
     "item": "ubesdelight:ensaymada_ube"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:ensaymada_ube"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

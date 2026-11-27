@@ -1,9 +1,9 @@
 {
   "title": "Candied Potatoes",
-  "sort_order": 239,
+  "sort_order": 242,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Candied Potatoes§r, giving a familiar root vegetable a sweet coating. It's a different way to enjoy an ingredient more often served with supper.\n\n§8§oEven a plain potato can make a pleasant little treat.§r",
+  "description": "You've discovered §5Candied Potatoes§r, giving a familiar root vegetable a sweet coating. It's a different way to enjoy an ingredient more often served with supper.\n\n§8§oEven a plain potato can make a pleasant little treat.§r",
   "icon": {
     "item": "kaleidoscope_cookery:candied_potato"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:candied_potato"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

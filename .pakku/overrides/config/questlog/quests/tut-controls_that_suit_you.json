@@ -2,7 +2,7 @@
   "title": "Controls That Suit You",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "Open §3Options → Controls → Key Binds§r to find and change a shortcut. Look for the action you want, such as Open Questbook, Open Field Guide, or Open Backpack, and choose a key that is comfortable for you.\n\nSome keys have different uses in a menu and in the world: §3R§r can show a recipe while an inventory is open, for example. If one press opens an unwanted screen or two actions interfere, look for shared bindings and separate the ones you use. The shortcuts in these tutorials describe the supplied controls; your own choices take precedence.\n\n§8§oA few comfortable controls make everyday things easier.§r",
+  "description": "Open §5Options → Controls → Key Binds§r to find and change a shortcut. Look for the action you want, such as Open Questbook, Open Field Guide, or Open Backpack, and choose a key that is comfortable for you.\n\nSome keys have different uses in a menu and in the world: §5R§r can show a recipe while an inventory is open, for example. If one press opens an unwanted screen or two actions interfere, look for shared bindings and separate the ones you use. The shortcuts in these tutorials describe the supplied controls; your own choices take precedence.\n\n§8§oA few comfortable controls make everyday things easier.§r",
   "icon": {
     "item": "minecraft:comparator"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "left_panel_width": 320,
-  "right_panel_width": 240,
+  "right_panel_width": 170,
   "panel_height": 270,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "sort_order": 15
+  "sort_order": 17,
+  "requirements": [],
+  "disable_details_button": true
 }

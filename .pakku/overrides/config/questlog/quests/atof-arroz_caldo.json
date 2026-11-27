@@ -1,9 +1,9 @@
 {
   "title": "Arroz Caldo",
-  "sort_order": 109,
+  "sort_order": 112,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Arroz Caldo§r, a soft chicken-and-grain dish flavored with ginger and garlic. Its gentle texture makes it especially comforting to eat by the spoonful.\n\n§8§oA warm bowl and a quiet seat are a pleasant combination.§r",
+  "description": "You've obtained §5Arroz Caldo§r, a soft chicken-and-grain dish flavored with ginger and garlic. Its gentle texture makes it especially comforting to eat by the spoonful.\n\n§8§oA warm bowl and a quiet seat are a pleasant combination.§r",
   "icon": {
     "item": "ubesdelight:arroz_caldo"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:arroz_caldo"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

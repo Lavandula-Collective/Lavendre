@@ -3,7 +3,7 @@
   "sort_order": 131,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Flaxen Cheese Wedge§r, a portion cut from the larger wheel. It makes a simple bite on its own or an easy addition to lunch.\n\n§8§oA small wedge is enough for a pleasant snack.§r",
+  "description": "You've obtained a §5Flaxen Cheese Wedge§r, a portion cut from the larger wheel. It makes a simple bite on its own or an easy addition to lunch.\n\n§8§oA small wedge is enough for a pleasant snack.§r",
   "icon": {
     "item": "brewinandchewin:flaxen_cheese_wedge"
   },
@@ -75,9 +75,10 @@
       "item": "brewinandchewin:flaxen_cheese_wedge"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

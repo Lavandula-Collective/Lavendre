@@ -1,9 +1,9 @@
 {
   "title": "Herbal Infusions",
-  "sort_order": 37,
+  "sort_order": 39,
   "chapter": "main",
   "translatable": true,
-  "description": "This §3Cauldron§r is a station for herbal preparations. Its recipes use §3Herbal Infusion§r as a catalyst alongside the other ingredients. Check the recipe before choosing what to add, then let the mixture process.\n\nThe Tea Kettle is useful for everyday cups; the Cauldron opens another set of herbal recipes to explore.\n\n§8§oA shelf of herbs has more than one use in the kitchen.§r",
+  "description": "This §5Cauldron§r is a station for herbal preparations. Its recipes use §5Herbal Infusion§r as a catalyst alongside the other ingredients. Check the recipe before choosing what to add, then let the mixture process.\n\nThe Tea Kettle is useful for everyday cups; the Cauldron opens another set of herbal recipes to explore.\n\n§8§oA shelf of herbs has more than one use in the kitchen.§r",
   "icon": {
     "item": "herbalbrews:cauldron"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 270
 }

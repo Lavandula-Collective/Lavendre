@@ -3,7 +3,7 @@
   "sort_order": 24,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Devils Hole Pupfish§r, a tiny, iridescent fish from unusually isolated underground waters. A particularly rare find for your fishing collection.\n\n§8§oA small fish can be the highlight of a long fishing trip.§r",
+  "description": "You've obtained §5Devils Hole Pupfish§r, a tiny, iridescent fish from unusually isolated underground waters. A particularly rare find for your fishing collection.\n\n§8§oA small fish can be the highlight of a long fishing trip.§r",
   "icon": {
     "item": "tide:devils_hole_pupfish"
   },
@@ -86,6 +86,7 @@
   "left_panel_width": 300,
   "panel_height": 200,
   "details_open_by_default": false,
-  "disable_details_button": false,
-  "right_panel_width": 250
+  "disable_details_button": true,
+  "right_panel_width": 250,
+  "hide_when_completed": true
 }

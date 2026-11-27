@@ -3,7 +3,7 @@
   "sort_order": 27,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Slice of Sweetberry Cake§r, a small portion of cake made with sweet berries. It's an easy way to enjoy the larger bake without setting out the whole cake.\n\n§8§oThere's always room at the table for a little dessert.§r",
+  "description": "You've obtained a §5Slice of Sweetberry Cake§r, a small portion of cake made with sweet berries. It's an easy way to enjoy the larger bake without setting out the whole cake.\n\n§8§oThere's always room at the table for a little dessert.§r",
   "icon": {
     "item": "bakery:sweetberry_cake_slice"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:sweetberry_cake_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

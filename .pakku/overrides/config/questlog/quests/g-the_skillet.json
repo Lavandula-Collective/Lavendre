@@ -1,9 +1,9 @@
 {
   "title": "The Skillet",
-  "sort_order": 15,
+  "sort_order": 17,
   "chapter": "main",
   "translatable": true,
-  "description": "Cooking with a §3Skillet§r is hands-on, with a §3Recipe Book§r available to help you choose what to prepare. Use the recipe as a guide while you tend the food over heat.\n\nThe Wok is also worked by hand, but has no built-in recipe book. Choose whichever pan suits the dish you have in mind.\n\n§8§oA small pan is often enough for a good supper.§r",
+  "description": "Cooking with a §5Skillet§r is hands-on, with a §5Recipe Book§r available to help you choose what to prepare. Use the recipe as a guide while you tend the food over heat.\n\nThe Wok is also worked by hand, but has no built-in recipe book. Choose whichever pan suits the dish you have in mind.\n\n§8§oA small pan is often enough for a good supper.§r",
   "icon": {
     "item": "farmersdelight:skillet"
   },
@@ -15,18 +15,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "farmersdelight:skillet",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "farmersdelight:skillet"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "farmersdelight:skillet",
-          "icon": {
-            "item": "farmersdelight:skillet"
-          }
+          },
+          "block": "farmersdelight:skillet"
         }
       ],
       "icon": {
@@ -39,18 +32,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "farmersdelight:skillet",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "farmersdelight:skillet"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "farmersdelight:skillet",
-          "icon": {
-            "item": "farmersdelight:skillet"
-          }
+          },
+          "block": "farmersdelight:skillet"
         }
       ],
       "icon": {
@@ -69,6 +55,6 @@
   "left_panel_width": 300,
   "panel_height": 210,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 210
 }

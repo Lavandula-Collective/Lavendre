@@ -1,9 +1,9 @@
 {
   "title": "Heat for the Kitchen",
-  "sort_order": 12,
+  "sort_order": 14,
   "chapter": "main",
   "translatable": true,
-  "description": "A lit §3Stove§r provides heat for cookware placed above it. Set a suitable pot or pan on top, then follow the recipe for that piece of cookware. Keep §3Flint and Steel§r nearby for lighting the stove.\n\nSeveral stations share the name Stove. When planning a meal, check which station its recipe uses; the baking stove also prepares recipes inside its own interface.\n\n§8§oA warm cooking corner leaves room for all sorts of meals.§r",
+  "description": "A lit §5Stove§r provides heat for cookware placed above it. Set a suitable pot or pan on top, then follow the recipe for that piece of cookware. Keep §5Flint and Steel§r nearby for lighting the stove.\n\nSeveral stations share the name Stove. When planning a meal, check which station its recipe uses; the baking stove also prepares recipes inside its own interface.\n\n§8§oA warm cooking corner leaves room for all sorts of meals.§r",
   "icon": {
     "item": "farmersdelight:stove"
   },
@@ -15,18 +15,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "farmersdelight:stove",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "farmersdelight:stove"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "farmersdelight:stove",
-          "icon": {
-            "item": "farmersdelight:stove"
-          }
+          },
+          "block": "farmersdelight:stove"
         },
         {
           "type": "questlog:block_interact",
@@ -46,18 +39,11 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "farmersdelight:stove",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "farmersdelight:stove"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "farmersdelight:stove",
-          "icon": {
-            "item": "farmersdelight:stove"
-          }
+          },
+          "block": "farmersdelight:stove"
         },
         {
           "type": "questlog:block_interact",
@@ -83,6 +69,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 300
 }

@@ -1,0 +1,51 @@
+{
+  "title": "Food Variety",
+  "sort_order": 2,
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "A favorite meal can keep you going, but eating nothing else makes it less nourishing. Each time you repeat the §5same food§r within your recent food history, it restores less hunger:\n\n§51st serving§r — 100% Nourishment\n§52nd§r — 85%\n§53rd§r — 65%\n§54th§r — 45%\n§55th and later§r — 25%\n\nThe system remembers your §55 most recent meals§r. Eating different foods gradually moves older meals out of that history, allowing your favorites to regain their usual hunger recovery. You do not have to give them up; let other dishes take a turn.\n\nFood always restores at least §51 hunger point§r (0.5 drumstick). A repeated dish still satisfies a matching craving, even when it restores less hunger.\n\n§8§oA little variety makes the next meal worth looking forward to.§r",
+  "icon": {
+    "item": "minecraft:apple"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "toast_on_unlock": false,
+  "toast_on_complete": false,
+  "show_popup_on_unlock": true,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:g-food_variety",
+      "name": "Read about food variety",
+      "icon": {
+        "item": "minecraft:apple"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "solclassic:food_history_book",
+      "auto_claim": true
+    }
+  ],
+  "left_panel_width": 400,
+  "panel_height": 250,
+  "disable_details_button": true,
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "minecraft:husbandry/root",
+      "name": "Eat something",
+      "icon": {
+        "item": "minecraft:apple"
+      }
+    }
+  ],
+  "right_panel_width": 170
+}

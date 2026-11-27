@@ -3,7 +3,7 @@
   "sort_order": 111,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained a §3Dong Ding Oolong Tea Bag§r, keeping a serving of oolong together in one packet. The tea has a tidy place among the kitchen's brewing supplies.\n\n§8§oA few tea bags fit comfortably on a small pantry shelf.§r",
+  "description": "You've obtained a §5Dong Ding Oolong Tea Bag§r, keeping a serving of oolong together in one packet. The tea has a tidy place among the kitchen's brewing supplies.\n\n§8§oA few tea bags fit comfortably on a small pantry shelf.§r",
   "icon": {
     "item": "kaleidoscope_cookery:oolong_tea_bag"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:oolong_tea_bag"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

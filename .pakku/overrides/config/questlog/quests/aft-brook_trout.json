@@ -3,7 +3,7 @@
   "sort_order": 36,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Brook Trout§r, a smaller trout associated with shaded streams.\n\n§8§oThere is time for a short rest before the next cast.§r",
+  "description": "You've obtained §5Brook Trout§r, a smaller trout associated with shaded streams.\n\n§8§oThere is time for a short rest before the next cast.§r",
   "icon": {
     "item": "tide:brook_trout"
   },
@@ -75,9 +75,10 @@
       "item": "tide:brook_trout"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,8 +3,8 @@
   "sort_order": 19,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Set up a §3Kiln§r to color suitable clay pottery with dye. Terracotta decorations use a separate Crafting Table recipe for their colored and glazed variants; check the piece you want to finish.\n\n§8§oA touch of color makes a familiar shape feel different.§r",
-  "description_completed": "Your §3Kiln§r is ready for coloring suitable clay pottery.\n\n§8§oA touch of color makes a familiar shape feel different.§r",
+  "description": "Set up a §5Kiln§r to color suitable clay pottery with dye. Terracotta decorations use a separate Crafting Table recipe for their colored and glazed variants; check the piece you want to finish.\n\n§8§oA touch of color makes a familiar shape feel different.§r",
+  "description_completed": "Your §5Kiln§r is ready for coloring suitable clay pottery.\n\n§8§oA touch of color makes a familiar shape feel different.§r",
   "icon": {
     "item": "lilis_pottery:kiln"
   },
@@ -61,8 +61,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
   "panel_height": 210

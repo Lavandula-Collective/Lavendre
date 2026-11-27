@@ -1,9 +1,9 @@
 {
   "title": "The Mincer",
-  "sort_order": 22,
+  "sort_order": 24,
   "chapter": "main",
   "translatable": true,
-  "description": "The §3Mincer§r processes individual ingredients into useful kitchen supplies. Its recipes include meat preparations and other ingredients, so check what it accepts before loading it.\n\nThe output can be used in recipes elsewhere in the kitchen. Some ingredients can also be prepared on a Cutting Board; use the method that suits your workspace.\n\n§8§oPrepared ingredients make the next meal a little simpler.§r",
+  "description": "The §5Mincer§r processes individual ingredients into useful kitchen supplies. Its recipes include meat preparations and other ingredients, so check what it accepts before loading it.\n\nThe output can be used in recipes elsewhere in the kitchen. Some ingredients can also be prepared on a Cutting Board; use the method that suits your workspace.\n\n§8§oPrepared ingredients make the next meal a little simpler.§r",
   "icon": {
     "item": "farm_and_charm:mincer"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 210
 }

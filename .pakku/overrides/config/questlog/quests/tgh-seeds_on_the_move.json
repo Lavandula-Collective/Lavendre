@@ -3,8 +3,8 @@
   "sort_order": 16,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "Prepare a §3Seed Drill§r in whichever wood suits your farm. Its storage holds nine stacks of suitable seeds. Load the seeds you want to sow, then pull the cart across prepared farmland. With the cart nearby, §3R§r attaches or detaches it; open its seed storage to change what it carries.\n\n§8§oA prepared row leaves room for the next planting.§r",
-  "description_completed": "You've prepared a §3Seed Drill§r for planting the rows. Any wood variant counts.\n\n§8§oA prepared row leaves room for the next planting.§r",
+  "description": "Prepare a §5Seed Drill§r in whichever wood suits your farm. Its storage holds nine stacks of suitable seeds. Load the seeds you want to sow, then pull the cart across prepared farmland. With the cart nearby, §5R§r attaches or detaches it; open its seed storage to change what it carries.\n\n§8§oA prepared row leaves room for the next planting.§r",
+  "description_completed": "You've prepared a §5Seed Drill§r for planting the rows. Any wood variant counts.\n\n§8§oA prepared row leaves room for the next planting.§r",
   "icon": {
     "item": "niftycarts:oak_seed_drill"
   },
@@ -12,10 +12,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:tgh-beyond_the_wheat_field",
-      "icon": {
-        "item": "farmersdelight:tomato_seeds"
-      }
+      "quest": "questlog:tgh-beyond_the_wheat_field"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:iron_ingot",
+          "icon": {
+            "item": "minecraft:iron_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "niftycarts:oak_seed_drill",
+          "icon": {
+            "item": "niftycarts:oak_seed_drill"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
@@ -189,8 +205,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 320,
   "right_panel_width": 240,
   "panel_height": 200

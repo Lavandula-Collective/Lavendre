@@ -1,9 +1,9 @@
 {
   "title": "Frost Style Sashimi",
-  "sort_order": 238,
+  "sort_order": 241,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Frost Style Sashimi§r, a chilled variation of a sliced dish. Snow is part of this preparation, making it different from the other sashimi you've found.\n\n§8§oSomething cool makes a change from the kitchen's hot meals.§r",
+  "description": "You've obtained §5Frost Style Sashimi§r, a chilled variation of a sliced dish. Snow is part of this preparation, making it different from the other sashimi you've found.\n\n§8§oSomething cool makes a change from the kitchen's hot meals.§r",
   "icon": {
     "item": "kaleidoscope_cookery:cold_style_sashimi"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:cold_style_sashimi"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

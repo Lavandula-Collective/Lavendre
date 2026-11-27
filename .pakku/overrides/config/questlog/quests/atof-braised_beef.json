@@ -1,9 +1,9 @@
 {
   "title": "Braised Beef",
-  "sort_order": 189,
+  "sort_order": 192,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Braised Beef§r, beef prepared with a slow, gentle style of cooking. It's a hearty dish with a familiar home-cooked feel.\n\n§8§oSome meals are worth a little patience.§r",
+  "description": "You've discovered §5Braised Beef§r, beef prepared with a slow, gentle style of cooking. It's a hearty dish with a familiar home-cooked feel.\n\n§8§oSome meals are worth a little patience.§r",
   "icon": {
     "item": "kaleidoscope_cookery:braised_beef"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:braised_beef"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

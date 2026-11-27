@@ -3,19 +3,25 @@
   "sort_order": 4,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Fresh fruit has uses beyond the dessert plate. Prepare §3Melon Juice, Watermelon Juice, or Apple Cider§r. Melon juice can be mixed with sugar in a bottle; cider is cooked, and the tavern's juice uses its own preparation.\n\n§8§oA drink and a little shade make a pleasant afternoon.§r",
-  "description_completed": "You've prepared a §3Fruit Drink§r. The harvest has provided something for the glass as well as the plate.\n\n§8§oA drink and a little shade make a pleasant afternoon.§r",
+  "description": "Fresh fruit has uses beyond the dessert plate. Prepare §5Melon Juice, Watermelon Juice, or Apple Cider§r. Melon juice can be mixed with sugar in a bottle; cider is cooked, and the tavern's juice uses its own preparation.\n\n§8§oA drink and a little shade make a pleasant afternoon.§r",
+  "description_completed": "You've prepared a §5Fruit Drink§r. The harvest has provided something for the glass as well as the plate.\n\n§8§oA drink and a little shade make a pleasant afternoon.§r",
   "icon": {
     "item": "farmersdelight:melon_juice"
   },
   "completed_sound": "minecraft:item.goat_horn.sound.6",
   "requirements": [
     {
-      "type": "questlog:quest_complete",
-      "quest": "questlog:atof-the_first_ingredient",
-      "icon": {
-        "item": "minecraft:egg"
-      }
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:atof-the_cooks_essentials"
+        },
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:tgh-beyond_the_wheat_field"
+        }
+      ]
     },
     {
       "type": "questlog:or",
@@ -125,8 +131,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
   "panel_height": 240

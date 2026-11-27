@@ -3,7 +3,7 @@
   "sort_order": 94,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Green Tea§r, a familiar leaf tea with a lighter character than black tea. It makes a simple drink without needing much added sweetness.\n\n§8§oA quiet cup fits comfortably into an ordinary afternoon.§r",
+  "description": "You've discovered §5Green Tea§r, a familiar leaf tea with a lighter character than black tea. It makes a simple drink without needing much added sweetness.\n\n§8§oA quiet cup fits comfortably into an ordinary afternoon.§r",
   "icon": {
     "item": "herbalbrews:green_tea"
   },
@@ -75,9 +75,10 @@
       "item": "herbalbrews:green_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 91,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Gilded Minnow§r, a small fish distinguished by golden scales.\n\n§8§oA little patience goes a long way beside an underground pool.§r",
+  "description": "You've discovered §5Gilded Minnow§r, a small fish distinguished by golden scales.\n\n§8§oA little patience goes a long way beside an underground pool.§r",
   "icon": {
     "item": "tide:gilded_minnow"
   },
@@ -81,9 +81,10 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

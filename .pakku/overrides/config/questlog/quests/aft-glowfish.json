@@ -3,7 +3,7 @@
   "sort_order": 82,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Glowfish§r, a luminous fish found beneath the surface.\n\n§8§oA small pool can hold something worth noticing.§r",
+  "description": "You've obtained §5Glowfish§r, a luminous fish found beneath the surface.\n\n§8§oA small pool can hold something worth noticing.§r",
   "icon": {
     "item": "tide:glowfish"
   },
@@ -75,9 +75,10 @@
       "item": "tide:glowfish"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 190,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

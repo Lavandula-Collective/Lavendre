@@ -1711,6 +1711,10 @@
       "icon": {
         "item": "handcrafted:acacia_chair"
       }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:g-where_the_lavender_blooms"
     }
   ],
   "objectives": [

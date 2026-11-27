@@ -3,8 +3,8 @@
   "sort_order": 7,
   "chapter": "moments_worth_keeping",
   "translatable": true,
-  "description": "Prepare a §3Photo Album§r for your prints. Add the photographs you want to keep together and arrange the collection as you please. This milestone asks for the album itself.\n\n§8§oSome photographs are best kept together.§r",
-  "description_completed": "You've prepared a §3Photo Album§r with room for your collection.\n\n§8§oSome photographs are best kept together.§r",
+  "description": "Prepare a §5Photo Album§r for your prints. Add the photographs you want to keep together and arrange the collection as you please. This milestone asks for the album itself.\n\n§8§oSome photographs are best kept together.§r",
+  "description_completed": "You've prepared a §5Photo Album§r with room for your collection.\n\n§8§oSome photographs are best kept together.§r",
   "icon": {
     "item": "exposure:album"
   },
@@ -54,8 +54,8 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
   "panel_height": 200

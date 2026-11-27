@@ -1,9 +1,9 @@
 {
   "title": "Third Person Shoulder",
-  "sort_order": 13,
+  "sort_order": 15,
   "chapter": "tutorials",
   "translatable": true,
-  "description": "See the world from a new angle. Press §3F5§r three times to enter the third-person camera mode, giving you a more flexible view of your character and surroundings.\n\nPress §3Tab§r to cycle between §3right§r, §3left§r, and §3overhead§r perspectives. Use the §3Arrow Keys§r to adjust the camera's height and panning to find the view that suits you best.",
+  "description": "See the world from a new angle. Press §5F5§r three times to enter the third-person camera mode, giving you a more flexible view of your character and surroundings.\n\nPress §5Tab§r to cycle between §5right§r, §5left§r, and §5overhead§r perspectives. Use the §5Arrow Keys§r to adjust the camera's height and panning to find the view that suits you best.",
   "icon": {
     "item": "exposure:camera"
   },
@@ -29,7 +29,7 @@
   ],
   "left_panel_width": 300,
   "panel_height": 200,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "right_panel_width": 270
+  "right_panel_width": 170,
+  "requirements": [],
+  "disable_details_button": true
 }

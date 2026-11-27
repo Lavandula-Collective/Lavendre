@@ -3,7 +3,7 @@
   "sort_order": 18,
   "chapter": "beyond_the_garden_gate",
   "translatable": true,
-  "description": "You've obtained a §3Galleon§r. A large vessel gives an ambitious shipbuilding project a fitting result. Any wood variant counts toward this discovery.\n\n§8§oThere is time to plan the first voyage.§r",
+  "description": "You've obtained a §5Galleon§r. A large vessel gives an ambitious shipbuilding project a fitting result. Any wood variant counts toward this discovery.\n\n§8§oThere is time to plan the first voyage.§r",
   "icon": {
     "item": "smallships:oak_galleon"
   },
@@ -351,9 +351,10 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 240
+  "panel_height": 240,
+  "hide_when_completed": true
 }

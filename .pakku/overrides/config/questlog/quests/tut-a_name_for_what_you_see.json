@@ -2,7 +2,7 @@
   "title": "A Name for What You See",
   "chapter": "tutorials",
   "translatable": true,
-  "description": "The §3Information Overlay§r gives you a quick reference for the block or creature you are looking at. Undiscovered plants, animals, and other subjects can appear as §3???§r until you have studied them.\n\nAt close range, keep looking at an unfamiliar subject for a few seconds to discover it. If it is farther away, look at it through a §3Spyglass§r and hold your gaze to study it from a distance. Your §3Field Guide§r keeps the discoveries you have made.\n\nPress §3Numpad 1§r to show or hide the overlay. The number key on the keypad is a separate binding from the §31§r used for your hotbar. You can assign a different key in Minecraft's Key Binds if your keyboard has no number pad.\n\n§8§oSometimes a name is enough to help you notice something again.§r",
+  "description": "The §5Information Overlay§r gives you a quick reference for the block or creature you are looking at. Undiscovered plants, animals, and other subjects can appear as §5???§r until you have studied them.\n\nAt close range, keep looking at an unfamiliar subject for a few seconds to discover it. If it is farther away, look at it through a §5Spyglass§r and hold your gaze to study it from a distance. Your §5Field Guide§r keeps the discoveries you have made.\n\nPress §5Numpad 1§r to show or hide the overlay. The number key on the keypad is a separate binding from the §51§r used for your hotbar. You can assign a different key in Minecraft's Key Binds if your keyboard has no number pad.\n\n§8§oSometimes a name is enough to help you notice something again.§r",
   "icon": {
     "item": "minecraft:oak_sapling"
   },
@@ -29,9 +29,9 @@
     }
   ],
   "left_panel_width": 320,
-  "right_panel_width": 240,
+  "right_panel_width": 170,
   "panel_height": 320,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "sort_order": 7
+  "sort_order": 9,
+  "requirements": [],
+  "disable_details_button": true
 }

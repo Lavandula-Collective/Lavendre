@@ -1,9 +1,9 @@
 {
   "title": "Cooked Cod",
-  "sort_order": 27,
+  "sort_order": 30,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Cod§r, a mild fish cooked with little fuss. Its gentle flavor suits a simple meal.\n\n§8§oFreshly cooked fish needs very little ceremony.§r",
+  "description": "You've discovered §5Cooked Cod§r, a mild fish cooked with little fuss. Its gentle flavor suits a simple meal.\n\n§8§oFreshly cooked fish needs very little ceremony.§r",
   "icon": {
     "item": "minecraft:cooked_cod"
   },
@@ -75,9 +75,10 @@
       "item": "minecraft:cooked_cod"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

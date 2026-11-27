@@ -1,9 +1,9 @@
 {
   "title": "Iridescent Gaze",
-  "sort_order": 10,
+  "sort_order": 31,
   "chapter": "lullaby_of_the_new_moon",
   "translatable": true,
-  "description": "You've received §3Iridescent Gaze§r, the blessing of the §3Iridescent Monolith§r. Its sharpening of the senses recalls the hunters who sought Sonnet's light before entering the dark.\n\n§8§oHunters once gathered beneath the Iridescent Monolith before leaving the paths their people knew. The blessing was remembered for a steady aim and senses sharp enough to follow prey through a moonless wood. Some named Sonnet as the light that guided them. When the hunters returned, what they carried was shared with households waiting beside the fire. Their account belongs to the same years in which Aria's fields sustained the settlements, each blessing helping keep a different part of life supplied.§r\n\n§8§oOne hunting tale follows Sonnet's light to a traveler who had mistaken the sound of moving branches for the animal he pursued. The blessing let him hear again: water below the roots, a footfall beyond the trees, the breathing of another person lost nearby. He returned with that stranger before returning for the hunt. Those who repeated the story remembered the accuracy of his senses, but also the choice they had allowed him to make when the dark was no longer confusing.§r\n\n§8§o“Before you loose the arrow, listen once more. There is more than hunger moving between these trees. I have lent you a little of my sight, but what you choose to notice will belong to you. Bring that choice home as carefully as anything you carry from the hunt.”\n— Attributed to Sonnet§r",
+  "description": "You've received §5Iridescent Gaze§r, the blessing of the §5Iridescent Monolith§r. Its sharpening of the senses recalls the hunters who sought Sonnet's light before entering the dark.\n\n§8§oHunters once gathered beneath the Iridescent Monolith before leaving the paths their people knew. The blessing was remembered for a steady aim and senses sharp enough to follow prey through a moonless wood. Some named Sonnet as the light that guided them. When the hunters returned, what they carried was shared with households waiting beside the fire. Their account belongs to the same years in which Aria's fields sustained the settlements, each blessing helping keep a different part of life supplied.§r\n\n§8§oOne hunting tale follows Sonnet's light to a traveler who had mistaken the sound of moving branches for the animal he pursued. The blessing let him hear again: water below the roots, a footfall beyond the trees, the breathing of another person lost nearby. He returned with that stranger before returning for the hunt. Those who repeated the story remembered the accuracy of his senses, but also the choice they had allowed him to make when the dark was no longer confusing.§r\n\n§8§o“Before you loose the arrow, listen once more. There is more than hunger moving between these trees. I have lent you a little of my sight, but what you choose to notice will belong to you. Bring that choice home as carefully as anything you carry from the hunt.”\n— Attributed to Sonnet§r",
   "icon": {
     "item": "minecraft:bow"
   },
@@ -44,5 +44,6 @@
   "panel_height": 360,
   "details_open_by_default": false,
   "disable_details_button": false,
-  "right_panel_width": 190
+  "right_panel_width": 190,
+  "hide_when_completed": false
 }

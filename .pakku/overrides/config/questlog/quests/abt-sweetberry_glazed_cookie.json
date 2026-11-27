@@ -3,7 +3,7 @@
   "sort_order": 58,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered a §3Sweetberry Glazed Cookie§r, with sweet berries giving the glaze its flavor. A simple finish makes this small bake a little different.\n\n§8§oAn easy treat to set out while the kettle boils.§r",
+  "description": "You've discovered a §5Sweetberry Glazed Cookie§r, with sweet berries giving the glaze its flavor. A simple finish makes this small bake a little different.\n\n§8§oAn easy treat to set out while the kettle boils.§r",
   "icon": {
     "item": "bakery:sweetberry_glazed_cookie"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:sweetberry_glazed_cookie"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

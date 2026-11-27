@@ -1,9 +1,9 @@
 {
   "title": "Cooked Venison",
-  "sort_order": 40,
+  "sort_order": 43,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Venison§r, deer meat prepared as a cooked game dish. Its straightforward presentation suits a rustic meal.\n\n§8§oA quiet evening suits a hearty supper.§r",
+  "description": "You've discovered §5Cooked Venison§r, deer meat prepared as a cooked game dish. Its straightforward presentation suits a rustic meal.\n\n§8§oA quiet evening suits a hearty supper.§r",
   "icon": {
     "item": "naturalist:cooked_venison"
   },
@@ -75,9 +75,10 @@
       "item": "naturalist:cooked_venison"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

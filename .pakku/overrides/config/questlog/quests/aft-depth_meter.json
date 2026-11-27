@@ -3,7 +3,7 @@
   "sort_order": 19,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "The surface reveals very little about what lies beneath. Craft a §3Depth Meter§r to measure the depths below and learn more about the waters you explore.\n\n§8§oThere is always more beneath the surface than meets the eye.§r",
+  "description": "The surface reveals very little about what lies beneath. Craft a §5Depth Meter§r to measure the depths below and learn more about the waters you explore.\n\n§8§oThere is always more beneath the surface than meets the eye.§r",
   "icon": {
     "item": "tide:depth_meter"
   },
@@ -11,10 +11,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-the_anglers_workbench",
-      "icon": {
-        "item": "tide:angling_table"
-      }
+      "quest": "questlog:aft-a_little_tackle"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:redstone",
+          "icon": {
+            "item": "minecraft:redstone"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:depth_meter",
+          "icon": {
+            "item": "tide:depth_meter"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

@@ -1,9 +1,9 @@
 {
   "title": "Chicken Inasal Plate",
-  "sort_order": 100,
+  "sort_order": 103,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained a §3Chicken Inasal Plate§r, serving aromatic chicken alongside rice. The plain grain makes a good accompaniment to the lemongrass-flavored chicken.\n\n§8§oA full plate gives everyone a reason to settle in.§r",
+  "description": "You've obtained a §5Chicken Inasal Plate§r, serving aromatic chicken alongside rice. The plain grain makes a good accompaniment to the lemongrass-flavored chicken.\n\n§8§oA full plate gives everyone a reason to settle in.§r",
   "icon": {
     "item": "ubesdelight:chicken_inasal_rice"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:chicken_inasal_rice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

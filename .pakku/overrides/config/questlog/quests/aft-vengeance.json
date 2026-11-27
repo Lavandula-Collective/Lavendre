@@ -3,7 +3,7 @@
   "sort_order": 103,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Vengeance§r, an unusual, territorial creature with a ghostly appearance.\n\n§8§oAn unusual place for a quiet fishing trip.§r",
+  "description": "You've discovered §5Vengeance§r, an unusual, territorial creature with a ghostly appearance.\n\n§8§oAn unusual place for a quiet fishing trip.§r",
   "icon": {
     "item": "tide:vengeance"
   },
@@ -81,9 +81,10 @@
       "count": 8
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

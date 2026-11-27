@@ -1,9 +1,9 @@
 {
   "title": "Keeping the Right Temperature",
-  "sort_order": 31,
+  "sort_order": 33,
   "chapter": "main",
   "translatable": true,
-  "description": "Fermentation recipes can call for different temperatures. A §3Heating Cask§r and an §3Ice Crate§r help adjust conditions around a Keg. Check the recipe's temperature range and the Keg's current reading when setting up a batch.\n\nA warmer batch is not always a better batch; give each recipe the conditions it asks for.\n\n§8§oA little attention at the start saves a batch later.§r",
+  "description": "Fermentation recipes can call for different temperatures. A §5Heating Cask§r and an §5Ice Crate§r help adjust conditions around a Keg. Check the recipe's temperature range and the Keg's current reading when setting up a batch.\n\nA warmer batch is not always a better batch; give each recipe the conditions it asks for.\n\n§8§oA little attention at the start saves a batch later.§r",
   "icon": {
     "item": "brewinandchewin:heating_cask"
   },
@@ -15,32 +15,18 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "brewinandchewin:heating_cask",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "brewinandchewin:heating_cask"
-          }
+          },
+          "block": "brewinandchewin:heating_cask"
         },
         {
-          "type": "questlog:block_place",
-          "block": "brewinandchewin:heating_cask",
-          "icon": {
-            "item": "brewinandchewin:heating_cask"
-          }
-        },
-        {
-          "type": "questlog:item_craft",
-          "item": "brewinandchewin:ice_crate",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "brewinandchewin:ice_crate"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "brewinandchewin:ice_crate",
-          "icon": {
-            "item": "brewinandchewin:ice_crate"
-          }
+          },
+          "block": "brewinandchewin:ice_crate"
         }
       ],
       "icon": {
@@ -53,32 +39,18 @@
       "type": "questlog:or",
       "objectives": [
         {
-          "type": "questlog:item_craft",
-          "item": "brewinandchewin:heating_cask",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "brewinandchewin:heating_cask"
-          }
+          },
+          "block": "brewinandchewin:heating_cask"
         },
         {
-          "type": "questlog:block_place",
-          "block": "brewinandchewin:heating_cask",
-          "icon": {
-            "item": "brewinandchewin:heating_cask"
-          }
-        },
-        {
-          "type": "questlog:item_craft",
-          "item": "brewinandchewin:ice_crate",
+          "type": "questlog:block_interact",
           "icon": {
             "item": "brewinandchewin:ice_crate"
-          }
-        },
-        {
-          "type": "questlog:block_place",
-          "block": "brewinandchewin:ice_crate",
-          "icon": {
-            "item": "brewinandchewin:ice_crate"
-          }
+          },
+          "block": "brewinandchewin:ice_crate"
         }
       ],
       "icon": {
@@ -97,6 +69,6 @@
   "left_panel_width": 300,
   "panel_height": 230,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 250
 }

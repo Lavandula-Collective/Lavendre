@@ -1,9 +1,9 @@
 {
   "title": "Unbreaking Determination",
-  "sort_order": 7,
+  "sort_order": 9,
   "chapter": "main",
   "translatable": true,
-  "description": "Some enchantments are not meant to make an item stronger, but to make its strength endure.\n\nUnbreaking grows beyond its familiar limits. Each level greatly extends an item's durability, until §3Unbreaking V§r makes it immune to ordinary wear.\n\n§8§oPerhaps some knowledge is better learned through patience than found in a book.",
+  "description": "Some enchantments are not meant to make an item stronger, but to make its strength endure.\n\nUnbreaking grows beyond its familiar limits. Each level greatly extends an item's durability, until §5Unbreaking V§r makes it immune to ordinary wear.\n\n§8§oPerhaps some knowledge is better learned through patience than found in a book.",
   "icon": {
     "item": "minecraft:netherite_pickaxe"
   },
@@ -37,8 +37,9 @@
     }
   ],
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 210
+  "panel_height": 210,
+  "hide_when_completed": true
 }

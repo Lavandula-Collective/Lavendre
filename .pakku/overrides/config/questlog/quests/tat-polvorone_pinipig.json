@@ -3,7 +3,7 @@
   "sort_order": 226,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Pinipig Polvorone§r, a variation of the familiar crumbly sweet. Pinipig gives this version its own place among the small treats you've found.\n\n§8§oA few small sweets are pleasant to set out with tea.§r",
+  "description": "You've obtained §5Pinipig Polvorone§r, a variation of the familiar crumbly sweet. Pinipig gives this version its own place among the small treats you've found.\n\n§8§oA few small sweets are pleasant to set out with tea.§r",
   "icon": {
     "item": "ubesdelight:polvorone_pinipig"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:polvorone_pinipig"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

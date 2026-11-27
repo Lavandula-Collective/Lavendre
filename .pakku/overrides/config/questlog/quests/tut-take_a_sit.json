@@ -1,9 +1,9 @@
 {
   "title": "Take a Sit",
-  "sort_order": 12,
+  "sort_order": 14,
   "chapter": "tutorials",
   "translatable": true,
-  "description": "There is always time to rest after a long journey. Press §3X§r to sit down and take a moment to rest wherever you are.\n\nThe keybind can be changed at any time through Minecraft's §3Key Binds§r settings.",
+  "description": "There is always time to rest after a long journey. Press §5X§r to sit down and take a moment to rest wherever you are.\n\nThe keybind can be changed at any time through Minecraft's §5Key Binds§r settings.",
   "icon": {
     "item": "handcrafted:birch_chair"
   },
@@ -29,7 +29,7 @@
   ],
   "left_panel_width": 300,
   "panel_height": 200,
-  "details_open_by_default": false,
-  "disable_details_button": false,
-  "right_panel_width": 200
+  "right_panel_width": 170,
+  "requirements": [],
+  "disable_details_button": true
 }

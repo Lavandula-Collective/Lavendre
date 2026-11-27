@@ -3,7 +3,7 @@
   "sort_order": 42,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Rotten Tomato§r, a less useful result from a familiar garden crop.\n\n§8§oA useful addition to the things gathered from the land.§r",
+  "description": "You've discovered §5Rotten Tomato§r, a less useful result from a familiar garden crop.\n\n§8§oA useful addition to the things gathered from the land.§r",
   "icon": {
     "item": "farmersdelight:rotten_tomato"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:rotten_tomato"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,8 +3,8 @@
   "sort_order": 21,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Grain, sweetness, and milk powder make the beginning of §3Polvorone§r. Prepare the raw mixture in a cooking pot, then finish it with the baking mat recipe. Ube, pinipig, and cookies-and-cream variations offer a little variety.\n\n§8§oA small sweet is a pleasant thing to have ready.§r",
-  "description_completed": "You've prepared a §3Polvorone§r mixture or one of the finished sweets.\n\n§8§oA small sweet is a pleasant thing to have ready.§r",
+  "description": "Grain, sweetness, and milk powder make the beginning of §5Polvorone§r. Prepare the raw mixture in a cooking pot, then finish it with the baking mat recipe. Ube, pinipig, and cookies-and-cream variations offer a little variety.\n\n§8§oA small sweet is a pleasant thing to have ready.§r",
+  "description_completed": "You've prepared a §5Polvorone§r mixture or one of the finished sweets.\n\n§8§oA small sweet is a pleasant thing to have ready.§r",
   "icon": {
     "item": "ubesdelight:polvorone"
   },
@@ -148,8 +148,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
   "panel_height": 240

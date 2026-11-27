@@ -3,7 +3,7 @@
   "sort_order": 65,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3White Lady§r, a cocktail prepared in the shaker. A few ingredients have become a carefully mixed serving.\n\n§8§oA quiet seat at the counter is a pleasant place for a break.§r",
+  "description": "You've discovered a §5White Lady§r, a cocktail prepared in the shaker. A few ingredients have become a carefully mixed serving.\n\n§8§oA quiet seat at the counter is a pleasant place for a break.§r",
   "icon": {
     "item": "kaleidoscope_tavern:white_lady"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:white_lady"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

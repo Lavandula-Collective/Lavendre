@@ -3,7 +3,7 @@
   "sort_order": 58,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Red Queen§r, a sweet-berry brew prepared with redstone. The unusual addition makes this a specialty rather than an ordinary fruit wine.\n\n§8§oA distinctive bottle for an otherwise quiet evening.§r",
+  "description": "You've discovered §5Red Queen§r, a sweet-berry brew prepared with redstone. The unusual addition makes this a specialty rather than an ordinary fruit wine.\n\n§8§oA distinctive bottle for an otherwise quiet evening.§r",
   "icon": {
     "item": "kaleidoscope_tavern:red_queen"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:red_queen"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

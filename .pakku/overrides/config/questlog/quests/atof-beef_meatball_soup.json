@@ -1,9 +1,9 @@
 {
   "title": "Beef Meatball Soup",
-  "sort_order": 210,
+  "sort_order": 213,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You now have §3Beef Meatball Soup§r, a warming broth with small portions of shaped beef. The meatballs make each spoonful a little more substantial.\n\n§8§oA few meatballs can make a simple soup feel generous.§r",
+  "description": "You now have §5Beef Meatball Soup§r, a warming broth with small portions of shaped beef. The meatballs make each spoonful a little more substantial.\n\n§8§oA few meatballs can make a simple soup feel generous.§r",
   "icon": {
     "item": "kaleidoscope_cookery:beef_meatball_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:beef_meatball_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

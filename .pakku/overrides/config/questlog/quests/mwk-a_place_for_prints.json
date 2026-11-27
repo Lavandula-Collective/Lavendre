@@ -3,8 +3,8 @@
   "sort_order": 5,
   "chapter": "moments_worth_keeping",
   "translatable": true,
-  "description": "Prepare a §3Lightroom§r for printing developed frames. You can obtain the station or use one already placed. Keep its surroundings bright enough and bring the printing materials shown in its interface.\n\n§8§oA small workspace is enough for a growing collection.§r",
-  "description_completed": "A §3Lightroom§r is available for turning developed frames into photographs.\n\n§8§oA small workspace is enough for a growing collection.§r",
+  "description": "Prepare a §5Lightroom§r for printing developed frames. You can obtain the station or use one already placed. Keep its surroundings bright enough and bring the printing materials shown in its interface.\n\n§8§oA small workspace is enough for a growing collection.§r",
+  "description_completed": "A §5Lightroom§r is available for turning developed frames into photographs.\n\n§8§oA small workspace is enough for a growing collection.§r",
   "icon": {
     "item": "exposure:lightroom"
   },
@@ -79,8 +79,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
   "panel_height": 240

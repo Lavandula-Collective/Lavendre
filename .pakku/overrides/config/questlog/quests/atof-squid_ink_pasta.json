@@ -1,9 +1,9 @@
 {
   "title": "Squid Ink Pasta",
-  "sort_order": 135,
+  "sort_order": 138,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Squid Ink Pasta§r, a pasta dish distinguished by its dark color. Squid ink gives the familiar strands a striking appearance.\n\n§8§oAn unusual-looking plate can still make a comforting supper.§r",
+  "description": "You've obtained §5Squid Ink Pasta§r, a pasta dish distinguished by its dark color. Squid ink gives the familiar strands a striking appearance.\n\n§8§oAn unusual-looking plate can still make a comforting supper.§r",
   "icon": {
     "item": "farmersdelight:squid_ink_pasta"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:squid_ink_pasta"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

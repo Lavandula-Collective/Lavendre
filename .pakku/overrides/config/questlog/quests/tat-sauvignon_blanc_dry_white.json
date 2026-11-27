@@ -3,7 +3,7 @@
   "sort_order": 52,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Sauvignon Blanc Dry White§r, a green-grape brew made with sugar and sugar cane. This version adds another white wine to the cellar's range.\n\n§8§oA new choice for the next shared supper.§r",
+  "description": "You've discovered §5Sauvignon Blanc Dry White§r, a green-grape brew made with sugar and sugar cane. This version adds another white wine to the cellar's range.\n\n§8§oA new choice for the next shared supper.§r",
   "icon": {
     "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:sauvignon_blanc_dry_white"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

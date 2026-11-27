@@ -1,0 +1,55 @@
+{
+  "title": "Super Frost Moon Echoes: III",
+  "sort_order": 26,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§o“Listen beyond the gate. The wolves are calling to one another, and water still moves beneath the ice. I have quieted what would come for you; the rest of the night belongs to lives that need no permission to remain. Let them keep their voices while you rest.”\n— Attributed to Canon§r",
+  "icon": {
+    "item": "minecraft:blue_ice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-super_frost_moon_echoes_ii",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon/echo_iii",
+      "name": "Witness Super Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon/echo_iii",
+      "name": "Witness Super Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

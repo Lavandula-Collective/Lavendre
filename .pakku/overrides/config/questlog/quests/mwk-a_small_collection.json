@@ -3,7 +3,7 @@
   "sort_order": 8,
   "chapter": "moments_worth_keeping",
   "translatable": true,
-  "description": "Keep §3four Photographs§r in your inventory together. They might record a trip, a few friends, or the changes around your home. Any four prints count; choosing their subjects is up to you.\n\n§8§oA few prints are enough to start an album.§r",
+  "description": "Keep §5four Photographs§r in your inventory together. They might record a trip, a few friends, or the changes around your home. Any four prints count; choosing their subjects is up to you.\n\n§8§oA few prints are enough to start an album.§r",
   "description_completed": "You've gathered four photographs for your collection.\n\n§8§oA few prints are enough to start an album.§r",
   "icon": {
     "item": "exposure:photograph"
@@ -51,8 +51,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
   "panel_height": 200

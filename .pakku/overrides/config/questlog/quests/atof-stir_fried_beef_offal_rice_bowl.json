@@ -1,9 +1,9 @@
 {
   "title": "Stir-fried Beef Offal on Rice",
-  "sort_order": 188,
+  "sort_order": 191,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You now have §3Stir-fried Beef Offal on Rice§r, a savory meat preparation served over rice. The plain grain makes a simple accompaniment to the topping.\n\n§8§oEverything needed for supper, gathered in one bowl.§r",
+  "description": "You now have §5Stir-fried Beef Offal on Rice§r, a savory meat preparation served over rice. The plain grain makes a simple accompaniment to the topping.\n\n§8§oEverything needed for supper, gathered in one bowl.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stir_fried_beef_offal_rice_bowl"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:stir_fried_beef_offal_rice_bowl"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

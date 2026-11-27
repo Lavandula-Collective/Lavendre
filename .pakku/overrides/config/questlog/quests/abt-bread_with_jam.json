@@ -3,7 +3,7 @@
   "sort_order": 69,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained §3Bread with Jam§r, pairing a familiar baked staple with a sweet spread. It's a simple meal with very little fuss.\n\n§8§oA slice with jam is a quiet breakfast favorite.§r",
+  "description": "You've obtained §5Bread with Jam§r, pairing a familiar baked staple with a sweet spread. It's a simple meal with very little fuss.\n\n§8§oA slice with jam is a quiet breakfast favorite.§r",
   "icon": {
     "item": "bakery:bread_with_jam"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:bread_with_jam"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,0 +1,55 @@
+{
+  "title": "Iridescent Moon Echoes: III",
+  "sort_order": 30,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§o“Keep the lantern lit a little longer. From here I can see the road, but I cannot know which footsteps you are waiting for. My sisters would have me hurry, and still I find another window. There is always someone below who makes me wish the journey could wait.”\n— Attributed to Sonnet§r",
+  "icon": {
+    "item": "minecraft:amethyst_shard"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-iridescent_moon_echoes_ii",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/iridescent_moon/echo_iii",
+      "name": "Witness Iridescent Moon on a later night",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/iridescent_moon/echo_iii",
+      "name": "Witness Iridescent Moon on a later night",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

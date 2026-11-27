@@ -3,7 +3,7 @@
   "sort_order": 2,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Chair§r or §3Dining Bench§r. Choose seating that fits the table and the people you imagine sharing it with.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Chair§r or §5Dining Bench§r. Choose seating that fits the table and the people you imagine sharing it with.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "description_completed": "You've prepared seating for the room.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_chair"
@@ -12,10 +12,175 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-making_room"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-a_table_to_gather_round"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_chair",
+              "icon": {
+                "item": "handcrafted:acacia_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_dining_bench",
+              "icon": {
+                "item": "handcrafted:acacia_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_chair",
+              "icon": {
+                "item": "handcrafted:bamboo_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_dining_bench",
+              "icon": {
+                "item": "handcrafted:bamboo_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_chair",
+              "icon": {
+                "item": "handcrafted:birch_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_dining_bench",
+              "icon": {
+                "item": "handcrafted:birch_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_chair",
+              "icon": {
+                "item": "handcrafted:cherry_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_dining_bench",
+              "icon": {
+                "item": "handcrafted:cherry_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_chair",
+              "icon": {
+                "item": "handcrafted:crimson_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_dining_bench",
+              "icon": {
+                "item": "handcrafted:crimson_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_chair",
+              "icon": {
+                "item": "handcrafted:dark_oak_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_dining_bench",
+              "icon": {
+                "item": "handcrafted:dark_oak_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_chair",
+              "icon": {
+                "item": "handcrafted:jungle_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_dining_bench",
+              "icon": {
+                "item": "handcrafted:jungle_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_chair",
+              "icon": {
+                "item": "handcrafted:mangrove_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_dining_bench",
+              "icon": {
+                "item": "handcrafted:mangrove_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_chair",
+              "icon": {
+                "item": "handcrafted:oak_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_dining_bench",
+              "icon": {
+                "item": "handcrafted:oak_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_chair",
+              "icon": {
+                "item": "handcrafted:spruce_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_dining_bench",
+              "icon": {
+                "item": "handcrafted:spruce_dining_bench"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_chair",
+              "icon": {
+                "item": "handcrafted:warped_chair"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_dining_bench",
+              "icon": {
+                "item": "handcrafted:warped_dining_bench"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectives": [
@@ -343,8 +508,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
   "panel_height": 240

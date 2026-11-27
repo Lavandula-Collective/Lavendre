@@ -1,0 +1,55 @@
+{
+  "title": "Super Frost Moon Echoes: II",
+  "sort_order": 25,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oIn one account, the silence under Canon's brightest light was broken by wolves calling beyond the fields. The watchers listened and let them pass. Her calm had stilled the dangers that hunted the sleeping settlement, but the living world kept its own voices: an owl in the branches, water beneath the ice, livestock shifting in a barn. The people remembered her protection without asking the whole night to become empty. There was room beneath her moon for lives other than their own.§r\n\n§8§oA later night beneath this moon may carry the words Canon is said to have spoken beside the gate.§r",
+  "icon": {
+    "item": "minecraft:blue_ice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-super_frost_moon_echoes_i",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon/echo_ii",
+      "name": "Witness Super Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon/echo_ii",
+      "name": "Witness Super Frost Moon on a later night",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

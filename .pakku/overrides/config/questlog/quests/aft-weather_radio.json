@@ -3,7 +3,7 @@
   "sort_order": 20,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "A sudden change in weather can make all the difference on a fishing trip. Craft a §3Weather Radio§r to stay informed about changing conditions.\n\n§8§oThe skies often give warning before the waters begin to change.§r",
+  "description": "A sudden change in weather can make all the difference on a fishing trip. Craft a §5Weather Radio§r to stay informed about changing conditions.\n\n§8§oThe skies often give warning before the waters begin to change.§r",
   "icon": {
     "item": "tide:weather_radio"
   },
@@ -12,10 +12,26 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aft-the_anglers_workbench",
-      "icon": {
-        "item": "tide:angling_table"
-      }
+      "quest": "questlog:aft-a_little_tackle"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:lightning_rod",
+          "icon": {
+            "item": "minecraft:lightning_rod"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:weather_radio",
+          "icon": {
+            "item": "tide:weather_radio"
+          }
+        }
+      ]
     }
   ],
   "objectives": [

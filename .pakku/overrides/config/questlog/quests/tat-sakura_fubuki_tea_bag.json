@@ -3,7 +3,7 @@
   "sort_order": 112,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered a §3Sakura Fubuki Tea Bag§r, a portion of the named tea gathered into a bag. It's a simple addition to the supplies kept beside the teapot.\n\n§8§oSomething pleasant to have ready when company arrives.§r",
+  "description": "You've discovered a §5Sakura Fubuki Tea Bag§r, a portion of the named tea gathered into a bag. It's a simple addition to the supplies kept beside the teapot.\n\n§8§oSomething pleasant to have ready when company arrives.§r",
   "icon": {
     "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:sakura_fubuki_tea_bag"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

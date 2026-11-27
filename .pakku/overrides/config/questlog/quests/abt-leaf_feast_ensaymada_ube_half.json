@@ -3,7 +3,7 @@
   "sort_order": 76,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered an §3Ube Ensaymada Half Leaf Feast§r, a modest leaf-lined portion of ube sweet buns. It offers the same familiar bake without such a large spread.\n\n§8§oA few buns and a warm drink make a pleasant break.§r",
+  "description": "You've discovered an §5Ube Ensaymada Half Leaf Feast§r, a modest leaf-lined portion of ube sweet buns. It offers the same familiar bake without such a large spread.\n\n§8§oA few buns and a warm drink make a pleasant break.§r",
   "icon": {
     "item": "ubesdelight:leaf_feast_ensaymada_ube_half"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:leaf_feast_ensaymada_ube_half"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

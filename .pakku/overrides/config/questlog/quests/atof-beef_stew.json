@@ -1,9 +1,9 @@
 {
   "title": "Beef Stew",
-  "sort_order": 115,
+  "sort_order": 118,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Beef Stew§r, a hearty bowl centered on beef. It's a familiar, filling kind of supper, with everything served together.\n\n§8§oThere's comfort in a meal that fits in one bowl.§r",
+  "description": "You've obtained §5Beef Stew§r, a hearty bowl centered on beef. It's a familiar, filling kind of supper, with everything served together.\n\n§8§oThere's comfort in a meal that fits in one bowl.§r",
   "icon": {
     "item": "farmersdelight:beef_stew"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:beef_stew"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

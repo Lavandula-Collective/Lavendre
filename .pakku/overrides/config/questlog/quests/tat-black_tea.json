@@ -3,7 +3,7 @@
   "sort_order": 95,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've obtained §3Black Tea§r, a tea with a fuller, more pronounced leaf flavor. It's a familiar choice for a plain, warming drink.\n\n§8§oThe kettle is a good reason to take a break.§r",
+  "description": "You've obtained §5Black Tea§r, a tea with a fuller, more pronounced leaf flavor. It's a familiar choice for a plain, warming drink.\n\n§8§oThe kettle is a good reason to take a break.§r",
   "icon": {
     "item": "herbalbrews:black_tea"
   },
@@ -75,9 +75,10 @@
       "item": "herbalbrews:black_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

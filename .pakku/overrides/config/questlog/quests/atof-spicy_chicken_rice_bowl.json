@@ -1,9 +1,9 @@
 {
   "title": "Spicy Chicken on Rice",
-  "sort_order": 199,
+  "sort_order": 202,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Spicy Chicken on Rice§r, a lively chicken preparation served over rice. The grain gives the spicy topping a mild accompaniment.\n\n§8§oA full bowl for a relaxed supper.§r",
+  "description": "You've discovered §5Spicy Chicken on Rice§r, a lively chicken preparation served over rice. The grain gives the spicy topping a mild accompaniment.\n\n§8§oA full bowl for a relaxed supper.§r",
   "icon": {
     "item": "kaleidoscope_cookery:spicy_chicken_rice_bowl"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:spicy_chicken_rice_bowl"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

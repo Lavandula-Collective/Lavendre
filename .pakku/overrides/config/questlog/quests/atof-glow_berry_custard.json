@@ -1,9 +1,9 @@
 {
   "title": "Glow Berry Custard",
-  "sort_order": 79,
+  "sort_order": 82,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Glow Berry Custard§r, a smooth dessert paired with glow berries. The fruit gives the soft custard a little contrast.\n\n§8§oA small bowl of custard is a pleasant finish to supper.§r",
+  "description": "You've discovered §5Glow Berry Custard§r, a smooth dessert paired with glow berries. The fruit gives the soft custard a little contrast.\n\n§8§oA small bowl of custard is a pleasant finish to supper.§r",
   "icon": {
     "item": "farmersdelight:glow_berry_custard"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:glow_berry_custard"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

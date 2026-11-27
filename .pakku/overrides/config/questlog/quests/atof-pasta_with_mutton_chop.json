@@ -1,9 +1,9 @@
 {
   "title": "Pasta with Mutton Chop",
-  "sort_order": 129,
+  "sort_order": 132,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Pasta with Mutton Chop§r, serving a rich cut of meat alongside pasta. The two parts make a hearty meal together.\n\n§8§oEnough on the plate to take supper slowly.§r",
+  "description": "You've obtained §5Pasta with Mutton Chop§r, serving a rich cut of meat alongside pasta. The two parts make a hearty meal together.\n\n§8§oEnough on the plate to take supper slowly.§r",
   "icon": {
     "item": "farmersdelight:pasta_with_mutton_chop"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:pasta_with_mutton_chop"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

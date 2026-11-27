@@ -1,9 +1,9 @@
 {
   "title": "End Style Sashimi",
-  "sort_order": 235,
+  "sort_order": 238,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3End Style Sashimi§r, a sliced dish paired with chorus fruit. It's a simple combination of two rather different ingredients.\n\n§8§oSomething a little out of the ordinary for lunch.§r",
+  "description": "You've discovered §5End Style Sashimi§r, a sliced dish paired with chorus fruit. It's a simple combination of two rather different ingredients.\n\n§8§oSomething a little out of the ordinary for lunch.§r",
   "icon": {
     "item": "kaleidoscope_cookery:end_style_sashimi"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:end_style_sashimi"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Roasted Mutton Chops",
-  "sort_order": 131,
+  "sort_order": 134,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Roasted Mutton Chops§r, a substantial plate centered on roasted meat. The chops make a hearty main dish.\n\n§8§oA warm supper after a busy day is always welcome.§r",
+  "description": "You've obtained §5Roasted Mutton Chops§r, a substantial plate centered on roasted meat. The chops make a hearty main dish.\n\n§8§oA warm supper after a busy day is always welcome.§r",
   "icon": {
     "item": "farmersdelight:roasted_mutton_chops"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:roasted_mutton_chops"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

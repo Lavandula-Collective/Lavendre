@@ -1,0 +1,55 @@
+{
+  "title": "Super Blue Moon Echoes: I",
+  "sort_order": 16,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oSome blue nights were remembered long after the others had passed. Work that had waited through an entire season was brought back to the fire: a family blade, a miner's pick, a gift whose making had seemed too costly. Under Canon's distant light, people prepared these things for use again. The same households that had saved Aria's grain now saved their tools from neglect. Their stories joined the sisters through the ordinary work that allowed a settlement to endure.§r\n\n§8§oWhen the blue light deepens again, listen for what Canon thought of the work left unfinished.§r",
+  "icon": {
+    "item": "minecraft:heart_of_the_sea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-super_blue_moon",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_blue_moon/echo_i",
+      "name": "Witness Super Blue Moon on a later night",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_blue_moon/echo_i",
+      "name": "Witness Super Blue Moon on a later night",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

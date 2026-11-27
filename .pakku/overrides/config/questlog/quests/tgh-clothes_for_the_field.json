@@ -3,8 +3,8 @@
   "sort_order": 18,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "§3Dungarees§r are practical farm clothing: they help prevent trampling farmland and provide additional farming information. Obtain a pair when you want something suited to work among the rows.\n\n§8§oComfortable clothes belong in a well-used garden.§r",
-  "description_completed": "You've obtained §3Dungarees§r for work around the farm.\n\n§8§oComfortable clothes belong in a well-used garden.§r",
+  "description": "§5Dungarees§r are practical farm clothing: they help prevent trampling farmland and provide additional farming information. Obtain a pair when you want something suited to work among the rows.\n\n§8§oComfortable clothes belong in a well-used garden.§r",
+  "description_completed": "You've obtained §5Dungarees§r for work around the farm.\n\n§8§oComfortable clothes belong in a well-used garden.§r",
   "icon": {
     "item": "farm_and_charm:dungarees"
   },
@@ -12,10 +12,7 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:tgh-beyond_the_wheat_field",
-      "icon": {
-        "item": "farmersdelight:tomato_seeds"
-      }
+      "quest": "questlog:tgh-a_fiber_worth_keeping"
     }
   ],
   "objectives": [
@@ -49,8 +46,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
   "panel_height": 200

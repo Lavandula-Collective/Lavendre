@@ -1,9 +1,9 @@
 {
   "title": "Corn Grits",
-  "sort_order": 156,
+  "sort_order": 159,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Corn Grits§r, a soft dish made from corn. The grain gives this plain bowl a gentle flavor and substantial texture.\n\n§8§oA simple serving for an unhurried meal.§r",
+  "description": "You've discovered §5Corn Grits§r, a soft dish made from corn. The grain gives this plain bowl a gentle flavor and substantial texture.\n\n§8§oA simple serving for an unhurried meal.§r",
   "icon": {
     "item": "farm_and_charm:corn_grits"
   },
@@ -75,9 +75,10 @@
       "item": "farm_and_charm:corn_grits"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

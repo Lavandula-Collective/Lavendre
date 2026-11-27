@@ -3,7 +3,7 @@
   "sort_order": 137,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've prepared §3Dried Black Tea§r, the final stage after drying green tea into oolong and then drying it once more. These leaves are ready for recipes that call for black tea.\n\n§8§oA finished batch is ready for the kettle.§r",
+  "description": "You've prepared §5Dried Black Tea§r, the final stage after drying green tea into oolong and then drying it once more. These leaves are ready for recipes that call for black tea.\n\n§8§oA finished batch is ready for the kettle.§r",
   "icon": {
     "item": "herbalbrews:dried_black_tea"
   },
@@ -75,9 +75,10 @@
       "item": "herbalbrews:dried_black_tea"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 320,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,8 +3,8 @@
   "sort_order": 393,
   "chapter": "letters_from_afar",
   "translatable": true,
-  "description": "Prepare a §3Payback Tag§r if you would like to request payment for a parcel. The payment system holds the mail until payment is made and returns unpaid mail later. This optional milestone asks for the tag, not a completed sale.\n\n§8§oClear terms make a parcel easier to send.§r",
-  "description_completed": "You've prepared a §3Payback Tag§r for a possible trade.\n\n§8§oClear terms make a parcel easier to send.§r",
+  "description": "Prepare a §5Payback Tag§r if you would like to request payment for a parcel. The payment system holds the mail until payment is made and returns unpaid mail later. This optional milestone asks for the tag, not a completed sale.\n\n§8§oClear terms make a parcel easier to send.§r",
+  "description_completed": "You've prepared a §5Payback Tag§r for a possible trade.\n\n§8§oClear terms make a parcel easier to send.§r",
   "icon": {
     "item": "envelope:payback_tag"
   },
@@ -49,8 +49,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
   "panel_height": 200

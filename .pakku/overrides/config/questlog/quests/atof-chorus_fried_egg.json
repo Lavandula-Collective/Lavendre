@@ -1,9 +1,9 @@
 {
   "title": "Chorus Fried Egg",
-  "sort_order": 224,
+  "sort_order": 227,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Chorus Fried Egg§r, a familiar egg dish with an unusual chorus addition. It's a distinctive variation on a plain fried egg.\n\n§8§oBreakfast can be a place to try something different, too.§r",
+  "description": "You've discovered §5Chorus Fried Egg§r, a familiar egg dish with an unusual chorus addition. It's a distinctive variation on a plain fried egg.\n\n§8§oBreakfast can be a place to try something different, too.§r",
   "icon": {
     "item": "kaleidoscope_cookery:chorus_fried_egg"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:chorus_fried_egg"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

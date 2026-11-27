@@ -1,9 +1,9 @@
 {
   "title": "Stuffed Tiger Skin Pepper",
-  "sort_order": 240,
+  "sort_order": 243,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found a §3Stuffed Tiger Skin Pepper§r, a pepper with a savory filling tucked inside. The vegetable makes a handy container as well as part of the dish.\n\n§8§oA simple filling makes this pepper a fuller meal.§r",
+  "description": "You've found a §5Stuffed Tiger Skin Pepper§r, a pepper with a savory filling tucked inside. The vegetable makes a handy container as well as part of the dish.\n\n§8§oA simple filling makes this pepper a fuller meal.§r",
   "icon": {
     "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:stuffed_tiger_skin_pepper"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

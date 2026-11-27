@@ -3,7 +3,7 @@
   "sort_order": 107,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've obtained §3Magma Mackerel§r, a small lava fish with heat-resistant scales.\n\n§8§oAn unusual fishing spot can make for a memorable trip.§r",
+  "description": "You've obtained §5Magma Mackerel§r, a small lava fish with heat-resistant scales.\n\n§8§oAn unusual fishing spot can make for a memorable trip.§r",
   "icon": {
     "item": "tide:magma_mackerel"
   },
@@ -75,9 +75,10 @@
       "item": "tide:magma_mackerel"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

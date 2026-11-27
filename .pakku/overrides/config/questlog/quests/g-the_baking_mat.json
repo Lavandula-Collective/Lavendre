@@ -1,9 +1,9 @@
 {
   "title": "The Baking Mat",
-  "sort_order": 26,
+  "sort_order": 28,
   "chapter": "main",
   "translatable": true,
-  "description": "A §3Bamboo Baking Mat§r is a work surface for preparing dough and filled baked goods by hand. Add the ingredients listed in its recipe, then use a §3Rolling Pin§r on the mat to work them together.\n\nKeep the Rolling Pin for later batches. Each recipe shows whether the prepared food is ready to enjoy or still needs cooking.\n\n§8§oA little room on the counter is enough to begin.§r",
+  "description": "A §5Bamboo Baking Mat§r is a work surface for preparing dough and filled baked goods by hand. Add the ingredients listed in its recipe, then use a §5Rolling Pin§r on the mat to work them together.\n\nKeep the Rolling Pin for later batches. Each recipe shows whether the prepared food is ready to enjoy or still needs cooking.\n\n§8§oA little room on the counter is enough to begin.§r",
   "icon": {
     "item": "ubesdelight:baking_mat_bamboo"
   },
@@ -39,6 +39,6 @@
   "left_panel_width": 300,
   "panel_height": 220,
   "details_open_by_default": false,
-  "disable_details_button": false,
+  "disable_details_button": true,
   "right_panel_width": 270
 }

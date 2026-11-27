@@ -2,7 +2,7 @@
   "title": "Beyond the Wheat Field",
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "There is more to a field than familiar rows of wheat. Find a §3Modded Crop or its Planting Material§r to begin exploring what this pack adds to the garden. The following paths cover different crops, soil, irrigation, and farm equipment; there is no need to build every machine first.\n\n§8§oA few different rows make the garden interesting.§r",
+  "description": "There is more to a field than familiar rows of wheat. Find a §5Modded Crop or its Planting Material§r to begin exploring what this pack adds to the garden. The following paths cover different crops, soil, irrigation, and farm equipment; there is no need to build every machine first.\n\n§8§oA few different rows make the garden interesting.§r",
   "description_completed": "You've found the beginning of a different harvest. Your farm can grow beyond its familiar crops.\n\n§8§oA few different rows make the garden interesting.§r",
   "icon": {
     "item": "farmersdelight:tomato_seeds"
@@ -163,6 +163,10 @@
       "icon": {
         "item": "minecraft:wheat"
       }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient"
     }
   ],
   "objectives": [

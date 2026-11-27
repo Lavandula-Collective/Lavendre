@@ -1,9 +1,9 @@
 {
   "title": "Spicy Blood Stew",
-  "sort_order": 252,
+  "sort_order": 255,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Spicy Blood Stew§r, a savory stew made with an unusual central ingredient. The spicy preparation gives it a bold flavor.\n\n§8§oA different sort of supper from the usual meat stew.§r",
+  "description": "You've found §5Spicy Blood Stew§r, a savory stew made with an unusual central ingredient. The spicy preparation gives it a bold flavor.\n\n§8§oA different sort of supper from the usual meat stew.§r",
   "icon": {
     "item": "kaleidoscope_cookery:spicy_blood_stew"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:spicy_blood_stew"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

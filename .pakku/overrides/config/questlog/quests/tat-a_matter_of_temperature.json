@@ -3,7 +3,7 @@
   "sort_order": 16,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Some keg recipes need more warmth, while others need cooling. Set up a §3Heating Cask or Ice Crate§r and use the temperature required by your chosen recipe.\n\n§8§oA small adjustment can make a recipe possible.§r",
+  "description": "Some keg recipes need more warmth, while others need cooling. Set up a §5Heating Cask or Ice Crate§r and use the temperature required by your chosen recipe.\n\n§8§oA small adjustment can make a recipe possible.§r",
   "description_completed": "You've added temperature control to your fermentation supplies.\n\n§8§oA small adjustment can make a recipe possible.§r",
   "icon": {
     "item": "brewinandchewin:heating_cask"
@@ -104,8 +104,8 @@
       "count": 4
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 250,
   "panel_height": 240

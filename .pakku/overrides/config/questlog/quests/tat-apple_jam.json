@@ -3,7 +3,7 @@
   "sort_order": 80,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Apple Jam§r, a sweet spread made from a familiar orchard fruit. It offers another way to enjoy apples with a simple meal.\n\n§8§oA little fruit goes nicely on a warm slice of bread.§r",
+  "description": "You've discovered §5Apple Jam§r, a sweet spread made from a familiar orchard fruit. It offers another way to enjoy apples with a simple meal.\n\n§8§oA little fruit goes nicely on a warm slice of bread.§r",
   "icon": {
     "item": "bakery:apple_jam"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:apple_jam"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -3,7 +3,7 @@
   "sort_order": 31,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've obtained a §3Slice of Linzer Tart§r, bringing the tart's pastry and filling together in a single serving. It makes a small, sweet addition to a tea table.\n\n§8§oA few slices make sharing easy.§r",
+  "description": "You've obtained a §5Slice of Linzer Tart§r, bringing the tart's pastry and filling together in a single serving. It makes a small, sweet addition to a tea table.\n\n§8§oA few slices make sharing easy.§r",
   "icon": {
     "item": "bakery:linzer_tart_slice"
   },
@@ -75,9 +75,10 @@
       "item": "bakery:linzer_tart_slice"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

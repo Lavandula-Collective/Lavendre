@@ -3,8 +3,8 @@
   "sort_order": 7,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Dry §3Dried Oolong Tea§r once more to prepare §3Dried Black Tea§r. Use a sheltered Bamboo Tray or a Wooden or Copper Silo, then collect the finished leaves. One oolong leaf becomes one black tea leaf.\n\nThis is the last stage of the sequence: fresh leaves, green tea, oolong, then black tea. On the Bamboo Tray, this final pass takes about a minute and a half.\n\n§8§oThe last batch is ready for a warming cup.§r",
-  "description_completed": "You've prepared §3Dried Black Tea§r through the final drying stage.\n\n§8§oThe last batch is ready for a warming cup.§r",
+  "description": "Dry §5Dried Oolong Tea§r once more to prepare §5Dried Black Tea§r. Use a sheltered Bamboo Tray or a Wooden or Copper Silo, then collect the finished leaves. One oolong leaf becomes one black tea leaf.\n\nThis is the last stage of the sequence: fresh leaves, green tea, oolong, then black tea. On the Bamboo Tray, this final pass takes about a minute and a half.\n\n§8§oThe last batch is ready for a warming cup.§r",
+  "description_completed": "You've prepared §5Dried Black Tea§r through the final drying stage.\n\n§8§oThe last batch is ready for a warming cup.§r",
   "icon": {
     "item": "herbalbrews:dried_black_tea"
   },
@@ -49,8 +49,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 320,
   "right_panel_width": 280,
   "panel_height": 280

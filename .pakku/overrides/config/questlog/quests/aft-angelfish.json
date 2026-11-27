@@ -3,7 +3,7 @@
   "sort_order": 65,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Angelfish§r, a colorful fish associated with coral reefs.\n\n§8§oA quiet moment between casts is part of the pleasure.§r",
+  "description": "You've discovered §5Angelfish§r, a colorful fish associated with coral reefs.\n\n§8§oA quiet moment between casts is part of the pleasure.§r",
   "icon": {
     "item": "tide:angelfish"
   },
@@ -75,9 +75,10 @@
       "item": "tide:angelfish"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 200,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

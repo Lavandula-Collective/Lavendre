@@ -3,7 +3,7 @@
   "sort_order": 46,
   "chapter": "a_bakers_tale",
   "translatable": true,
-  "description": "You've discovered §3Sweet Berry Cheesecake§r, a rich dessert paired with small fruits. The berries give the creamy filling a little contrast.\n\n§8§oA generous dessert is best enjoyed a slice at a time.§r",
+  "description": "You've discovered §5Sweet Berry Cheesecake§r, a rich dessert paired with small fruits. The berries give the creamy filling a little contrast.\n\n§8§oA generous dessert is best enjoyed a slice at a time.§r",
   "icon": {
     "item": "farmersdelight:sweet_berry_cheesecake"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:sweet_berry_cheesecake"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

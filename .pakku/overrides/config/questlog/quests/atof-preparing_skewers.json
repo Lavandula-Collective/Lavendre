@@ -1,0 +1,162 @@
+{
+  "title": "Preparing Skewers",
+  "sort_order": 12,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Prepare any §5Skewer§r at a Crafting Table. Stack §52 matching fruits above 1 Stick§r for an Apple, Sweet Berry, Glow Berry, or Chorus Fruit Skewer. A Caterpillar Skewer uses §51 Caterpillar above 1 Stick§r instead. Fruit skewers can later receive a candy coating in a Stockpot.\n\n§8§oA small preparation leaves room for a sweeter finish.§r",
+  "description_completed": "You've prepared a §5Skewer§r. Keep a few ready if you would like to try candy coating.\n\n§8§oA small preparation leaves room for a sweeter finish.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:apple_skewer"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:apple",
+          "icon": {
+            "item": "minecraft:apple"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:sweet_berries",
+          "icon": {
+            "item": "minecraft:sweet_berries"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:glow_berries",
+          "icon": {
+            "item": "minecraft:glow_berries"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:chorus_fruit",
+          "icon": {
+            "item": "minecraft:chorus_fruit"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:caterpillar",
+          "icon": {
+            "item": "kaleidoscope_cookery:caterpillar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:apple_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:apple_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:sweet_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:sweet_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:glow_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:glow_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:caterpillar_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:caterpillar_skewer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:apple"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:apple_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:apple_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:sweet_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:sweet_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:glow_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:glow_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:caterpillar_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:caterpillar_skewer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:apple_skewer"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:sugar",
+      "count": 4
+    }
+  ],
+  "details_open_by_default": false,
+  "disable_details_button": true,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 210,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "hide_when_completed": false
+}

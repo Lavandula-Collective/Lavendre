@@ -1,9 +1,9 @@
 {
   "title": "Barbecue on a Stick",
-  "sort_order": 83,
+  "sort_order": 86,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Barbecue on a Stick§r, a savory skewer made for easy eating. A few small pieces become a handy meal when gathered on a stick.\n\n§8§oA good choice for an unhurried meal outdoors.§r",
+  "description": "You've discovered §5Barbecue on a Stick§r, a savory skewer made for easy eating. A few small pieces become a handy meal when gathered on a stick.\n\n§8§oA good choice for an unhurried meal outdoors.§r",
   "icon": {
     "item": "farmersdelight:barbecue_stick"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:barbecue_stick"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 260,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

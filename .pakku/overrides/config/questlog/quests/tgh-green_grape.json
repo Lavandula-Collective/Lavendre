@@ -3,7 +3,7 @@
   "sort_order": 35,
   "chapter": "the_gentle_harvest",
   "translatable": true,
-  "description": "You've discovered §3Green Grape§r, a green variety of grape.\n\n§8§oThere is room in the garden for another small discovery.§r",
+  "description": "You've discovered §5Green Grape§r, a green variety of grape.\n\n§8§oThere is room in the garden for another small discovery.§r",
   "icon": {
     "item": "kaleidoscope_tavern:green_grape"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_tavern:green_grape"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 210,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

@@ -1,9 +1,9 @@
 {
   "title": "Oil-Splashed Fish",
-  "sort_order": 247,
+  "sort_order": 250,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've obtained §3Oil-Splashed Fish§r, a fish dish finished with oil. The preparation adds another variation to the cooked fish you've found.\n\n§8§oA small finishing touch can make a meal feel carefully prepared.§r",
+  "description": "You've obtained §5Oil-Splashed Fish§r, a fish dish finished with oil. The preparation adds another variation to the cooked fish you've found.\n\n§8§oA small finishing touch can make a meal feel carefully prepared.§r",
   "icon": {
     "item": "kaleidoscope_cookery:oil_splashed_fish"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:oil_splashed_fish"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 240,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

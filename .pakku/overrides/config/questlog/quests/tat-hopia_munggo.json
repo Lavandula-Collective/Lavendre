@@ -3,7 +3,7 @@
   "sort_order": 223,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "You've discovered §3Hopia Munggo§r, a filled pastry made with mung bean. The sweet center gives the small bake a familiar, satisfying bite.\n\n§8§oA little pastry goes well with a quiet cup of tea.§r",
+  "description": "You've discovered §5Hopia Munggo§r, a filled pastry made with mung bean. The sweet center gives the small bake a familiar, satisfying bite.\n\n§8§oA little pastry goes well with a quiet cup of tea.§r",
   "icon": {
     "item": "ubesdelight:hopia_munggo"
   },
@@ -75,9 +75,10 @@
       "item": "ubesdelight:hopia_munggo"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 220,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

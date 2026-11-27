@@ -1,9 +1,9 @@
 {
   "title": "Fish Flavored Shredded Pork on Rice",
-  "sort_order": 197,
+  "sort_order": 200,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Fish Flavored Shredded Pork on Rice§r, a shredded pork preparation served over rice. The fine strips make the topping easy to enjoy a little at a time.\n\n§8§oA simple bowl that doesn't need separate side dishes.§r",
+  "description": "You've found §5Fish Flavored Shredded Pork on Rice§r, a shredded pork preparation served over rice. The fine strips make the topping easy to enjoy a little at a time.\n\n§8§oA simple bowl that doesn't need separate side dishes.§r",
   "icon": {
     "item": "kaleidoscope_cookery:fish_flavored_shredded_pork_rice_bowl"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:fish_flavored_shredded_pork_rice_bowl"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

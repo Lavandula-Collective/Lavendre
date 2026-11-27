@@ -3,7 +3,7 @@
   "sort_order": 26,
   "chapter": "a_fishermans_tale",
   "translatable": true,
-  "description": "You've discovered §3Alpha Fish§r, a familiar-looking fish that is especially elusive in the Overworld's void fishing grounds. A particularly rare find for your fishing collection.\n\n§8§oA familiar shape, found in a rather unfamiliar place.§r",
+  "description": "You've discovered §5Alpha Fish§r, a familiar-looking fish that is especially elusive in the Overworld's void fishing grounds. A particularly rare find for your fishing collection.\n\n§8§oA familiar shape, found in a rather unfamiliar place.§r",
   "icon": {
     "item": "tide:alpha_fish"
   },
@@ -86,6 +86,7 @@
   "left_panel_width": 300,
   "panel_height": 200,
   "details_open_by_default": false,
-  "disable_details_button": false,
-  "right_panel_width": 210
+  "disable_details_button": true,
+  "right_panel_width": 210,
+  "hide_when_completed": true
 }

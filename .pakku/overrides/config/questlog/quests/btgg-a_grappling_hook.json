@@ -3,7 +3,7 @@
   "sort_order": 11,
   "chapter": "beyond_the_garden_gate",
   "translatable": true,
-  "description": "You've obtained a §3Grappling Hook§r, another tool to try when planning a route through awkward terrain.\n\n§8§oSometimes the useful path is a little above you.§r",
+  "description": "You've obtained a §5Grappling Hook§r, another tool to try when planning a route through awkward terrain.\n\n§8§oSometimes the useful path is a little above you.§r",
   "icon": {
     "item": "crittersandcompanions:grappling_hook"
   },
@@ -71,9 +71,10 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

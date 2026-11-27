@@ -3,8 +3,8 @@
   "sort_order": 4,
   "chapter": "moments_worth_keeping",
   "translatable": true,
-  "description": "Develop an exposed roll of film. Follow the developing steps shown on the roll; the required materials depend on the film. Keep the §3Developed Film§r for printing.\n\n§8§oIt is pleasant to see how an outing turned out.§r",
-  "description_completed": "You've obtained §3Developed Film§r, ready to choose which frames to print.\n\n§8§oIt is pleasant to see how an outing turned out.§r",
+  "description": "Develop an exposed roll of film. Follow the developing steps shown on the roll; the required materials depend on the film. Keep the §5Developed Film§r for printing.\n\n§8§oIt is pleasant to see how an outing turned out.§r",
+  "description_completed": "You've obtained §5Developed Film§r, ready to choose which frames to print.\n\n§8§oIt is pleasant to see how an outing turned out.§r",
   "icon": {
     "item": "exposure:developed_black_and_white_film"
   },
@@ -63,8 +63,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 300,
   "panel_height": 240

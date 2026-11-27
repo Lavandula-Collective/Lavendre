@@ -1,9 +1,9 @@
 {
   "title": "Tomato Beef Brisket Soup",
-  "sort_order": 207,
+  "sort_order": 210,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've found §3Tomato Beef Brisket Soup§r, a hearty soup with meat and tomatoes. Tomato gives the rich beef broth a brighter flavor.\n\n§8§oA full bowl is welcome when the evening turns cool.§r",
+  "description": "You've found §5Tomato Beef Brisket Soup§r, a hearty soup with meat and tomatoes. Tomato gives the rich beef broth a brighter flavor.\n\n§8§oA full bowl is welcome when the evening turns cool.§r",
   "icon": {
     "item": "kaleidoscope_cookery:tomato_beef_brisket_soup"
   },
@@ -75,9 +75,10 @@
       "item": "kaleidoscope_cookery:tomato_beef_brisket_soup"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 290,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

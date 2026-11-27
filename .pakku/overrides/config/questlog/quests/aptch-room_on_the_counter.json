@@ -3,8 +3,8 @@
   "sort_order": 10,
   "chapter": "a_place_to_call_home",
   "translatable": true,
-  "description": "Place or use a §3Counter§r. Arrange the kitchen around the stations you actually use, with room for its cupboards and displays.\n\n§8§oA few useful pieces can make a room comfortable.§r",
-  "description_completed": "You've prepared a §3Counter§r for the kitchen.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description": "Place or use a §5Counter§r. Arrange the kitchen around the stations you actually use, with room for its cupboards and displays.\n\n§8§oA few useful pieces can make a room comfortable.§r",
+  "description_completed": "You've prepared a §5Counter§r for the kitchen.\n\n§8§oA few useful pieces can make a room comfortable.§r",
   "icon": {
     "item": "handcrafted:oak_counter"
   },
@@ -12,10 +12,98 @@
   "requirements": [
     {
       "type": "questlog:quest_complete",
-      "quest": "questlog:aptch-making_room",
-      "icon": {
-        "item": "handcrafted:oak_chair"
-      }
+      "quest": "questlog:aptch-making_room"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:quest_complete",
+          "quest": "questlog:aptch-a_place_for_supplies"
+        },
+        {
+          "type": "questlog:or",
+          "objectives": [
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:acacia_counter",
+              "icon": {
+                "item": "handcrafted:acacia_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:bamboo_counter",
+              "icon": {
+                "item": "handcrafted:bamboo_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:birch_counter",
+              "icon": {
+                "item": "handcrafted:birch_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:cherry_counter",
+              "icon": {
+                "item": "handcrafted:cherry_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:crimson_counter",
+              "icon": {
+                "item": "handcrafted:crimson_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:dark_oak_counter",
+              "icon": {
+                "item": "handcrafted:dark_oak_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:jungle_counter",
+              "icon": {
+                "item": "handcrafted:jungle_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:mangrove_counter",
+              "icon": {
+                "item": "handcrafted:mangrove_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:oak_counter",
+              "icon": {
+                "item": "handcrafted:oak_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:spruce_counter",
+              "icon": {
+                "item": "handcrafted:spruce_counter"
+              }
+            },
+            {
+              "type": "questlog:item_obtain",
+              "item": "handcrafted:warped_counter",
+              "icon": {
+                "item": "handcrafted:warped_counter"
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectives": [
@@ -189,8 +277,8 @@
       "icon": "minecraft:experience_bottle"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 280,
   "panel_height": 240

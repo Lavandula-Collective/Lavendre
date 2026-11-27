@@ -1,9 +1,9 @@
 {
   "title": "Cooked Chicken",
-  "sort_order": 13,
+  "sort_order": 16,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered §3Cooked Chicken§r, a simple, familiar meal. Tender chicken needs little fuss to make a satisfying supper.\n\n§8§oA warm meal is welcome after a long day outside.§r",
+  "description": "You've discovered §5Cooked Chicken§r, a simple, familiar meal. Tender chicken needs little fuss to make a satisfying supper.\n\n§8§oA warm meal is welcome after a long day outside.§r",
   "icon": {
     "item": "minecraft:cooked_chicken"
   },
@@ -75,9 +75,10 @@
       "item": "minecraft:cooked_chicken"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 230,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

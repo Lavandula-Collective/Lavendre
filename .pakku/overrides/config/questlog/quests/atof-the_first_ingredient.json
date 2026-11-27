@@ -51,6 +51,10 @@
       "icon": {
         "item": "minecraft:egg"
       }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:g-where_the_lavender_blooms"
     }
   ],
   "objectives": [

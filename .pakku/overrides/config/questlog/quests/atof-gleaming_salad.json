@@ -1,9 +1,9 @@
 {
   "title": "Bowl of Gleaming Salad",
-  "sort_order": 146,
+  "sort_order": 149,
   "chapter": "a_tale_of_flavors",
   "translatable": true,
-  "description": "You've discovered a §3Bowl of Gleaming Salad§r, a portion of the larger salad. Its bright appearance gives this individual serving a distinctive look.\n\n§8§oA small bowl can still look thoughtfully served.§r",
+  "description": "You've discovered a §5Bowl of Gleaming Salad§r, a portion of the larger salad. Its bright appearance gives this individual serving a distinctive look.\n\n§8§oA small bowl can still look thoughtfully served.§r",
   "icon": {
     "item": "farmersdelight:gleaming_salad"
   },
@@ -75,9 +75,10 @@
       "item": "farmersdelight:gleaming_salad"
     }
   ],
-  "details_open_by_default": true,
-  "disable_details_button": false,
+  "details_open_by_default": false,
+  "disable_details_button": true,
   "left_panel_width": 300,
   "right_panel_width": 270,
-  "panel_height": 200
+  "panel_height": 200,
+  "hide_when_completed": true
 }

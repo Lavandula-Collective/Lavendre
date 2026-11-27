@@ -3,8 +3,8 @@
   "sort_order": 18,
   "chapter": "the_artisans_touch",
   "translatable": true,
-  "description": "Use the §3Pottery Table§r to make a first plain piece. Clay balls are used for clay pots and vases, while terracotta blocks are shaped into terracotta dishes and other decorations.\n\n§8§oEven a plain pot is worth a moment of attention.§r",
-  "description_completed": "You've shaped your first piece of §3Pottery§r.\n\n§8§oEven a plain pot is worth a moment of attention.§r",
+  "description": "Use the §5Pottery Table§r to make a first plain piece. Clay balls are used for clay pots and vases, while terracotta blocks are shaped into terracotta dishes and other decorations.\n\n§8§oEven a plain pot is worth a moment of attention.§r",
+  "description_completed": "You've shaped your first piece of §5Pottery§r.\n\n§8§oEven a plain pot is worth a moment of attention.§r",
   "icon": {
     "item": "lilis_pottery:planter"
   },

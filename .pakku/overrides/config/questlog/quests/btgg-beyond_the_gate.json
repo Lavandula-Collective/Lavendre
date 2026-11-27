@@ -16,6 +16,32 @@
       "icon": {
         "item": "herbalbrews:lavender_blossom"
       }
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:compass",
+          "icon": {
+            "item": "minecraft:compass"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:map",
+          "icon": {
+            "item": "minecraft:map"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:filled_map",
+          "icon": {
+            "item": "minecraft:filled_map"
+          }
+        }
+      ]
     }
   ],
   "objectives": [
