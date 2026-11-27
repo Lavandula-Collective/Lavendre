@@ -10,6 +10,7 @@ You may modify these files to suit your own preferences or personal server confi
 - egg.json - Replaces minecraft egg inputs with all egg types using #c:eggs tag.
 - flour.json - Replaces the flour input and output from LD:FC with K:C flour.
 - fried_egg.json - Replaces the fried egg input and output from FD with the equivalent K:C items.
+- fried_rice.json - Replaces the fried rice input from FD with the equivalent K:C item.
 - minced_beef.json - Replaces the minced beef input and output from LD:FC with the equivalent FD items.
 - oil.json - Replaces the cooking oil input and output from LD:FC with K:C oil. Removes RD cooking oil fried rice tag and applies it to K:C oil instead.
 - pasta.json - Replaces the pasta input and output from LD:FC with the equivalent FD items.
