@@ -1,0 +1,11 @@
+{
+  "developerMode": false,
+  "copperProgression": true,
+  "goldToolsInstantBreak": true,
+  "goldArmorSpeed": true,
+  "toolSlot": {
+    "enabled": true,
+    "equipMs": 3000,
+    "pvpFlagAutoEquip": true
+  }
+}
