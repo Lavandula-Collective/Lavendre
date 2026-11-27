@@ -325,6 +325,8 @@
       "kaleidoscope_cookery:oolong",
       "kaleidoscope_cookery:sakura_fubuki",
       "kaleidoscope_cookery:flower_tea",
+      "ubesdelight:milk_tea_ube",
+      "ubesdelight:halo_halo",
       "kaleidoscope_cookery:tieguanyin_tea_bag",
       "kaleidoscope_cookery:biluochun_tea_bag",
       "kaleidoscope_cookery:oolong_tea_bag",
@@ -340,6 +342,16 @@
       "brewinandchewin:kimchi",
       "brewinandchewin:jerky",
       "brewinandchewin:pickled_pickles",
+      "kaleidoscope_cookery:glow_berry_skewer",
+      "kaleidoscope_cookery:sweet_berry_skewer",
+      "kaleidoscope_cookery:chorus_fruit_skewer",
+      "kaleidoscope_cookery:apple_skewer",
+      "kaleidoscope_cookery:caterpillar_skewer",
+      "kaleidoscope_cookery:candied_glow_berry_skewer",
+      "kaleidoscope_cookery:candied_sweet_berry_skewer",
+      "kaleidoscope_cookery:candied_chorus_fruit_skewer",
+      "kaleidoscope_cookery:candied_apple_skewer",
+      "kaleidoscope_cookery:candied_caterpillar_skewer",
       "ubesdelight:polvorone",
       "ubesdelight:polvorone_pinipig",
       "ubesdelight:polvorone_ube",
@@ -350,8 +362,6 @@
       "ubesdelight:ensaymada_ube",
       "ubesdelight:hopia_munggo",
       "ubesdelight:hopia_ube",
-      "ubesdelight:milk_tea_ube",
-      "ubesdelight:halo_halo",
       "handcrafted:terracotta_thin_pot",
       "handcrafted:terracotta_medium_pot",
       "handcrafted:terracotta_wide_pot",
@@ -3558,6 +3568,19 @@
     "remove_items": [],
     "add_items": [
       "kaleidoscope_cookery:stove",
+      "minecraft:crafting_table",
+      "minecraft:stonecutter",
+      "minecraft:cartography_table",
+      "tide:angling_table",
+      "minecraft:smithing_table",
+      "minecraft:grindstone",
+      "minecraft:loom",
+      "smallships:dockyard",
+      "minecraft:furnace",
+      "minecraft:smoker",
+      "minecraft:blast_furnace",
+      "minecraft:anvil",
+      "minecraft:enchanting_table",
       "farmersdelight:stove",
       "farm_and_charm:stove",
       "bakery:baker_station",
@@ -3577,6 +3600,8 @@
       "kaleidoscope_cookery:steamer",
       "farm_and_charm:mincer",
       "kaleidoscope_cookery:millstone",
+      "farm_and_charm:silo_wood",
+      "farm_and_charm:silo_copper",
       "brewinandchewin:heating_cask",
       "brewinandchewin:ice_crate",
       "brewinandchewin:keg",
@@ -3610,11 +3635,14 @@
           "kaleidoscope_cookery:oil_pot_oil_count": 256
         }
       },
+      "minecraft:bowl",
       "kaleidoscope_cookery:empty_cup",
+      "brewinandchewin:tankard",
       "kaleidoscope_tavern:empty_bottle",
       "kaleidoscope_tavern:empty_glassware",
       "kaleidoscope_cookery:recipe_item",
       "kaleidoscope_cookery:trash_can",
+      "kaleidoscope_cookery:kitchen_shelf",
       "kaleidoscope_tavern:bar_cabinet",
       "kaleidoscope_tavern:glass_bar_cabinet",
       "kaleidoscope_tavern:cellar_cabinet",
@@ -13582,44 +13610,20 @@
         "after": "backpacked:backpack_dock"
       },
       {
-        "item": "farm_and_charm:timber_well",
-        "after": "minecraft:cauldron"
-      },
-      {
-        "item": "farm_and_charm:seeder",
-        "after": "farm_and_charm:timber_well"
-      },
-      {
-        "item": "farm_and_charm:sturdy_ladder",
-        "after": "minecraft:ladder"
-      },
-      {
-        "item": "farmersdelight:safety_net",
-        "after": "farm_and_charm:sturdy_ladder"
-      },
-      {
-        "item": "kaleidoscope_cookery:scarecrow",
-        "after": "minecraft:decorated_pot"
-      },
-      {
-        "item": "tide:fish_display",
-        "after": "minecraft:glow_item_frame"
-      },
-      {
-        "item": "comforts:rope_and_nail",
-        "after": "comforts:sleeping_bag_black"
-      },
-      {
         "item": "farm_and_charm:silo_wood",
-        "after": "gravestones:gravestone_damaged"
+        "after": "minecraft:composter"
       },
       {
         "item": "farm_and_charm:silo_copper",
         "after": "farm_and_charm:silo_wood"
       },
       {
+        "item": "farm_and_charm:timber_well",
+        "after": "minecraft:cauldron"
+      },
+      {
         "item": "farm_and_charm:chicken_coop",
-        "after": "farm_and_charm:silo_copper"
+        "after": "farm_and_charm:timber_well"
       },
       {
         "item": "farm_and_charm:cattlegrid",
@@ -13642,8 +13646,40 @@
         "after": "farm_and_charm:pet_bowl"
       },
       {
+        "item": "farm_and_charm:sturdy_ladder",
+        "after": "minecraft:ladder"
+      },
+      {
+        "item": "farmersdelight:safety_net",
+        "after": "farm_and_charm:sturdy_ladder"
+      },
+      {
+        "item": "kaleidoscope_cookery:scarecrow",
+        "after": "minecraft:decorated_pot"
+      },
+      {
+        "item": "tide:fish_display",
+        "after": "minecraft:glow_item_frame"
+      },
+      {
+        "item": "tide:wooden_crate",
+        "after": "minecraft:barrel"
+      },
+      {
+        "item": "tide:obsidian_crate",
+        "after": "tide:wooden_crate"
+      },
+      {
+        "item": "tide:purpur_crate",
+        "after": "tide:obsidian_crate"
+      },
+      {
+        "item": "comforts:rope_and_nail",
+        "after": "comforts:sleeping_bag_black"
+      },
+      {
         "item": "envelope:mailbox",
-        "after": "farm_and_charm:chicken_nest"
+        "after": "comforts:hammock_black"
       },
       {
         "item": "envelope:oak_pigeonhole",
@@ -13794,16 +13830,16 @@
         "after": "biomesoplenty:empyreal_sign"
       },
       {
-        "item": "tide:wooden_crate",
+        "item": "gravestones:gravestone",
         "after": "biomesoplenty:empyreal_hanging_sign"
       },
       {
-        "item": "tide:obsidian_crate",
-        "after": "tide:wooden_crate"
+        "item": "gravestones:gravestone_chipped",
+        "after": "gravestones:gravestone"
       },
       {
-        "item": "tide:purpur_crate",
-        "after": "tide:obsidian_crate"
+        "item": "gravestones:gravestone_damaged",
+        "after": "gravestones:gravestone_chipped"
       }
     ],
     "order": []
@@ -18408,7 +18444,17 @@
       "kaleidoscope_cookery:biluochun_tea_bag",
       "kaleidoscope_cookery:tieguanyin_tea_bag",
       "kaleidoscope_cookery:empty_cup",
-      "kaleidoscope_cookery:clay_pot_milk_tea"
+      "kaleidoscope_cookery:clay_pot_milk_tea",
+      "kaleidoscope_cookery:candied_caterpillar_skewer",
+      "kaleidoscope_cookery:candied_apple_skewer",
+      "kaleidoscope_cookery:candied_chorus_fruit_skewer",
+      "kaleidoscope_cookery:candied_sweet_berry_skewer",
+      "kaleidoscope_cookery:candied_glow_berry_skewer",
+      "kaleidoscope_cookery:caterpillar_skewer",
+      "kaleidoscope_cookery:apple_skewer",
+      "kaleidoscope_cookery:chorus_fruit_skewer",
+      "kaleidoscope_cookery:sweet_berry_skewer",
+      "kaleidoscope_cookery:glow_berry_skewer"
     ],
     "add_items": [],
     "order": []
