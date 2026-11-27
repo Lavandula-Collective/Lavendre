@@ -11,7 +11,6 @@ dessertLav.add([
   <item:bakery:apple_cupcake>,
   <item:bakery:apple_pie>,
   <item:bakery:apple_pie_slice>,
-  <item:bakery:blank_cake>,
   <item:bakery:bread_with_jam>,
   <item:bakery:bundt_cake>,
   <item:bakery:bundt_cake_slice>,
