@@ -6,7 +6,7 @@
     "bees_avoid_ladders": true
   },
   "farmers_delight": {
-    "stoves_place_unlit": false
+    "stoves_place_unlit": true
   },
   "extended_clouds": {
     "enable_extended_clouds": true,
@@ -113,6 +113,9 @@
     "nether_cauldron": false,
     "fire_aspect_is_flint_and_steel": true,
     "no_chest_when_targeted": false,
+    "reveal_targeting_monsters": false,
+    "targeted_chest_range": 16,
+    "reveal_targeting_ticks": 60,
     "disable_path_creation": false,
     "disable_farmland_creation": false,
     "disable_ender_pearl_damage": false,
@@ -124,7 +127,7 @@
   "vanilla_gui": {
     "ctrl_drag_to_crafting_grid": true,
     "chat_message_duration": 200,
-    "disable_creative_inventory": true,
+    "disable_creative_inventory": false,
     "creative_deletion_button": true,
     "clear_button_x": 148,
     "clear_button_y": 162,
@@ -149,6 +152,7 @@
   "vanilla_walls": {
     "walls_connect_to_fences": true,
     "fences_connect_to_walls_and_bars": true,
-    "bars_connect_to_fences": true
+    "bars_connect_to_fences": true,
+    "connect_to_wall_signs": true
   }
 }
