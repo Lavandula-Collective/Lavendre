@@ -9,7 +9,7 @@ B:play_vanilla_menu_music = 'false';
 
 B:modpack_mode = 'true';
 B:show_customization_overlay = 'false';
-B:advanced_customization_mode = 'true';
+B:advanced_customization_mode = 'false';
 
 
 ##[loading]
@@ -21,6 +21,7 @@ B:allow_game_intro_skip = 'true';
 S:game_intro_animation_name = '';
 F:game_intro_volume = '1.0';
 S:custom_game_intro_skip_text = '';
+B:game_intro_ignore_animation_loops = 'true';
 
 
 ##[window]
@@ -39,15 +40,17 @@ S:global_slider_handle_hover = '';
 S:global_button_background_normal = '';
 B:global_button_label_shadow = 'true';
 S:global_button_background_inactive = '';
-B:global_button_background_nine_slice = 'false';
+B:global_button_background_nine_slice = 'true';
 S:global_button_label_hover_color = '#F2D8FFFF';
 F:global_slider_label_scale = '1.0';
+S:global_button_click_sound_channel = 'master';
 S:global_button_label_base_color = '';
 S:global_button_click_sound = '[source:local]/config/fancymenu/assets/audios/interface/click_003.ogg';
 S:global_slider_label_base_color = '';
 B:global_button_label_underline_on_hover = 'false';
 I:global_button_background_nine_slice_border_right = '5';
 I:global_slider_background_nine_slice_border_top = '5';
+S:global_button_label_alignment = 'centered';
 I:global_slider_handle_nine_slice_border_top = '5';
 I:global_slider_handle_nine_slice_border_bottom = '5';
 F:global_button_label_scale = '1.0';
@@ -58,7 +61,7 @@ S:global_button_label_scale_raw = '';
 I:global_slider_handle_nine_slice_border_right = '5';
 S:global_slider_label_hover_color = '';
 I:global_slider_background_nine_slice_border_bottom = '5';
-S:global_menu_music_tracks = '[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/after_tea_party.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/around_the_moon_in_eighty_worlds.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/old_tales_inscribed_in_verse.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/the_gleaming_thread.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/we_choose_the_moon.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/where_the_cricket_sings.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/dream_of_birch_and_pellucid_water.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/everlasting_dirge.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/fairy_tales_from_our_village.ogg%!source_end!%[source:local]/resourcepacks/Lavendre Core/assets/ji_afk_cinematic_local/sounds/music/transient_tranquility.ogg%!source_end!%';
+S:global_menu_music_tracks = '[source:location]ji_afk_cinematic_local:sounds/music/after_tea_party.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/around_the_moon_in_eighty_worlds.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/old_tales_inscribed_in_verse.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/the_gleaming_thread.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/we_choose_the_moon.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/where_the_cricket_sings.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/dream_of_birch_and_pellucid_water.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/everlasting_dirge.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/fairy_tales_from_our_village.ogg%!source_end!%[source:location]ji_afk_cinematic_local:sounds/music/transient_tranquility.ogg%!source_end!%';
 I:global_slider_background_nine_slice_border_left = '5';
 S:global_button_background_hover = '';
 I:global_button_background_nine_slice_border_top = '5';
@@ -68,13 +71,17 @@ B:global_slider_label_underline_on_hover = 'false';
 B:global_slider_handle_nine_slice = 'false';
 I:global_button_background_nine_slice_border_left = '5';
 B:global_button_background_transparent = 'false';
+B:show_achievement_toasts = 'true';
 B:seamless_world_loading = 'false';
+F:global_button_click_sound_volume = '1.0';
 B:global_slider_background_transparent = 'false';
+S:global_slider_label_alignment = 'centered';
 S:global_slider_handle_normal = '';
 I:global_slider_background_nine_slice_border_right = '5';
 S:global_background_panorama = '';
 I:global_slider_handle_nine_slice_border_left = '5';
 S:global_menu_background_texture = '';
+B:global_menu_background_preserve_aspect_ratio = 'true';
 
 
 ##[multiplayer_screen]
