@@ -275,6 +275,19 @@
     "herbalbrews:dried_green_tea_leaf_block",
     "herbalbrews:black_tea_leaf_block",
     "herbalbrews:mixed_tea_leaf_block",
-    "herbalbrews:oolong_tea_leaf_block"
+    "herbalbrews:oolong_tea_leaf_block",
+    "kaleidoscope_cookery:tomato_platter",
+    "farmersdelight:bacon_and_eggs",
+    "displaydelight:bacon_and_eggs",
+    "farm_and_charm:onion_soup",
+    "brewinandchewin:creamy_onion_soup",
+    "bakery:apple_pie",
+    "bakery:apple_pie_slice",
+    "farm_and_charm:roasted_chicken",
+    "brewinandchewin:vodka",
+    "brewinandchewin:bloody_mary",
+    "farmersdelight:fried_rice",
+    "bakery:grilled_bacon_sandwich",
+    "solclassic:basket"
   ]
 }
