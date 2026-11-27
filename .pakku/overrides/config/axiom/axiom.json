@@ -151,9 +151,9 @@
     "middleClick": "EXTEND_SELECT"
   },
   "creativeMenu": {
-    "showColorPicker": true,
-    "showGradientHelper": true,
-    "searchQuickAdd": true
+    "showColorPicker": false,
+    "showGradientHelper": false,
+    "searchQuickAdd": false
   },
   "entityManipulation": {
     "showDisplayEntities": true,
@@ -174,7 +174,7 @@
   },
   "internal": {
     "nextUpdateNag": 0,
-    "shownIntroduction": true,
+    "shownIntroduction": false,
     "showOpenConfigTip": false,
     "showOpenContextMenuTip": false,
     "showOpenEditorTip": false,
