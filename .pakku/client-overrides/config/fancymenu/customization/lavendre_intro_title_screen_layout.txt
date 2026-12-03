@@ -10,7 +10,7 @@ layout-meta {
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:73b99f50-9d93-4ac8-a4aa-d8112147205e-1795737791308] = [groups:][instances:12352086-6695-47fa-abbd-24eee164d3c8-1788723624996;]
+  [loading_requirement_container_meta:51ee4555-d05c-4cb1-b2cc-cc12a7526cfc-1796329747108] = [groups:][instances:12352086-6695-47fa-abbd-24eee164d3c8-1788723624996;]
   [loading_requirement:is_resource_pack_enabled][requirement_mode:if][req_id:12352086-6695-47fa-abbd-24eee164d3c8-1788723624996] = Mizuno's 16 Craft JE+CIT 1.21.1-1.0-LC.zip
 }
 
@@ -1162,6 +1162,46 @@ element {
   table_line_thickness = 1.0
   table_cell_padding = 8.0
   table_margin = 4.0
+  markdown_look = classic
+  markdown_style_text_shadow = true
+  markdown_style_quote_italic = false
+  markdown_style_inline_code_background_color = #737373FF
+  markdown_style_code_block_background_color = #565656FF
+  markdown_style_headline_1_decoration_color = #A9A9A9FF
+  markdown_style_headline_2_decoration_color = #A9A9A9FF
+  markdown_style_headline_3_decoration_color = #A9A9A9FF
+  markdown_style_separator_color = #A9A9A9FF
+  markdown_style_hyperlink_color = #0771FCFF
+  markdown_style_click_event_color = #0771FCFF
+  markdown_style_hover_event_color = #0771FCFF
+  markdown_style_quote_text_color = #818181FF
+  markdown_style_quote_bar_color = #818181FF
+  markdown_style_list_level_1_marker_color = #A9A9A9FF
+  markdown_style_list_level_2_marker_color = #A9A9A9FF
+  markdown_style_list_level_3_marker_color = #A9A9A9FF
+  markdown_style_padding = 2
+  markdown_style_line_spacing = 2
+  markdown_style_table_show_header = true
+  markdown_style_table_alternate_rows = true
+  markdown_style_table_line_color = #787878FF
+  markdown_style_table_header_separator_color = #787878FF
+  markdown_style_table_header_background_color = #323232FF
+  markdown_style_table_row_background_color = #282828FF
+  markdown_style_table_alternate_row_background_color = #3C3C3CFF
+  markdown_style_text_color = #FFFFFFFF
+  markdown_style_quote_indent = 8
+  markdown_style_list_indent = 8
+  markdown_style_list_item_spacing = 3
+  markdown_style_list_space_above = 3
+  markdown_style_table_line_thickness = 1.0
+  markdown_style_table_header_separator_thickness = 2.0
+  markdown_style_table_cell_padding_left = 8.0
+  markdown_style_table_cell_padding_right = 8.0
+  markdown_style_table_cell_padding_top = 8.0
+  markdown_style_table_cell_padding_bottom = 8.0
+  markdown_style_table_space_above = 4.0
+  markdown_style_table_space_below = 4.0
+  user_scrolling = true
 }
 
 vanilla_button {
