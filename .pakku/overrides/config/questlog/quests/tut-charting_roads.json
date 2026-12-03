@@ -1,7 +1,7 @@
 {
   "title": "Charting Roads",
-  "sort_order": 4,
-  "chapter": "main",
+  "sort_order": 18,
+  "chapter": "tutorials",
   "translatable": true,
   "description": "Your §5Charting Map§r opens Via Romana's road network. Build a continuous route from suitable path blocks, planks, bricks, or other processed blocks. Use the map, choose §5Start Charting§r, and walk the road; route nodes appear as you go. Choose §5Finish Charting§r when you reach the end.\n\nPlace a §5Sign§r near a route node and §5right-click§r it to link and name a destination. §5Left-click a linked sign§r to open the Travel Map and choose a connected destination. Chart a road between the places you want to connect; disconnected signs do not create a route. §5Travel Fatigue§r briefly prevents another warp afterward.\n\nYou can craft another Charting Map from §51 Empty Map, 1 Ink Sac, 1 Feather, and 1 String§r.\n\n§8§oA road made by familiar footsteps gives the journey home a shape.§r",
   "icon": {
@@ -9,7 +9,7 @@
   },
   "completed_sound": "minecraft:item.goat_horn.sound.5",
   "toast_on_unlock": false,
-  "show_popup_on_unlock": true,
+  "show_popup_on_unlock": false,
   "requirements": [
     {
       "type": "questlog:item_obtain",
@@ -21,8 +21,10 @@
   ],
   "objectives": [
     {
-      "type": "questlog:item_obtain",
-      "item": "via_romana:charting_map",
+      "type": "questlog:read",
+      "quest": "questlog:tut-charting_roads",
+      "name": "Read about charting roads",
+      "translatable": false,
       "icon": {
         "item": "via_romana:charting_map"
       }
@@ -38,8 +40,6 @@
   ],
   "left_panel_width": 350,
   "panel_height": 260,
-  "details_open_by_default": false,
-  "disable_details_button": true,
   "right_panel_width": 250,
   "hide_when_completed": false
 }
