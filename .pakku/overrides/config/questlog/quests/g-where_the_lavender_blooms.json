@@ -51,9 +51,10 @@
     },
     {
       "type": "questlog:item",
-      "name": "Stagecoach",
-      "translatable": true,
-      "item": "stagecoach:oak_stagecoach"
+      "item": "via_romana:charting_map",
+      "count": 1,
+      "name": "Charting Map",
+      "translatable": true
     }
   ],
   "left_panel_width": 300,

@@ -1,0 +1,43 @@
+{
+  "title": "A Road to Return By",
+  "sort_order": 4,
+  "chapter": "beyond_the_garden_gate",
+  "translatable": true,
+  "description": "Chart a road with your §5Charting Map§r. Use §5Start Charting§r, walk a continuous, sufficiently developed path, then choose §5Finish Charting§r. If charting reports an underdeveloped area, improve the road with suitable path or building blocks.\n\nTo make the route useful for travel, place signs near its nodes, §5right-click§r to link destinations, and §5left-click a linked sign§r to open the Travel Map. This quest records your first charted distance; sign linking and a first warp are yours to try afterward.\n\n§8§oThe road you make today can bring you home another evening.§r",
+  "description_completed": "You've charted a stretch of road with your §5Charting Map§r. Link signs along the connected route to make destinations for future journeys.\n\n§8§oThe road you make today can bring you home another evening.§r",
+  "icon": {
+    "item": "via_romana:charting_map"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:btgg-a_bearing_to_follow"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "via_romana:distance_charted",
+      "required_amount": 1,
+      "retroactive": true,
+      "name": "Chart a road",
+      "translatable": false,
+      "icon": {
+        "item": "via_romana:charting_map"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "details_open_by_default": false,
+  "disable_details_button": true,
+  "left_panel_width": 300,
+  "right_panel_width": 300,
+  "panel_height": 240
+}
