@@ -38,8 +38,8 @@
       "experience": 10
     }
   ],
-  "left_panel_width": 350,
-  "panel_height": 260,
+  "left_panel_width": 370,
+  "panel_height": 320,
   "right_panel_width": 250,
   "hide_when_completed": false
 }

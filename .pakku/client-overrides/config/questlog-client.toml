@@ -2,7 +2,7 @@
 enabled = true
 showBadge = true
 relativeToInventory = true
-x = 2
+x = 150
 y = -28
 badgeX = 24
 badgeY = 0
@@ -30,4 +30,4 @@ toastDescriptionColor = 4995099
 [preferences]
 hideCompleted = false
 descriptionsCondensed = false
-lastOpenChapter = "questlog:a_fishermans_tale"
+lastOpenChapter = "questlog:main"
