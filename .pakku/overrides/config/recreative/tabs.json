@@ -16,7 +16,6 @@
       "kaleidoscope_cookery:cookery_main",
       "vanillabackport:vanilla_backport",
       "backpacked:creative_tab",
-      "stagecoach:stagecoaches",
       "crittersandcompanions:main",
       "farm_and_charm:farm_and_charm",
       "bushierflowers:bushier_flowers",
@@ -47,6 +46,7 @@
     "add_items": [],
     "order": [
       "minecraft:search",
+      "pockymods:pocky_mods",
       "minecraft:natural_blocks",
       "minecraft:building_blocks",
       "handcrafted:main",
@@ -96,7 +96,6 @@
       "lootr:lootr",
       "minecraft:hotbar",
       "bushierflowers:bushier_flowers",
-      "stagecoach:stagecoaches",
       "smallships:creative_mode_tab",
       "envelope:envelope"
     ]
@@ -10691,27 +10690,6 @@
   {
     "action": "modify_tab",
     "tab": [
-      "stagecoach:stagecoaches"
-    ],
-    "remove_items": [
-      "stagecoach:warped_stagecoach",
-      "stagecoach:crimson_stagecoach",
-      "stagecoach:bamboo_stagecoach",
-      "stagecoach:cherry_stagecoach",
-      "stagecoach:mangrove_stagecoach",
-      "stagecoach:dark_oak_stagecoach",
-      "stagecoach:acacia_stagecoach",
-      "stagecoach:jungle_stagecoach",
-      "stagecoach:birch_stagecoach",
-      "stagecoach:spruce_stagecoach",
-      "stagecoach:oak_stagecoach"
-    ],
-    "add_items": [],
-    "order": []
-  },
-  {
-    "action": "modify_tab",
-    "tab": [
       "crittersandcompanions:main"
     ],
     "remove_items": [
@@ -12927,6 +12905,17 @@
         "after": "naturalist:cut_shellstone_slab"
       }
     ],
+    "order": []
+  },
+  {
+    "action": "modify_tab",
+    "tab": [
+      "pockymods:pocky_mods"
+    ],
+    "name": "§b❆ §c§oSeason of Snowfall §b❆",
+    "icon": "deck_the_fir:fir_tree",
+    "remove_items": [],
+    "add_items": [],
     "order": []
   },
   {
