@@ -1,0 +1,111 @@
+## Lavendre 1.0.0
+
+### WARNING — Fresh Install Required for Beta Players
+
+If you installed any beta or alpha version of Lavendre, please **freshly install 1.0.0 as a new instance**. The pack has major world generation and content changes. Back up your old worlds before making any changes. Existing worlds may have missing content or broken terrain, so we recommend starting a new world.
+
+### Season of Snowfall
+
+Lavendre has officially reached **1.0.0**! Our first stable release opens with the **Season of Snowfall**, inspired by the warmth of the holidays and the quiet beauty of winter. Snow settles over the landscape, and festive trees light up warm little homes. It is a season of holiday gatherings, winter journeys, and quiet evenings back at the cottage.
+
+Thank you to everyone who played the earlier versions, reported bugs, and helped shape Lavendre along the way. It has been a lovely journey getting here.
+
+## Highlights
+
+### A Snowy Start
+
+- **Deck the Fir** lets you decorate a tree with items from your own collection.
+  - Hang items on the branches and watch the tree sway, glow, and chime.
+- A seasonal Creative inventory tab makes seasonal decorations easier to find.
+
+### A Fresh Overworld
+
+- **Tectonic**, **Blooming Biosphere**, and **CliffTree** reshape the Overworld with taller terrain and deeper caves.
+  - Look out for rolling hills, islands, and underground rivers.
+- **Ancient Remnants** adds ruins such as the Iridescent Monolith and Moonbloom Monument.
+  - Find Lunar Scraps and the Lunar Codex to discover more of the moon lore.
+- Structures are spaced farther apart and better suited to the terrain.
+- Tree leaves are solid again.
+- Days last 25 minutes and nights last 15 minutes.
+
+### Roads and Journeys
+
+- **Via Romana** lets you chart roads you build yourself.
+  - Link signs along a charted road to create travel destinations.
+  - Use the Travel Map at a linked sign to travel between connected places.
+- New QuestLog entries introduce road charting.
+- **Small Ships** lets you take to the water by boat.
+
+### A Whole Cookbook
+
+- **Kaleidoscope Cookery**, **Kaleidoscope Tavern**, and **Hands-On Delight** bring more dishes and drinks to the kitchen.
+- Use Farmer's Delight cutting boards to prepare meat and sashimi.
+- Cook fruit or chocolate jam in the Cooking Pot.
+- Dry tea leaves into green, oolong, and black tea.
+- Make tea eggs in the Kaleidoscope Cookery Stockpot.
+- Put together sandwiches and bread with jam.
+- Duplicate ingredients and dishes have been streamlined across the pack.
+  - Farmer's Delight rice replaces Kaleidoscope Cookery's duplicate rice.
+  - Farm & Charm lettuce replaces the duplicate lettuce.
+  - Handcrafted chairs and tables replace the duplicate Kaleidoscope furniture.
+
+### Farming, Fishing, and Gear
+
+- Cut crops on a cutting board to collect seeds and sometimes straw.
+- Rich soil gives crops a stronger growth boost.
+- Upgrade Tide fishing rods at the smithing table as you progress from stone to diamond.
+- Copper gear now fills the gap between stone and iron.
+- Gold armor gives a movement-speed bonus.
+- **Tool Slots** keep your everyday tools ready outside your hotbar.
+  - The right tool equips automatically when you use it on a suitable block.
+
+### Quests and Discoveries
+
+- **QuestLog** brings a large collection of quests across farming, cooking, fishing, decorating, exploration, and more.
+- Discover lunar events through **Lullaby of the New Moon**.
+  - Return during later events to unlock Echoes quests.
+- Open the **Field Guide** from the inventory or pause menu.
+  - Scan distant subjects with a spyglass.
+  - Unlock entries through Exposure photographs.
+  - Earn XP for scans.
+
+### Quality of Life
+
+- **Mouse Tweaks** makes moving items between inventories easier.
+- **Carry On** supports more shelves, cupboards, and drawers.
+- Recipe and Creative inventory categories have been reorganized to make items easier to find.
+- **Cinematic Zoom** provides a smoother zoom experience with C by default.
+- Press N to manage backpacks.
+- Press B to open your equipped backpack.
+- Smooth scrolling makes the hotbar and menus feel more comfortable to use.
+- **Spice of Life** encourages food variety.
+  - Complete daily cravings for bonuses.
+  - Build a streak by completing all three cravings on consecutive days.
+
+### Cozy Visuals
+
+- Lavendre builds on **Mizuno's 16 Craft** with curated CIT packs and visual enhancements.
+- The title screen and loading screens have been refreshed for the release.
+- Updated menus make the pack feel more at home.
+- Improved fog and extended clouds add atmosphere to the landscape.
+
+### Performance
+
+- Lavendre runs on **Minecraft 1.21.1** with an upgraded **Fabric Loader 0.20.1**.
+- **C2ME** and **Fast Noise** help with chunk generation.
+- **ServerCore** helps keep ticking workloads under control.
+- Rendering optimizations reduce unnecessary work on entities and blocks.
+- Updated Sodium and Lithium improve the performance foundation of the pack.
+
+## Before You Play
+
+- Install 1.0.0 as a fresh instance if you played an earlier version.
+- Allocate at least **4 GB of Java memory**.
+- Follow any in-game prompts for resource packs that need to be downloaded separately.
+- Back up your worlds regularly.
+
+## Behind the Scenes
+
+- **Lavendre Core** is a required dependency for the pack, supporting our custom recipes and gameplay changes.
+
+Thank you for playing Lavendre. Please share bugs, feedback, and suggestions in our [GitHub issues](https://github.com/Lavandula-Collective/Lavendre/issues) or [Discord](https://discord.gg/DXFpzAn2fh). Happy snowfall!
