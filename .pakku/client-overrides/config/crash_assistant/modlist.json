@@ -13,29 +13,29 @@
     "curseForgeHash": 2239155152,
     "modrinthHash": "b949f47c1b3e83d6b73ddcda8b9b5c595f5001eb"
   },
-  "AchievementOptimizer-fabric-1.21.1-2.1.0.jar": {
-    "jarName": "AchievementOptimizer-fabric-1.21.1-2.1.0.jar",
+  "AchievementOptimizer-fabric-1.21.1-3.0.0.jar": {
+    "jarName": "AchievementOptimizer-fabric-1.21.1-3.0.0.jar",
     "modId": "achiopt",
     "name": "AchievementOptimizer",
-    "version": "2.1.0",
-    "curseForgeHash": 4124467403,
-    "modrinthHash": "e1fefc7197efe78722775b0c50c3257e13bac55e"
+    "version": "3.0.0",
+    "curseForgeHash": 1347466592,
+    "modrinthHash": "9afbecf2eee653372c7af65cf16487e6eb364c59"
   },
-  "AdvancedCoreInfo-fabric-1.21.1-1.6.0.jar": {
-    "jarName": "AdvancedCoreInfo-fabric-1.21.1-1.6.0.jar",
+  "AdvancedCoreInfo-fabric-1.21.1-1.7.0.jar": {
+    "jarName": "AdvancedCoreInfo-fabric-1.21.1-1.7.0.jar",
     "modId": "aci",
     "name": "AdvancedCoreInfo",
-    "version": "1.6.0",
-    "curseForgeHash": 2569712443,
-    "modrinthHash": "aedefc50f2eab5fbb7f7a61ac022fb234e6e7013"
+    "version": "1.7.0",
+    "curseForgeHash": 2510657922,
+    "modrinthHash": "67f0bcc77dfbf7bbac7cb1861757ddc0449ddf56"
   },
-  "AdvancedLootInfo-fabric-1.21.1-2.6.0.jar": {
-    "jarName": "AdvancedLootInfo-fabric-1.21.1-2.6.0.jar",
+  "AdvancedLootInfo-fabric-1.21.1-3.0.0.jar": {
+    "jarName": "AdvancedLootInfo-fabric-1.21.1-3.0.0.jar",
     "modId": "ali",
     "name": "AdvancedLootInfo",
-    "version": "2.6.0",
-    "curseForgeHash": 371792425,
-    "modrinthHash": "32f48f9fb3b8f0a74583f92ea150c818d24a40cf"
+    "version": "3.0.0",
+    "curseForgeHash": 146861890,
+    "modrinthHash": "1f530f2f8ed5d10c2e039fe14c6d53943bff66b0"
   },
   "AdvancementPlaques-1.21.1-fabric-1.6.8.jar": {
     "jarName": "AdvancementPlaques-1.21.1-fabric-1.6.8.jar",
@@ -53,13 +53,13 @@
     "curseForgeHash": 1124200545,
     "modrinthHash": "f259ee1c7b7e4d9c4abd59cc38e200cb1766ef3b"
   },
-  "AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar": {
-    "jarName": "AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar",
+  "AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar": {
+    "jarName": "AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
     "modId": "ambientsounds",
     "name": "AmbientSounds",
-    "version": "6.3.11",
-    "curseForgeHash": 4257991815,
-    "modrinthHash": "7573561c88aef4ca2f70366be8005bbd68874f74"
+    "version": "6.4.1",
+    "curseForgeHash": 3577061578,
+    "modrinthHash": "505642cd6b1544c495efcebf0ec56f24c22379d2"
   },
   "ancient_remnants-1.5.2+1.21.1-fabric.jar": {
     "jarName": "ancient_remnants-1.5.2+1.21.1-fabric.jar",
@@ -341,13 +341,13 @@
     "curseForgeHash": 3267068326,
     "modrinthHash": "0e537a28c892fc0acc9f2a984dcf3c0990211001"
   },
-  "celestia-fabric-1.21.1-1.2.4.jar": {
-    "jarName": "celestia-fabric-1.21.1-1.2.4.jar",
+  "celestia-fabric-1.21.1-1.2.5.jar": {
+    "jarName": "celestia-fabric-1.21.1-1.2.5.jar",
     "modId": "celestia",
     "name": "Celestia",
-    "version": "1.2.4",
-    "curseForgeHash": 2002308405,
-    "modrinthHash": "5b1bb533a6e41c0c2b282f621b19dbabb866c697"
+    "version": "1.2.5",
+    "curseForgeHash": 3990140494,
+    "modrinthHash": "5439a279179a11e9e95aeb8f4151d36cfaf9f219"
   },
   "chat_heads-0.15.7-fabric-1.21.jar": {
     "jarName": "chat_heads-0.15.7-fabric-1.21.jar",
@@ -381,13 +381,13 @@
     "curseForgeHash": 2793324719,
     "modrinthHash": "c4a0e044b2f34ed2f0ae5e64c22cc46ff4f10c4a"
   },
-  "chunksfadein-fabric-3.0.26-1.21.jar": {
-    "jarName": "chunksfadein-fabric-3.0.26-1.21.jar",
+  "chunksfadein-fabric-3.0.30-1.21.jar": {
+    "jarName": "chunksfadein-fabric-3.0.30-1.21.jar",
     "modId": "chunksfadein",
     "name": "Chunks Fade In",
-    "version": "3.0.26-1.21",
-    "curseForgeHash": 158722673,
-    "modrinthHash": "943c09bc598791e241e4290ea77baed00c03d5ef"
+    "version": "3.0.30-1.21",
+    "curseForgeHash": 816953631,
+    "modrinthHash": "53c3a2c6bb3342e8be72087b4bb32eaba6c2fbb8"
   },
   "Chunky-Fabric-1.4.23.jar": {
     "jarName": "Chunky-Fabric-1.4.23.jar",
@@ -517,13 +517,13 @@
     "curseForgeHash": 4265014970,
     "modrinthHash": "7d1f43eb143c528e2431d8dcaf2e3007837ddf08"
   },
-  "ConsumableOptimizer-2.2.3+1.21-1.21.1.jar": {
-    "jarName": "ConsumableOptimizer-2.2.3+1.21-1.21.1.jar",
+  "ConsumableOptimizer-2.2.4+1.21-1.21.1.jar": {
+    "jarName": "ConsumableOptimizer-2.2.4+1.21-1.21.1.jar",
     "modId": "consumableoptimizer",
     "name": "Consumable Optimizer",
-    "version": "2.2.3+1.21-1.21.1",
-    "curseForgeHash": 958006101,
-    "modrinthHash": "da3daa637f67f73112c4cfee2ae7532c30798a04"
+    "version": "2.2.4+1.21-1.21.1",
+    "curseForgeHash": 272499679,
+    "modrinthHash": "4dd2e723800c22d041227928ee88dc32d898472b"
   },
   "continuity-3.0.0+1.21.jar": {
     "jarName": "continuity-3.0.0+1.21.jar",
@@ -597,13 +597,13 @@
     "curseForgeHash": 3977698054,
     "modrinthHash": "a4a80727fc9344db47cd54ac55d47cf4d2de2cdf"
   },
-  "CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar": {
-    "jarName": "CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+  "CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar": {
+    "jarName": "CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
     "modId": "creativecore",
     "name": "CreativeCore",
-    "version": "2.13.54",
-    "curseForgeHash": 982715994,
-    "modrinthHash": "9da96bf5f5a1e486f2b41200cc0b820783e77aac"
+    "version": "2.13.60",
+    "curseForgeHash": 1496010282,
+    "modrinthHash": "aebb774cc06773e20eb42170776703ee8915152c"
   },
   "cristellib-fabric-1.21.1-3.1.7.jar": {
     "jarName": "cristellib-fabric-1.21.1-3.1.7.jar",
@@ -621,13 +621,13 @@
     "curseForgeHash": 1173549633,
     "modrinthHash": "1d5a5bd681f9b70164165f5728f2660cc49a36a3"
   },
-  "cwb-5.0.0+1.21.0.fabric.jar": {
-    "jarName": "cwb-5.0.0+1.21.0.fabric.jar",
+  "cwb-5.0.1+1.21.0.fabric.jar": {
+    "jarName": "cwb-5.0.1+1.21.0.fabric.jar",
     "modId": "cwb",
     "name": "Cubes Without Borders",
-    "version": "5.0.0+1.21.0.fabric",
-    "curseForgeHash": 1727815047,
-    "modrinthHash": "49892292e09c4cea1ec027415f1ec483daf3dd2e"
+    "version": "5.0.1+1.21.0.fabric",
+    "curseForgeHash": 3953600670,
+    "modrinthHash": "aa0551672571249ffbba012bca89e440c6beb6d9"
   },
   "dashloader-5.1.0-beta.8+1.21.1.jar": {
     "jarName": "dashloader-5.1.0-beta.8+1.21.1.jar",
@@ -661,6 +661,14 @@
     "curseForgeHash": 1460849241,
     "modrinthHash": "3388ba4c0f973f0a73a68a42048fe902bb2b14ea"
   },
+  "deck_the_fir-fabric-1.21.1-1.1.0.jar": {
+    "jarName": "deck_the_fir-fabric-1.21.1-1.1.0.jar",
+    "modId": "deck_the_fir",
+    "name": "Deck the Fir",
+    "version": "1.1.0",
+    "curseForgeHash": 4191381696,
+    "modrinthHash": "6bfacbc4ca96e297ce9a5a57610006bd8a3376ad"
+  },
   "defaultoptions-fabric-1.21.1-21.1.8.jar": {
     "jarName": "defaultoptions-fabric-1.21.1-21.1.8.jar",
     "modId": "defaultoptions",
@@ -693,13 +701,13 @@
     "curseForgeHash": 3224835546,
     "modrinthHash": "9b77aa8115535631a195b08ec66b61abfd910433"
   },
-  "diegesis-fabric-1.21.1-1.0.0-beta.21.jar": {
-    "jarName": "diegesis-fabric-1.21.1-1.0.0-beta.21.jar",
+  "diegesis-fabric-1.21.1-1.0.0-beta.28.jar": {
+    "jarName": "diegesis-fabric-1.21.1-1.0.0-beta.28.jar",
     "modId": "diegesis",
     "name": "Diegesis",
-    "version": "1.0.0-beta.21",
-    "curseForgeHash": 2294178205,
-    "modrinthHash": "850f86127fe5589492460f27ec02723f9bbb813f"
+    "version": "1.0.0-beta.28",
+    "curseForgeHash": 536137612,
+    "modrinthHash": "a394104c124ae788a2f2a669c6b6a1e6e37580ed"
   },
   "display-delight-1.6.1-mc1.21.1.jar": {
     "jarName": "display-delight-1.6.1-mc1.21.1.jar",
@@ -1173,13 +1181,13 @@
     "curseForgeHash": 3256892416,
     "modrinthHash": "87ce6c5c312da043e823e9407a04d307b5974d06"
   },
-  "fwa+1.21.1-1.3.10.jar": {
-    "jarName": "fwa+1.21.1-1.3.10.jar",
+  "fwa+1.21.1-1.3.15-patch.1.jar": {
+    "jarName": "fwa+1.21.1-1.3.15-patch.1.jar",
     "modId": "fwa",
     "name": "Fancy World Animations",
-    "version": "1.3.10",
-    "curseForgeHash": 2828322745,
-    "modrinthHash": "90672e9fe7eb7b9767c635df880e874af5ee9c87"
+    "version": "1.3.15-patch.1",
+    "curseForgeHash": 2385884192,
+    "modrinthHash": "a403e98909a62a67a29e5935a1640ab00d6691c2"
   },
   "fzzy_config-0.7.7+1.21.jar": {
     "jarName": "fzzy_config-0.7.7+1.21.jar",
@@ -1237,13 +1245,13 @@
     "curseForgeHash": 3248713794,
     "modrinthHash": "a9579fecd7ed429c282be21d5c921d220197acc6"
   },
-  "handson_delight-fabric-1.21.1-1.8.1.jar": {
-    "jarName": "handson_delight-fabric-1.21.1-1.8.1.jar",
+  "handson_delight-fabric-1.21.1-1.10.1.jar": {
+    "jarName": "handson_delight-fabric-1.21.1-1.10.1.jar",
     "modId": "handson_delight",
     "name": "Hands-On Delight",
-    "version": "1.8.1",
-    "curseForgeHash": 693150591,
-    "modrinthHash": "2a5943926c79722e12362d047aa3ef6896c956ba"
+    "version": "1.10.1",
+    "curseForgeHash": 2536616961,
+    "modrinthHash": "92275f58f6537fb1910f7489bfe4fcd718ad4141"
   },
   "hardcorerevival-fabric-1.21.1-21.1.22.jar": {
     "jarName": "hardcorerevival-fabric-1.21.1-21.1.22.jar",
@@ -1261,13 +1269,13 @@
     "curseForgeHash": 3726288830,
     "modrinthHash": "220893ae42e5f60d3048fedd80dcb6bbcaaa419c"
   },
-  "horseman-fabric-1.21.1-1.5.13.jar": {
-    "jarName": "horseman-fabric-1.21.1-1.5.13.jar",
+  "horseman-fabric-1.21.1-1.5.15.jar": {
+    "jarName": "horseman-fabric-1.21.1-1.5.15.jar",
     "modId": "horseman",
     "name": "Horseman",
-    "version": "1.5.13",
-    "curseForgeHash": 3641711339,
-    "modrinthHash": "f765de666c261ca8a2b7899d3be6919deadb66e4"
+    "version": "1.5.15",
+    "curseForgeHash": 1238468616,
+    "modrinthHash": "7c47f8cdbaf66fe84724e6e9d9fb725e38e0e5f1"
   },
   "HoveringHotbar-v21.1.1-mc1.21.1-Fabric.jar": {
     "jarName": "HoveringHotbar-v21.1.1-mc1.21.1-Fabric.jar",
@@ -1277,13 +1285,13 @@
     "curseForgeHash": 3308219066,
     "modrinthHash": "c3f05d4411dbdb31022bee947c7bfd97240559da"
   },
-  "Iceberg-1.21.1-fabric-1.3.2.jar": {
-    "jarName": "Iceberg-1.21.1-fabric-1.3.2.jar",
+  "Iceberg-1.21.1-fabric-1.3.3.jar": {
+    "jarName": "Iceberg-1.21.1-fabric-1.3.3.jar",
     "modId": "iceberg",
     "name": "Iceberg",
-    "version": "1.3.2",
-    "curseForgeHash": 580018092,
-    "modrinthHash": "170e30bf93ccba6d80dd481eedddae16cb549d29"
+    "version": "1.3.3",
+    "curseForgeHash": 3148895237,
+    "modrinthHash": "e105872c3c9d4990ed1dcb04b326a5554bd6bcd5"
   },
   "ImmediatelyFast-Fabric-1.6.14+1.21.1.jar": {
     "jarName": "ImmediatelyFast-Fabric-1.6.14+1.21.1.jar",
@@ -1389,13 +1397,13 @@
     "curseForgeHash": 1257805440,
     "modrinthHash": "75055a603b796c7e9c120fc05c6010bdbfcb538b"
   },
-  "Ixeris-4.6.11+1.21.1-fabric.jar": {
-    "jarName": "Ixeris-4.6.11+1.21.1-fabric.jar",
+  "Ixeris-4.7.1+1.21.1-fabric.jar": {
+    "jarName": "Ixeris-4.7.1+1.21.1-fabric.jar",
     "modId": "ixeris",
     "name": "Ixeris",
-    "version": "4.6.11+1.21.1-fabric",
-    "curseForgeHash": 2917249708,
-    "modrinthHash": "9cd0364fe5a48773afc64f8dac5cc9b057c3c79d"
+    "version": "4.7.1+1.21.1-fabric",
+    "curseForgeHash": 622748731,
+    "modrinthHash": "4291ce069b3572291821c301f68b29433ca88c8c"
   },
   "Jade-1.21.1-Fabric-15.10.6.jar": {
     "jarName": "Jade-1.21.1-Fabric-15.10.6.jar",
@@ -1437,21 +1445,21 @@
     "curseForgeHash": 3497185537,
     "modrinthHash": "55f15892ec3a26d63b20a589c175620d3c0127bf"
   },
-  "kaleidoscope_cookery-1.7.0.3-fabric+mc1.21.1.jar": {
-    "jarName": "kaleidoscope_cookery-1.7.0.3-fabric+mc1.21.1.jar",
+  "kaleidoscope_cookery-1.7.0.4-fabric+mc1.21.1.jar": {
+    "jarName": "kaleidoscope_cookery-1.7.0.4-fabric+mc1.21.1.jar",
     "modId": "kaleidoscope_cookery",
     "name": "Kaleidoscope Cookery Refabricated",
-    "version": "1.7.0.3-fabric+mc1.21.1",
-    "curseForgeHash": 1453593644,
-    "modrinthHash": "cb3256111f7531cb329d44ac70892ccd49a6df2e"
+    "version": "1.7.0.4-fabric+mc1.21.1",
+    "curseForgeHash": 3140562901,
+    "modrinthHash": "20074345758ec2c0f2e2d32424366967ecb6cb12"
   },
-  "kaleidoscope_tavern-1.2.0.15-fabric+mc1.21.1.jar": {
-    "jarName": "kaleidoscope_tavern-1.2.0.15-fabric+mc1.21.1.jar",
+  "kaleidoscope_tavern-1.2.0.16-fabric+mc1.21.1.jar": {
+    "jarName": "kaleidoscope_tavern-1.2.0.16-fabric+mc1.21.1.jar",
     "modId": "kaleidoscope_tavern",
     "name": "Kaleidoscope Tavern Refabricated",
-    "version": "1.2.0.15-fabric+mc1.21.1",
-    "curseForgeHash": 2383029660,
-    "modrinthHash": "22d4430735bc7a3280b852a87e324251aa460f8b"
+    "version": "1.2.0.16-fabric+mc1.21.1",
+    "curseForgeHash": 1047089590,
+    "modrinthHash": "b3b0c83ad1aa301ff3839d2562b917c5f5d7a36d"
   },
   "kambrik-fabric-8.0.0-beta.2.jar": {
     "jarName": "kambrik-fabric-8.0.0-beta.2.jar",
@@ -2314,13 +2322,13 @@
     "curseForgeHash": 3326966978,
     "modrinthHash": "81c0f5641225ac6b181b6ad72b6f9d9833d031bb"
   },
-  "Quick Skin - Fabric - 1.21.1-5.0.2.jar": {
-    "jarName": "Quick Skin - Fabric - 1.21.1-5.0.2.jar",
+  "Quick Skin - Fabric - 1.21.1-5.0.3.jar": {
+    "jarName": "Quick Skin - Fabric - 1.21.1-5.0.3.jar",
     "modId": "quickskin",
     "name": "Quick Skin",
-    "version": "5.0.2",
-    "curseForgeHash": 3621697761,
-    "modrinthHash": "048e9d3ea5ec0722280592b9722751c21fd74090"
+    "version": "5.0.3",
+    "curseForgeHash": 665360718,
+    "modrinthHash": "5510029b5004c98b7afc5c13630902911ef4a532"
   },
   "quick-pack-fabric-1.5.2+1.21.1.jar": {
     "jarName": "quick-pack-fabric-1.5.2+1.21.1.jar",
@@ -2346,37 +2354,37 @@
     "curseForgeHash": 3886561619,
     "modrinthHash": "011d12caee56de47fa3f89b84c8d19461a123c2c"
   },
-  "reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar": {
-    "jarName": "reeses-sodium-options-fabric-2.2.4+mc1.21.1.jar",
+  "reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar": {
+    "jarName": "reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
     "modId": "reeses-sodium-options",
     "name": "Reese\u0027s Sodium Options",
-    "version": "2.2.4+mc1.21.1",
-    "curseForgeHash": 3042998525,
-    "modrinthHash": "552c80c3113ad346c3abcdf7c5c6cc3a02a5fb62"
+    "version": "2.2.9+mc1.21.1",
+    "curseForgeHash": 3985683529,
+    "modrinthHash": "a2f0fe5fbede0a89df5b35a40832ffc45b4609e9"
   },
-  "reliable_gliders-2.1.1+1.21.1-fabric.jar": {
-    "jarName": "reliable_gliders-2.1.1+1.21.1-fabric.jar",
+  "reliable_gliders-2.2.3+1.21.1-fabric.jar": {
+    "jarName": "reliable_gliders-2.2.3+1.21.1-fabric.jar",
     "modId": "reliable_gliders",
     "name": "Reliable Gliders",
-    "version": "2.1.1+1.21.1",
-    "curseForgeHash": 380029277,
-    "modrinthHash": "c65942cccc823a9c8df654bd93efd3caeb5afb3b"
+    "version": "2.2.3+1.21.1",
+    "curseForgeHash": 338809131,
+    "modrinthHash": "35844fb92e563476fd3e19a70280ffc098edbf40"
   },
-  "reliable_recipes-3.9.0+1.21.1-fabric.jar": {
-    "jarName": "reliable_recipes-3.9.0+1.21.1-fabric.jar",
+  "reliable_recipes-3.9.1+1.21.1-fabric.jar": {
+    "jarName": "reliable_recipes-3.9.1+1.21.1-fabric.jar",
     "modId": "reliable_recipes",
     "name": "Reliable Recipes",
-    "version": "3.9.0+1.21.1",
-    "curseForgeHash": 3983057051,
-    "modrinthHash": "a7882300239b60af323d12cfcce823bd5a9f9b4a"
+    "version": "3.9.1+1.21.1",
+    "curseForgeHash": 1452697848,
+    "modrinthHash": "f3345cc0cb5e88c7bbb039af35a1f7b84426e820"
   },
-  "reliable_remover-3.9.4+1.21.1-fabric.jar": {
-    "jarName": "reliable_remover-3.9.4+1.21.1-fabric.jar",
+  "reliable_remover-3.10.1+1.21.1-fabric.jar": {
+    "jarName": "reliable_remover-3.10.1+1.21.1-fabric.jar",
     "modId": "reliable_remover",
     "name": "Reliable Remover",
-    "version": "3.9.4+1.21.1",
-    "curseForgeHash": 3339038870,
-    "modrinthHash": "f9bc77e4ba8d6138f3230b53b8ea4fb2b9f40a78"
+    "version": "3.10.1+1.21.1",
+    "curseForgeHash": 1311075229,
+    "modrinthHash": "600d3f78d78bd99ce389c2517525a2d3d0563226"
   },
   "reliable_replacer-1.9.1+1.21.1-fabric.jar": {
     "jarName": "reliable_replacer-1.9.1+1.21.1-fabric.jar",
@@ -2386,13 +2394,13 @@
     "curseForgeHash": 2508871899,
     "modrinthHash": "2ea5c5544982942992693211dc6567fe3af29283"
   },
-  "remi-fabric-1.21.1-4.9.0.jar": {
-    "jarName": "remi-fabric-1.21.1-4.9.0.jar",
+  "remi-fabric-1.21.1-4.10.0.jar": {
+    "jarName": "remi-fabric-1.21.1-4.10.0.jar",
     "modId": "remi",
     "name": "Reliable EMI",
-    "version": "4.9.0",
-    "curseForgeHash": 3557083776,
-    "modrinthHash": "c7a2548d07bf0dbcd4f74a9b404ad6971d5a2f16"
+    "version": "4.10.0",
+    "curseForgeHash": 1528037342,
+    "modrinthHash": "cea67eda84aad3560ad40664cd1b879d2b672179"
   },
   "resourcefulconfig-fabric-1.21-3.0.11.jar": {
     "jarName": "resourcefulconfig-fabric-1.21-3.0.11.jar",
@@ -2538,13 +2546,13 @@
     "curseForgeHash": 1536154714,
     "modrinthHash": "20a77b0400ff554cb9e0a27062cb2119219bc387"
   },
-  "skinlayers3d-fabric-1.11.4-mc1.21.1.jar": {
-    "jarName": "skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+  "skinlayers3d-fabric-1.12.0-mc1.21.1.jar": {
+    "jarName": "skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
     "modId": "skinlayers3d",
     "name": "3d-Skin-Layers",
-    "version": "1.11.4",
-    "curseForgeHash": 2159008995,
-    "modrinthHash": "59b73891befcbd20a977a903eac8e212287a31f8"
+    "version": "1.12.0",
+    "curseForgeHash": 1753867867,
+    "modrinthHash": "91d1a15abc91f1cd3970d27181b80cd04c206b88"
   },
   "smallships-fabric-1.21.1-2.0.2-fabric-1.21.1.jar": {
     "jarName": "smallships-fabric-1.21.1-2.0.2-fabric-1.21.1.jar",
@@ -2610,21 +2618,21 @@
     "curseForgeHash": 1015986073,
     "modrinthHash": "63fc20fd2e39c83ced54962286f78c09dcc9268b"
   },
-  "sodium-extra-fabric-0.9.5+mc1.21.1.jar": {
-    "jarName": "sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+  "sodium-extra-fabric-0.9.7+mc1.21.1.jar": {
+    "jarName": "sodium-extra-fabric-0.9.7+mc1.21.1.jar",
     "modId": "sodium-extra",
     "name": "Sodium Extra",
-    "version": "0.9.5+mc1.21.1",
-    "curseForgeHash": 3532706252,
-    "modrinthHash": "39df00f8a5baeeeff4bf0226997e958d89fe0c93"
+    "version": "0.9.7+mc1.21.1",
+    "curseForgeHash": 3691677422,
+    "modrinthHash": "9d0cc39450b436230f7902619273111734ec27cb"
   },
-  "sodium-fabric-0.8.13+mc1.21.1.jar": {
-    "jarName": "sodium-fabric-0.8.13+mc1.21.1.jar",
+  "sodium-fabric-0.8.15+mc1.21.1.jar": {
+    "jarName": "sodium-fabric-0.8.15+mc1.21.1.jar",
     "modId": "sodium",
     "name": "Sodium",
-    "version": "0.8.13+mc1.21.1",
-    "curseForgeHash": 254184734,
-    "modrinthHash": "003c114c85ca88ef3362e018deb6aca0c682d6a1"
+    "version": "0.8.15+mc1.21.1",
+    "curseForgeHash": 2010750964,
+    "modrinthHash": "b3010f80fdc0d2b152bdf8185a614b55a910a455"
   },
   "sodium-shadowy-path-blocks-fabric-4.1.0.jar": {
     "jarName": "sodium-shadowy-path-blocks-fabric-4.1.0.jar",
@@ -2706,13 +2714,13 @@
     "curseForgeHash": 590768318,
     "modrinthHash": "ecdc06753eadd7d5d9f2a5703c6fc9ad67b3729a"
   },
-  "structure_layout_optimizer-fabric-1.0.13.jar": {
-    "jarName": "structure_layout_optimizer-fabric-1.0.13.jar",
+  "structure_layout_optimizer-fabric-1.0.14.jar": {
+    "jarName": "structure_layout_optimizer-fabric-1.0.14.jar",
     "modId": "structure_layout_optimizer",
     "name": "Structure Layout Optimizer",
-    "version": "1.0.13",
-    "curseForgeHash": 203238810,
-    "modrinthHash": "7d17ab9646d578dd634e3112708f96c028e2fbff"
+    "version": "1.0.14",
+    "curseForgeHash": 2332114109,
+    "modrinthHash": "960506a2f224b1e502a0e39b33ab1fefbfb504ec"
   },
   "structurify-fabric-2.0.43+mc1.21.1.jar": {
     "jarName": "structurify-fabric-2.0.43+mc1.21.1.jar",
