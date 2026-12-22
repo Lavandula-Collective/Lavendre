@@ -1,0 +1,55 @@
+{
+  "title": "Iridescent Moon Echoes: I",
+  "sort_order": 28,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oThe sisters' oldest journey is told beneath a sky crossed by a silver chariot. Wherever their light touched the earth, cherry blossoms opened, and people came out of their homes to watch. Sonnet, youngest of the three, is remembered in that changing light. The tale does not say where the journey ended, or why so much of the sisters' history was lost. It leaves the blossoms opening after sunset, and those below looking upward for another glimpse of the chariot.§r\n\n§8§oWhen the shifting light returns, another echo may tell what caught Sonnet’s eye below.§r",
+  "icon": {
+    "item": "minecraft:amethyst_shard"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-iridescent_moon",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/iridescent_moon/echo_i",
+      "name": "Witness Iridescent Moon on a later night",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/iridescent_moon/echo_i",
+      "name": "Witness Iridescent Moon on a later night",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:vegetable_sandwich",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "tag": "c:bread"
+        },
+        {
+          "tag": "c:crops/cabbage"
+        },
+        {
+          "item": "farmersdelight:tomato"
+        }
+      ],
+      "result": {
+        "id": "bakery:vegetable_sandwich",
+        "count": 2
+      }
+    }
+  }
+]

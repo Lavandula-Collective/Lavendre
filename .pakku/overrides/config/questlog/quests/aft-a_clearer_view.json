@@ -1,0 +1,70 @@
+{
+  "title": "A Clearer View",
+  "sort_order": 4,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "hide_when_completed": true,
+  "description": "Prepare a §5Crystal Fishing Rod§r at a Smithing Table with §5String§r and §5Amethyst Shard§r. A basic Fishing Rod can be upgraded directly; you can choose the material you have without crafting every earlier tier.\n\n§8§oA familiar rod can take a different shape in practiced hands.§r",
+  "icon": {
+    "item": "tide:crystal_fishing_rod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:amethyst_shard",
+          "icon": {
+            "item": "minecraft:amethyst_shard"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:crystal_fishing_rod",
+          "icon": {
+            "item": "tide:crystal_fishing_rod"
+          }
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "icon": "tide:crystal_fishing_rod",
+      "item": "tide:crystal_fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 10,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:magnetic_bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:amethyst_bobber"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 210,
+  "right_panel_width": 240
+}

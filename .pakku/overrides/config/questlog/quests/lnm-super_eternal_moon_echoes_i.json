@@ -1,0 +1,55 @@
+{
+  "title": "Super Eternal Moon Echoes: I",
+  "sort_order": 20,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oOne telling follows the people back from Aria's fields with more grain than a single household could keep. They filled their own stores, then carried the rest along paths between the trees. A settlement that had counted every portion could put food before a guest without first measuring what remained. Later generations remembered that evening for its open doors. The Eternal Moon's strength had reached beyond the hands that worked the soil, to everyone those hands could feed.§r\n\n§8§oA later harvest under this moon may reveal how far Aria’s care extended beyond the fields.§r",
+  "icon": {
+    "item": "minecraft:golden_carrot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-super_eternal_moon",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_eternal_moon/echo_i",
+      "name": "Witness Super Eternal Moon on a later night",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_eternal_moon/echo_i",
+      "name": "Witness Super Eternal Moon on a later night",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 25,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

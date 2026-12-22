@@ -1,0 +1,24 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:grilled_salmon_sandwich",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "tag": "c:bread"
+        },
+        {
+          "item": "minecraft:cooked_salmon"
+        },
+        {
+          "tag": "c:crops/cabbage"
+        }
+      ],
+      "result": {
+        "id": "bakery:grilled_salmon_sandwich",
+        "count": 2
+      }
+    }
+  }
+]

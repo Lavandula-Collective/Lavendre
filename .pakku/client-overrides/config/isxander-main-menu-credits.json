@@ -30,13 +30,6 @@
       {
         "clickEvent": {
           "action": "open_url",
-          "value": "https://bit.ly/LavendreMasterCatalog"
-        },
-        "text": "Open Lavendre CIT §9Master Catalog§r."
-      },
-      {
-        "clickEvent": {
-          "action": "open_url",
           "value": "https://discord.gg/DXFpzAn2fh"
         },
         "text": "Need help? Join our §9Discord§r!"

@@ -1,0 +1,6 @@
+{
+  "id": "lavendre:ships",
+  "type": "remi:regex",
+  "regex": ".*smallships.*:.*",
+  "name": "Ships"
+}

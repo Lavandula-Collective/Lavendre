@@ -104,6 +104,10 @@ Thank you to everyone who played the earlier versions, reported bugs, and helped
 - Follow any in-game prompts for resource packs that need to be downloaded separately.
 - Back up your worlds regularly.
 
+### Server Pack
+
+- [Download the Lavendre 1.0.0 server pack](https://drive.google.com/file/d/1HO4hJbc-LOkR4MpVCf6uQFlIl9skF32K/view?usp=sharing)
+
 ## Behind the Scenes
 
 - **Lavendre Core** is a required dependency for the pack, supporting our custom recipes and gameplay changes.

@@ -1,0 +1,70 @@
+{
+  "title": "The Golden Cast",
+  "sort_order": 3,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "hide_when_completed": true,
+  "description": "Prepare a §5Golden Fishing Rod§r at a Smithing Table with §5String§r and §5Gold Ingot§r. A basic Fishing Rod can be upgraded directly; you can choose the material you have without crafting every earlier tier.\n\n§8§oA familiar rod can take a different shape in practiced hands.§r",
+  "icon": {
+    "item": "tide:golden_fishing_rod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:gold_ingot",
+          "icon": {
+            "item": "minecraft:gold_ingot"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "tide:golden_fishing_rod",
+          "icon": {
+            "item": "tide:golden_fishing_rod"
+          }
+        }
+      ]
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "icon": "tide:golden_fishing_rod",
+      "item": "tide:golden_fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 8,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 8
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:golden_bobber"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 210,
+  "right_panel_width": 230
+}

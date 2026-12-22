@@ -1,0 +1,17 @@
+{
+  "config_version": "2.0.43",
+  "config_datetime": "2026-10-29_22-49-26",
+  "general": {
+    "prevent_structure_overlap": true,
+    "overlap_padding": 3
+  },
+  "structure_namespaces": [
+    {
+      "name": "global",
+      "enable_flatness_check": true
+    }
+  ],
+  "structures": [],
+  "structure_sets": [],
+  "structure_template_pools": []
+}

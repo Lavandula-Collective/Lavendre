@@ -1,0 +1,8 @@
+{
+  "name": "A Fisherman's Tale",
+  "icon": {
+    "item": "minecraft:fishing_rod"
+  },
+  "order": 5,
+  "translatable": true
+}

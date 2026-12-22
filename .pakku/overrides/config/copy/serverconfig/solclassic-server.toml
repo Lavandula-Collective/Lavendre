@@ -1,0 +1,33 @@
+
+[SolClassicSettings]
+# Maximum number of recent foods tracked for long-term decay
+# Range: 5 ~ 300
+maxFoodHistorySize = 40
+
+# Number of recent foods tracked for short-term decay
+# Range: 1 ~ 100
+maxShortFoodHistorySize = 5
+
+# Long-term nutrition reduction per consumption (0.3%)
+# Range: 0.0 ~ 1.0
+longFoodDecayModifiers = 0.003
+
+# Nutrition recovery for repeated foods in short history
+shortFoodDecayModifiers = [1.0, 0.85, 0.65, 0.45, 0.25]
+
+# Foods exempt from diminishing returns
+foodBlacklist = ["minecraft:golden_apple", "minecraft:enchanted_golden_apple"]
+
+# Basket settings
+basketBlacklist = []
+enableWickerBasket = true
+
+# Always allow food to restore at least 1 hunger point
+guaranteeMinimumNutrition = true
+
+# Prevent eating fully decayed foods
+preventEatingFullyDecayedFood = false
+
+# Tooltip settings
+enableTooltip = true
+enableItemDescription = true

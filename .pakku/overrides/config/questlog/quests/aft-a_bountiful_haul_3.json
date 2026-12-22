@@ -1,0 +1,53 @@
+{
+  "title": "A Bountiful Haul: III",
+  "sort_order": 9,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "Your patience has brought you this far. Keep casting your line and see just how much the waters have to offer.\n\n§8§oA seasoned angler knows when to keep going.§r",
+  "icon": {
+    "item": "minecraft:tropical_fish"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_bountiful_haul_2",
+      "icon": {
+        "item": "minecraft:salmon"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:stat",
+      "stat": "minecraft:fish_caught",
+      "retroactive": false,
+      "name": "Catch any 32 fish",
+      "translatable": true,
+      "icon": "minecraft:tropical_fish",
+      "required_amount": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 20,
+      "icon": "minecraft:experience_bottle",
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fishy_note",
+      "count": 6
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 16
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 210
+}

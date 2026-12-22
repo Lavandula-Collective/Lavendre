@@ -1,0 +1,134 @@
+{
+  "title": "Candied Skewers",
+  "sort_order": 13,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "Prepare a §5Candied Skewer§r. Cook §5Sugar§r into syrup in a §5Stockpot§r, following its syrup recipe, then dip a matching plain skewer into the finished syrup. The skewer acts as the serving item rather than an ingredient cooked in the pot. You only need 1 candied variety for this quest.\n\n§8§oA clear candy shell gives a familiar bite a different finish.§r",
+  "description_completed": "You've obtained a §5Candied Skewer§r, with its filling sealed beneath a sweet coating.\n\n§8§oA clear candy shell gives a familiar bite a different finish.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:candied_apple_skewer"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-preparing_skewers"
+    },
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "minecraft:sugar",
+          "icon": {
+            "item": "minecraft:sugar"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_apple_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_apple_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_sweet_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_sweet_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_glow_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_glow_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_chorus_fruit_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_caterpillar_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_caterpillar_skewer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "minecraft:sugar"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_apple_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_apple_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_sweet_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_sweet_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_glow_berry_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_glow_berry_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_chorus_fruit_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:candied_caterpillar_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:candied_caterpillar_skewer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:candied_apple_skewer"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:apple",
+      "count": 2
+    }
+  ],
+  "details_open_by_default": false,
+  "disable_details_button": true,
+  "left_panel_width": 300,
+  "right_panel_width": 230,
+  "panel_height": 210,
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false,
+  "hide_when_completed": false
+}

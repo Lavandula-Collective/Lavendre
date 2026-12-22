@@ -1,0 +1,30 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:bread_crate",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "item": "bakery:tray"
+        },
+        {
+          "tag": "c:bread"
+        },
+        {
+          "item": "bakery:baguette"
+        },
+        {
+          "item": "bakery:bun"
+        },
+        {
+          "item": "bakery:braided_bread"
+        }
+      ],
+      "result": {
+        "id": "bakery:bread_crate",
+        "count": 1
+      }
+    }
+  }
+]

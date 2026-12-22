@@ -1,0 +1,84 @@
+{
+  "title": "Cooked Lizard Tail",
+  "sort_order": 46,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've obtained §5Cooked Lizard Tail§r, an uncommon cut prepared as a cooked dish. It's one of the more unusual foods you've come across.\n\n§8§oA small discovery for a curious cook.§r",
+  "icon": {
+    "item": "naturalist:cooked_lizard_tail"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_lizard_tail",
+          "icon": {
+            "item": "naturalist:cooked_lizard_tail"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_lizard_tail",
+          "icon": {
+            "item": "naturalist:cooked_lizard_tail"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_lizard_tail"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient",
+      "icon": {
+        "item": "minecraft:egg"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "naturalist:cooked_lizard_tail",
+          "icon": {
+            "item": "naturalist:cooked_lizard_tail"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "naturalist:cooked_lizard_tail",
+          "icon": {
+            "item": "naturalist:cooked_lizard_tail"
+          }
+        }
+      ],
+      "icon": {
+        "item": "naturalist:cooked_lizard_tail"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "naturalist:cooked_lizard_tail"
+    }
+  ],
+  "details_open_by_default": false,
+  "disable_details_button": true,
+  "left_panel_width": 300,
+  "right_panel_width": 250,
+  "panel_height": 200,
+  "hide_when_completed": true
+}

@@ -10,6 +10,11 @@
     "replacement": "farmersdelight:wheat_dough"
   },
   {
+    "action": "replace_input",
+    "target": "kaleidoscope_cookery:raw_dough",
+    "replacement": "farmersdelight:wheat_dough"
+  },
+  {
     "action": "remove_recipe",
     "id": [
       "farmersdelight:wheat_dough_from_egg",

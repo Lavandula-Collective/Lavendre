@@ -1,0 +1,45 @@
+{
+  "title": "Super Eternal Moon",
+  "sort_order": 19,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've witnessed the §5Super Eternal Moon§r. The blessing on the fields grew more generous, giving the harvest enough to fill stores and leave something for others.\n\n§8§oWhen this moon rises again, its echo may tell where the overflowing harvest went.§r",
+  "icon": {
+    "item": "minecraft:golden_carrot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_eternal_moon",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_eternal_moon",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190,
+  "hide_when_completed": false
+}

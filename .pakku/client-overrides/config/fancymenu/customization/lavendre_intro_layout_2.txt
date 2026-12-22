@@ -3,13 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = io.github.aerhazu.lavendre.intro
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1791215261190
-  is_enabled = false
+  last_edited_time = 1795561316714
+  is_enabled = true
+  widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:636ed9c0-8e1f-4107-9b20-c0ed377b5f03-1791553456027] = [groups:][instances:]
+  [loading_requirement_container_meta:546fcfed-620d-4c9e-b36d-2d35905f891a-1795561230639] = [groups:][instances:]
 }
 
 customization {
@@ -228,29 +229,61 @@ decoration_overlay {
   string_lights_wind_strength = 1.0
   string_lights_flicker_speed = 1.0
   string_lights_left_center_to_top_center = true
-  string_lights_right_center_to_top_center = true
-  string_lights_bottom_left_to_top_center = false
-  string_lights_bottom_right_to_top_center = false
-  string_lights_top_left_to_top_right = true
-  string_lights_bottom_left_to_bottom_right = false
-  string_lights_loose_left_top = false
-  string_lights_loose_right_top = false
   string_lights_left_center_to_top_center_christmas_mode = false
-  string_lights_right_center_to_top_center_christmas_mode = false
-  string_lights_bottom_left_to_top_center_christmas_mode = false
-  string_lights_bottom_right_to_top_center_christmas_mode = false
-  string_lights_top_left_to_top_right_christmas_mode = false
-  string_lights_bottom_left_to_bottom_right_christmas_mode = false
-  string_lights_loose_left_top_christmas_mode = false
-  string_lights_loose_right_top_christmas_mode = false
   string_lights_left_center_to_top_center_color_hex = #FFD27A
+  string_lights_left_center_to_top_center_light_count = 0
+  string_lights_left_center_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_left_center_to_top_center_light_sizes = 
+  string_lights_left_center_to_top_center_light_colors = 
+  string_lights_right_center_to_top_center = true
+  string_lights_right_center_to_top_center_christmas_mode = false
   string_lights_right_center_to_top_center_color_hex = #FFD27A
+  string_lights_right_center_to_top_center_light_count = 0
+  string_lights_right_center_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_right_center_to_top_center_light_sizes = 
+  string_lights_right_center_to_top_center_light_colors = 
+  string_lights_bottom_left_to_top_center = false
+  string_lights_bottom_left_to_top_center_christmas_mode = false
   string_lights_bottom_left_to_top_center_color_hex = #FFD27A
+  string_lights_bottom_left_to_top_center_light_count = 0
+  string_lights_bottom_left_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_bottom_left_to_top_center_light_sizes = 
+  string_lights_bottom_left_to_top_center_light_colors = 
+  string_lights_bottom_right_to_top_center = false
+  string_lights_bottom_right_to_top_center_christmas_mode = false
   string_lights_bottom_right_to_top_center_color_hex = #FFD27A
+  string_lights_bottom_right_to_top_center_light_count = 0
+  string_lights_bottom_right_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_bottom_right_to_top_center_light_sizes = 
+  string_lights_bottom_right_to_top_center_light_colors = 
+  string_lights_top_left_to_top_right = true
+  string_lights_top_left_to_top_right_christmas_mode = false
   string_lights_top_left_to_top_right_color_hex = #FFD27A
+  string_lights_top_left_to_top_right_light_count = 0
+  string_lights_top_left_to_top_right_string_color_hex = #2B2B2BD2
+  string_lights_top_left_to_top_right_light_sizes = 
+  string_lights_top_left_to_top_right_light_colors = 
+  string_lights_bottom_left_to_bottom_right = false
+  string_lights_bottom_left_to_bottom_right_christmas_mode = false
   string_lights_bottom_left_to_bottom_right_color_hex = #FFD27A
+  string_lights_bottom_left_to_bottom_right_light_count = 0
+  string_lights_bottom_left_to_bottom_right_string_color_hex = #2B2B2BD2
+  string_lights_bottom_left_to_bottom_right_light_sizes = 
+  string_lights_bottom_left_to_bottom_right_light_colors = 
+  string_lights_loose_left_top = false
+  string_lights_loose_left_top_christmas_mode = false
   string_lights_loose_left_top_color_hex = #FFD27A
+  string_lights_loose_left_top_light_count = 0
+  string_lights_loose_left_top_string_color_hex = #2B2B2BD2
+  string_lights_loose_left_top_light_sizes = 
+  string_lights_loose_left_top_light_colors = 
+  string_lights_loose_right_top = false
+  string_lights_loose_right_top_christmas_mode = false
   string_lights_loose_right_top_color_hex = #FFD27A
+  string_lights_loose_right_top_light_count = 0
+  string_lights_loose_right_top_string_color_hex = #2B2B2BD2
+  string_lights_loose_right_top_light_sizes = 
+  string_lights_loose_right_top_light_colors = 
 }
 
 decoration_overlay {
@@ -325,6 +358,13 @@ decoration_overlay {
   confetti_color_mix_mode = true
   confetti_mouse_click_mode = false
   confetti_color_hex = #FFFFFF
+}
+
+screen_audio_settings {
+  open_audio_volume = 1.0
+  open_audio_sound_channel = master
+  close_audio_volume = 1.0
+  close_audio_sound_channel = master
 }
 
 customization {
@@ -441,7 +481,7 @@ element {
   [folder_executable_block_name:b3b33c43-9769-457e-95a0-3b8baf99a735-1788693182185] = New Folder
   [folder_executable_block_collapsed:b3b33c43-9769-457e-95a0-3b8baf99a735-1788693182185] = false
   [executable_block:365e1847-e993-4733-87ed-3636e8f694a6-1788692933806][type:generic] = [executables:b3b33c43-9769-457e-95a0-3b8baf99a735-1788693182185;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/widget/button.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -512,6 +552,10 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_base_color = #FFFD00FF
   label_scale = 1.0
   label_shadow = true
@@ -519,6 +563,8 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -529,7 +575,7 @@ element {
   [folder_executable_block_name:b3b33c43-9769-457e-95a0-3b8baf99a735-1788693182185] = New Folder
   [folder_executable_block_collapsed:b3b33c43-9769-457e-95a0-3b8baf99a735-1788693182185] = false
   [executable_block:365e1847-e993-4733-87ed-3636e8f694a6-1788692933806][type:generic] = [executables:b3b33c43-9769-457e-95a0-3b8baf99a735-1788693182185;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/button.png
+  backgroundnormal = [source:local]/config/fancymenu/assets/widget/button.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
@@ -600,6 +646,10 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_base_color = #FFFD00FF
   label_scale = 1.0
   label_shadow = true
@@ -607,6 +657,8 @@ element {
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -688,12 +740,18 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
   label_shadow = true
   nine_slice_border_x = 1
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -775,12 +833,18 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
   label_shadow = true
   nine_slice_border_x = 1
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -938,7 +1002,7 @@ element {
 
 element {
   interactable = true
-  source = Lavendre adds plenty of new content and features to explore while keeping the familiar Minecraft experience at its core. Whether you enjoy farming, building, exploring, fishing, or working through progression, there's something new to experience!%n%%n%- %#6c4c90%Stardew Valley-inspired fishing%#% with a more interactive fishing experience%n%- %#6c4c90%Reworked farming%#% with Farmer's Delight and additional crops and food%n%- %#6c4c90%Cooking & baking%#% with more recipes and ways to prepare food%n%- %#6c4c90%New building materials & tools%#% for more variety when building and decorating%n%- %#6c4c90%New biomes & world%#% content to discover while exploring%n%- %#6c4c90%Relaxed combat & difficulty%#% for a more approachable adventure%n%- %#6c4c90%Progressive quests%#% to give you goals to work toward — more coming soon!%n%- %#6c4c90%Quality-of-life features%#% that make everyday gameplay more convenient%n%%n%Lavendre is designed so you can play at your own pace. You can focus on building and farming, explore the world and its new content, or follow the progression and quests as you go.%n%%n%For full documentation of Lavendre's features, visit the [Lavendre Documentation](https://lavandula-collective.gitbook.io/site/lavendre) website.
+  source = Lavendre expands the familiar Minecraft experience beyond CITs with new content, mechanics, and discoveries. Whether you enjoy farming, cooking, building, fishing, or exploring, there's something for everyone!%n%%n%- %#6c4c90%Expanded fishing%#% with new fish, equipment, rare catches, and treasures%n%- %#6c4c90%Cozy farming%#% with Farmer's Delight, new crops, and improved farming mechanics%n%- %#6c4c90%Cooking & baking%#% with new ways to craft, new ingredients, recipes, dishes, and baked goods%n%- %#6c4c90%Artisan craftsmanship%#% with brewing, cheesemaking, pottery, and more%n%- %#6c4c90%New building materials & tools%#% for building and decorating%n%- %#6c4c90%Expanded world exploration%#% with new biomes, structures, and discoveries%n%- %#6c4c90%Relaxed combat & difficulty%#% for a more approachable adventure%n%- %#6c4c90%Optional quests%#% offering gameplay guidance, useful information, and lore without locking progression%n%- %#6c4c90%Quality-of-life improvements%#% for smoother everyday gameplay%n%%n%Lavendre lets you play at your own pace. Explore its features freely, with optional quests to guide your discoveries rather than dictate your progression.%n%%n%For full documentation, visit the [Lavendre Documentation](https://lavandula-collective.gitbook.io/site/lavendre) website.
   source_mode = direct
   shadow = false
   enable_scrolling = false
@@ -1248,8 +1312,8 @@ element {
   right_leg_x_rot_advanced_mode = false
   right_leg_y_rot_advanced_mode = false
   right_leg_z_rot_advanced_mode = false
-  left_hand_wearable = stardew_fishing:crystalline_snakehead:::false
-  right_hand_wearable = minecraft:fishing_rod:::true
+  left_hand_wearable = tide:crystalline_carp:::false
+  right_hand_wearable = tide:crystal_fishing_rod:::true
   head_wearable = :::false
   chest_wearable = backpacked:backpack:::false
   legs_wearable = fancymenu_wearable_none_dummy:::false
@@ -1812,14 +1876,14 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1082
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 2
   auto_sizing_base_gui_width = 960
-  auto_sizing_base_gui_height = 541
+  auto_sizing_base_gui_height = 540
   sticky_anchor = false
   anchor_point = mid-centered
   x = -256
-  y = 129
+  y = 153
   width = 509
   height = 10
   stay_on_screen = true

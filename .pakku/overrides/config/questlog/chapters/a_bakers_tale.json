@@ -1,0 +1,7 @@
+{
+  "name": "A Baker's Tale",
+  "order": 4,
+  "icon": {
+    "item": "bakery:bread"
+  }
+}

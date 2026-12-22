@@ -1,0 +1,14 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": [
+      "handcrafted:terracotta_bowl",
+      "handcrafted:terracotta_cup",
+      "handcrafted:terracotta_plate",
+      "handcrafted:terracotta_thin_pot",
+      "handcrafted:terracotta_wide_pot",
+      "handcrafted:terracotta_medium_pot",
+      "handcrafted:terracotta_thick_pot"
+    ]
+  }
+]

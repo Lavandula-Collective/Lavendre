@@ -1,0 +1,50 @@
+{
+  "title": "Daily Cravings",
+  "sort_order": 3,
+  "chapter": "tutorials",
+  "translatable": true,
+  "description": "§5Cravings§r are optional requests to eat particular foods. They appear in the §5thought cloud above your hotbar and in your inventory§r. Eat a displayed food to satisfy its craving.\n\nAfter a §53-day grace period§r when you first join a world, you receive §53 cravings each day§r. They reset daily. Satisfying them grants bonuses for §51 in-game day§r:\n\n§51 satisfied§r — +15% Movement Speed\n§52 satisfied§r — +20% Movement Speed, +10% Max Health\n§53 satisfied§r — +25% Movement Speed, +20% Max Health, +15% Mining Efficiency\nOnly your highest earned tier applies; the bonuses do not add together.\n\n§5Streaks:§r satisfy at least §52 of the 3 cravings each day for 3 consecutive days§r. Missing that daily target resets your streak when the next day begins.\n\nCompleting the streak grants §5+30% Movement Speed, +30% Max Health, +30% Mining Efficiency, and +20% Attack Speed§r for §53 in-game days§r. These replace the daily bonuses, and no cravings appear during those 3 reward days.\n\n§5Rerolls§r let you change a craving. You receive §53 daily§r and can save up to §510§r.\n\nFoods you have eaten or obtained can become cravings. Dishes also qualify once you have collected all their required recipes. With enough unique foods eaten, repeats can be avoided for up to §55 days§r. A smaller food history allows earlier repeats: they still satisfy cravings, but may restore less hunger under §5Food Variety§r.",
+  "icon": {
+    "item": "minecraft:golden_carrot"
+  },
+  "completed_sound": "scholar:ui.book_signed",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_complete": false,
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "quest": "questlog:g-daily_cravings",
+      "name": "Read about cravings",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 10,
+      "icon": "minecraft:experience_bottle",
+      "auto_claim": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "solclassic:wicker_basket",
+      "auto_claim": true
+    }
+  ],
+  "left_panel_width": 500,
+  "right_panel_width": 170,
+  "panel_height": 300,
+  "disable_details_button": true,
+  "prerequisites": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "minecraft:husbandry/root",
+      "name": "Eat something",
+      "icon": {
+        "item": "minecraft:apple"
+      }
+    }
+  ]
+}

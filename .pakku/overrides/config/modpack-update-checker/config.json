@@ -3,8 +3,8 @@
   "currentVersion": "",
   "modpackName": "",
   "modpackAuthor": "Lavandula Collective",
-  "modpackReleaseType": "beta",
-  "updateCheckerId": "https://raw.githubusercontent.com/Lavandula-Collective/Lavendre/master/update/preview/",
+  "modpackReleaseType": "stable",
+  "updateCheckerId": "https://raw.githubusercontent.com/Lavandula-Collective/Lavendre/master/update/stable/",
   "advanced": {
     "bccEnabled": true,
     "expandButton": false,

@@ -1,0 +1,48 @@
+{
+  "title": "A Firmer Foundation",
+  "sort_order": 1,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "hide_when_completed": true,
+  "description": "A wooden fishing rod is a good place to start, but a little improvement can go a long way. Upgrade your §6Wooden Fishing Rod§r into a §8Stone Fishing Rod§r and give your fishing craft a sturdier foundation.\n\n§8§oEven the smallest improvements can make a familiar pastime all the more rewarding.§r",
+  "icon": {
+    "item": "tide:stone_fishing_rod"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.6",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_humble_fishing_rod",
+      "icon": {
+        "item": "minecraft:fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "icon": "tide:stone_fishing_rod",
+      "item": "tide:stone_fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 4,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:fish_satchel"
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:incandescent_bait",
+      "count": 16
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 200,
+  "right_panel_width": 230
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Super Frost Moon",
+  "sort_order": 23,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've experienced the §5Super Frost Moon§r. The usual spawning of monsters fell still, and a measure of resistance accompanied the cold calm. Canon's protection was felt more strongly through the night.\n\n§8§oIf that deep quiet returns, perhaps you will hear what the watchers remembered of it.§r",
+  "icon": {
+    "item": "minecraft:blue_ice"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_frost_moon",
+      "icon": {
+        "item": "minecraft:blue_ice"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190,
+  "hide_when_completed": false
+}

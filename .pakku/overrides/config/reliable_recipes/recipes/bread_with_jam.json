@@ -1,0 +1,21 @@
+[
+  {
+    "action": "add_recipe",
+    "id": "lavendre:bread_with_jam",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "tag": "c:bread"
+        },
+        {
+          "tag": "c:jams"
+        }
+      ],
+      "result": {
+        "id": "bakery:bread_with_jam",
+        "count": 5
+      }
+    }
+  }
+]

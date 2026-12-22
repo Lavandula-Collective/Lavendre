@@ -1,0 +1,7 @@
+{
+  "name": "Letters from Afar",
+  "order": 11,
+  "icon": {
+    "item": "envelope:letter_and_quill"
+  }
+}

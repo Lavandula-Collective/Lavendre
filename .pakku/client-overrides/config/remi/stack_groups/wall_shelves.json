@@ -1,0 +1,9 @@
+{
+  "id": "lavendre:wall_shelves",
+  "type": "remi:regex",
+  "regex": "minecraft:.*shelf.*",
+  "exclusions": [
+    "minecraft:chiseled_bookshelf",
+    "minecraft:bookshelf"
+  ]
+}

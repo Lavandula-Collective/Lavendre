@@ -1,0 +1,28 @@
+[
+  {
+    "action": "remove_recipe",
+    "id": "kaleidoscope_cookery:raw_bamboo_tube_rice"
+  },
+  {
+    "action": "add_recipe",
+    "id": "lavendre:raw_bamboo_tube_rice",
+    "recipe": {
+      "type": "minecraft:crafting_shapeless",
+      "ingredients": [
+        {
+          "item": "minecraft:bamboo"
+        },
+        {
+          "item": "farmersdelight:rice"
+        },
+        {
+          "tag": "c:raw_meats"
+        }
+      ],
+      "result": {
+        "id": "kaleidoscope_cookery:raw_bamboo_tube_rice",
+        "count": 1
+      }
+    }
+  }
+]

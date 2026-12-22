@@ -1,0 +1,55 @@
+{
+  "title": "Super Eternal Moon Echoes: III",
+  "sort_order": 22,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§o“I could draw the sea across this field, but a single seed asks for something more careful. Leave the roots beneath the trees. Let the young animals find their mothers. I have strength enough to move a tide, and patience enough to wait beside what is still growing.”\n— Attributed to Aria§r",
+  "icon": {
+    "item": "minecraft:golden_carrot"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-super_eternal_moon_echoes_ii",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_eternal_moon/echo_iii",
+      "name": "Witness Super Eternal Moon on a later night",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_eternal_moon/echo_iii",
+      "name": "Witness Super Eternal Moon on a later night",
+      "icon": {
+        "item": "minecraft:golden_carrot"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

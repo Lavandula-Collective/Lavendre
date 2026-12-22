@@ -3,6 +3,8 @@ import crafttweaker.api.item.IItemStack;
 import crafttweaker.api.loot.condition.LootConditions;
 
 val flowers = <tag:block:minecraft:flowers>;
+val leaves = <tag:block:minecraft:leaves>;
+val saplings = <tag:block:minecraft:saplings>;
 
 val exceptions = [
     <item:minecraft:chorus_flower>,
@@ -52,9 +54,10 @@ loot.modifiers.register(
     LootConditions.none(),
     (drops, context) => {
         if (context.blockState != null && context.blockState.block in flowers) {
-            val flowerItem = context.blockState.block.asItem().defaultInstance;
+            val block = context.blockState.block;
+            val flowerItem = block.asItem().defaultInstance;
 
-            if (flowerItem in exceptions) {
+            if (block in leaves || block in saplings || flowerItem in exceptions) {
                 return drops;
             }
 

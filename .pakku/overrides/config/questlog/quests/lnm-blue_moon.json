@@ -1,0 +1,45 @@
+{
+  "title": "Blue Moon",
+  "sort_order": 3,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've witnessed the §5Blue Moon§r. Fortune favored your work, experience came more readily, and anvil and enchanting costs were lighter. Canon's pale moon had taken on the blue light associated with its distant passage.\n\n§8§oWhen the blue light returns, its echo may tell how Canon’s favor reached the people below.§r",
+  "icon": {
+    "item": "minecraft:lapis_lazuli"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/blue_moon",
+      "icon": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/blue_moon",
+      "icon": {
+        "item": "minecraft:lapis_lazuli"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190,
+  "hide_when_completed": false
+}

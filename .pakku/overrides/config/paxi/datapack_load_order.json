@@ -1,6 +1,7 @@
 {
   "loadOrder": [
     "--user--",
-    "datapacks/Lavendre Core"
+    "lavendre_core:lavendre_core_data",
+    "datapacks/lavendre_core_data"
   ]
 }

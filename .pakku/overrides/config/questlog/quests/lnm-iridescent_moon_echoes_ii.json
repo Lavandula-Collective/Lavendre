@@ -1,0 +1,55 @@
+{
+  "title": "Iridescent Moon Echoes: II",
+  "sort_order": 29,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oSonnet was remembered as the sister most likely to linger over a light below. A lantern outside a mine, a window in a hillside, a boat still moving after sunset: each seemed to hold her attention. Her keen sight could follow a hunter across dark country, yet the stories say she watched just as closely when that hunter returned to an ordinary meal. Perhaps this was why people kept a light at the door when her colors appeared, even after the chariot itself had passed from memory.§r\n\n§8§oIf you meet that light again, listen for the words the lantern keepers attributed to Sonnet.§r",
+  "icon": {
+    "item": "minecraft:amethyst_shard"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-iridescent_moon_echoes_i",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/iridescent_moon/echo_ii",
+      "name": "Witness Iridescent Moon on a later night",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/iridescent_moon/echo_ii",
+      "name": "Witness Iridescent Moon on a later night",
+      "icon": {
+        "item": "minecraft:amethyst_shard"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

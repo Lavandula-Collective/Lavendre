@@ -1,0 +1,84 @@
+{
+  "title": "Chorus Fruit Skewer",
+  "sort_order": 268,
+  "chapter": "a_tale_of_flavors",
+  "translatable": true,
+  "description": "You've discovered a §5Chorus Fruit Skewer§r. The chorus fruit filling is threaded onto a stick, ready for a candy coating.\n\n§8§oA simple stick gives the next preparation somewhere to begin.§r",
+  "icon": {
+    "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "requirements": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+      }
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:atof-the_first_ingredient"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "item": "kaleidoscope_cookery:chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+          }
+        },
+        {
+          "type": "questlog:item_craft",
+          "item": "kaleidoscope_cookery:chorus_fruit_skewer",
+          "icon": {
+            "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+          }
+        }
+      ],
+      "icon": {
+        "item": "kaleidoscope_cookery:chorus_fruit_skewer"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "icon": "minecraft:experience_bottle"
+    },
+    {
+      "type": "questlog:item",
+      "item": "kaleidoscope_cookery:chorus_fruit_skewer",
+      "count": 1
+    }
+  ],
+  "details_open_by_default": false,
+  "disable_details_button": true,
+  "left_panel_width": 300,
+  "right_panel_width": 200,
+  "panel_height": 200,
+  "hide_when_completed": true,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": false
+}

@@ -1,0 +1,7 @@
+[
+  {
+    "action": "replace_input",
+    "target": "farmersdelight:fried_rice",
+    "replacement": "kaleidoscope_cookery:delicious_egg_fried_rice"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "toolSlot": {
+    "indicatorX": 3,
+    "indicatorY": 0,
+    "inventoryX": 0,
+    "inventoryY": 0,
+    "inventoryAnchor": "CENTER",
+    "indicatorHoldMs": 260,
+    "fade": true,
+    "invertRightClick": false,
+    "hideInCreative": true
+  }
+}

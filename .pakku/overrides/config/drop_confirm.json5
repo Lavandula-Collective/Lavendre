@@ -104,7 +104,25 @@
     "tide:fishing_journal",
     "magnumtorch:amethyst_magnum_torch",
     "magnumtorch:diamond_magnum_torch",
-    "magnumtorch:emerald_magnum_torch"
+    "magnumtorch:emerald_magnum_torch",
+    "bakery:bread_knife",
+    "farmersdelight:flint_knife",
+    "farmersknives:copper_knife",
+    "farmersdelight:iron_knife",
+    "farmersdelight:golden_knife",
+    "farmersdelight:diamond_knife",
+    "farmersdelight:netherite_knife",
+    "kaleidoscope_cookery:kitchen_shovel",
+    "kaleidoscope_cookery:gold_kitchen_knife",
+    "kaleidoscope_cookery:iron_kitchen_knife",
+    "kaleidoscope_cookery:diamond_kitchen_knife",
+    "kaleidoscope_cookery:netherite_kitchen_knife",
+    "kaleidoscope_cookery:sickle",
+    "kaleidoscope_cookery:netherite_kitchen_knife",
+    "kaleidoscope_cookery:diamond_kitchen_knife",
+    "kaleidoscope_cookery:iron_kitchen_knife",
+    "kaleidoscope_cookery:gold_kitchen_knife",
+    "kaleidoscope_cookery:kitchen_shovel"
   ],
 
   // Specific items added with the keybind, matched by their exact data

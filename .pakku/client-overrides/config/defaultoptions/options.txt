@@ -48,8 +48,8 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:[]
-incompatibleResourcePacks:[]
+resourcePacks:["vanilla","fabric","file/Mizuno\u0027s 16 Craft JE+CIT 1.21.1-1.0-LC.zip","file/Tinker_1.21.1-1.0.zip","file/Modern Mizunos v0.5.2.zip","lavendre_core:lavendre_core_resources","file/Mizuno Connected Texture 2.6.zip","file/Mizuno\u0027s Connected Glass 1.4.zip","file/Mizuno\u0027s Better Crops 1.3.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+Player-v1.1.zip","file/Mizuno x Fresh Animations 5.1 (1.20+).zip","file/Mizuno\u0027s Allay Variants 1.3.zip","file/Mizuno\u0027s Cow Variant x FA 2.2.zip","file/Mizuno\u0027s Fox Variant\u0027s.zip","file/Mizuno\u0027s Chicken Variant x FA.zip","file/Mizuno\u0027s Pig Variant x FA 2.2.zip","file/BOP - Mizuno\u0027s Style 1.21.1.zip","file/Mizuno\u0027s x Ube\u0027s Delight 1.1.zip","file/Mizuno\u0027s x Rustic Delight 1.2.zip","file/Mizuno\u0027s x Farmer\u0027s Delight 1.5.zip","file/Mizuno\u0027s x Display Delight.zip","file/Mizuno\u0027s x Brewin\u0027 And Chewin\u0027.zip","file/Mizuno Eating Animation.zip","file/Mizuno\u0027s x Comforts 1.1.zip","file/Mizuno\u0027s x Letsdo Farm and Charm 1.1.zip","file/Mizuno\u0027s x Letsdo Bakery 1.1.zip","file/Mizuno\u0027s x Handcrafted.zip","file/Mizuno Emissive Ores.zip","file/Bibliophilia 1.17 (1.21.1).zip","file/appleskin for mizunos.zip","file/mod-descriptions-v12.0.zip","file/PS Shielded - Xaero Frame 1.0.0.zip","minecraft:supporteatinganimation","minecraft:udsupporteatinganimation","minecraft:udpresencefootsteps","file/Icon Xaero\u0027s 1.22.zip","obscure_tooltips/packs/vibrant_tooltips","file/Enchant Display v.1.8.zip","file/§a§lVocal Villagers §r§71.4.zip","file/Firefly to Fairy.zip","file/Better-Leaves-9.6.zip","file/Invisible-Item-Frames-V6.zip","punchy:punchy","file/Serified Font v1.2.zip","file/[MEGA] Ghoulcraft 2.1.zip","file/Mizuno\u0027s Hat Variants 1.2.zip","file/Aer\u0027s Timber Framed v1.1.zip","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","moonlight:merged_pack"]
+incompatibleResourcePacks:["file/Mizuno Eating Animation.zip","file/PS Shielded - Xaero Frame 1.0.0.zip","file/Firefly to Fairy.zip"]
 lastServer:
 lang:en_us
 chatVisibility:0
@@ -89,12 +89,12 @@ telemetryOptInExtra:false
 onboardAccessibility:false
 menuBackgroundBlurriness:3
 soundCategory_master:1.0
-soundCategory_music:0.056338027119636536
+soundCategory_music:0.10915492957746478
 soundCategory_record:0.3591549295774648
 soundCategory_weather:0.5
 soundCategory_block:0.30633802816901406
 soundCategory_hostile:0.5035211267605634
-soundCategory_neutral:0.5070422535211268
+soundCategory_neutral:0.0
 soundCategory_player:0.7077464788732394
 soundCategory_ambient:1.0
 soundCategory_voice:1.0
@@ -105,3 +105,5 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
+musicToast:"never"
+musicFrequency:"DEFAULT"

@@ -1,0 +1,54 @@
+{
+  "title": "The Finest Catch",
+  "sort_order": 6,
+  "chapter": "a_fishermans_tale",
+  "translatable": true,
+  "description": "There is still one material beyond diamond. Upgrade your §bDiamond Fishing Rod§r into a §5Netherite Fishing Rod§r and bring your craftsmanship to its finest form.\n\n§8§oFrom humble beginnings to the rarest materials, every cast has brought you a little further.§r",
+  "description_completed": "Your journey as an angler has come a long way, from a humble wooden rod to the finest equipment the world has to offer. With a §5Netherite Fishing Rod§r in hand, your craftsmanship has reached its highest form.\n\n§8§oYet even the finest rod cannot promise what lies beneath the surface. There will always be another cast, another catch, and another mystery waiting in the waters.§r",
+  "icon": {
+    "item": "tide:netherite_fishing_rod"
+  },
+  "completed_sound": "minecraft:ui.toast.challenge_complete",
+  "triggered_sound": "minecraft:item.goat_horn.sound.5",
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:aft-a_lasting_craft",
+      "icon": {
+        "item": "tide:diamond_fishing_rod"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "icon": "tide:netherite_fishing_rod",
+      "item": "tide:netherite_fishing_rod"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "icon": "minecraft:experience_bottle",
+      "experience": 30,
+      "levels": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:lucky_bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:magnetic_bait",
+      "count": 16
+    },
+    {
+      "type": "questlog:item",
+      "item": "tide:netherite_bobber"
+    }
+  ],
+  "left_panel_width": 300,
+  "panel_height": 210,
+  "right_panel_width": 250
+}

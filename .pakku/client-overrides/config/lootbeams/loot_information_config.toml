@@ -2,14 +2,14 @@
 version = 0
 
 [lootInformationControl]
-loot_information_status = "NONE"
+loot_information_status = "NAME_AND_RARITY_IN_NAMETAG"
 showInfoForAllItem = false
 
 [rarity]
-showRarityFor = "RARE"
+showRarityFor = "NONE"
 
 [nameTag]
-render_name_tag_on_look = true
+render_name_tag_on_look = false
 add_text_border = true
 render_stack_count = true
 name_tag_look_sensitivity = 0.018
@@ -19,7 +19,7 @@ name_tag_scale = 1.0
 name_tag_y_offset = 0.75
 
 [tooltips]
-render_tooltips_on_crouch = true
+render_tooltips_on_crouch = false
 TooltipsAtCenter = "Custom"
 offsetXFromLeft = 10
 offsetYFromBottom = 72

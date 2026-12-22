@@ -1,0 +1,45 @@
+{
+  "title": "Eternal Moon",
+  "sort_order": 7,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "You've experienced the §5Eternal Moon§r, and the fields offered a fuller harvest. Aria's blessing left more to carry home, store for later, and keep for another planting.\n\n§8§oAnother night beneath Aria’s moon may bring back the story of the people who kept its harvest.§r",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/eternal_moon",
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/eternal_moon",
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 100,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 320,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 190,
+  "hide_when_completed": false
+}

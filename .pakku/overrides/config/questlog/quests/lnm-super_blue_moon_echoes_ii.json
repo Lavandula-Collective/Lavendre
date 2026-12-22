@@ -1,0 +1,55 @@
+{
+  "title": "Super Blue Moon Echoes: II",
+  "sort_order": 17,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§oCanon was said to have listened closely when people spoke of things they had failed to make. To her, a ruined enchantment or a tool worn beyond repair belonged to the story of someone still learning the world. On the brightest blue nights, they were given another chance to work. She did not ask that every effort become remarkable. The old tales give as much room to a repaired hoe as to a blade carried home from a great battle.§r\n\n§8§oWhen that bright blue light returns, you may hear what Canon was said to tell those who began again.§r",
+  "icon": {
+    "item": "minecraft:heart_of_the_sea"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-super_blue_moon_echoes_i",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_blue_moon/echo_ii",
+      "name": "Witness Super Blue Moon on a later night",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/super_blue_moon/echo_ii",
+      "name": "Witness Super Blue Moon on a later night",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 50,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 260,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}

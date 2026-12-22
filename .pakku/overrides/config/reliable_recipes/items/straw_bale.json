@@ -1,0 +1,12 @@
+[
+  {
+    "action": "replace_input",
+    "target": "kaleidoscope_cookery:rice_panicle",
+    "replacement": "farmersdelight:rice_panicle"
+  },
+  {
+    "action": "replace_output",
+    "target": "kaleidoscope_cookery:rice_panicle",
+    "replacement": "farmersdelight:rice_panicle"
+  }
+]

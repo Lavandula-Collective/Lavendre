@@ -1,0 +1,55 @@
+{
+  "title": "Eternal Moon Echoes: III",
+  "sort_order": 10,
+  "chapter": "lullaby_of_the_new_moon",
+  "translatable": true,
+  "description": "§8§o“The tide returns because it has somewhere to go. Keep a little grain for the earth, and a place at your table for the one still on the road. I would have my light find you living here again, long after this harvest has been forgotten.”\n— Attributed to Aria§r",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "completed_sound": "minecraft:item.goat_horn.sound.5",
+  "toast_on_unlock": false,
+  "toast_on_complete": true,
+  "show_popup_on_unlock": true,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:lnm-eternal_moon_echoes_ii",
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    },
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/eternal_moon/echo_iii",
+      "name": "Witness Eternal Moon on a later night",
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "advancement": "lavendre_core:lunar_events/lullabyofthenewmoon/eternal_moon/echo_iii",
+      "name": "Witness Eternal Moon on a later night",
+      "icon": {
+        "item": "minecraft:wheat"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 75,
+      "levels": false,
+      "icon": "minecraft:experience_bottle"
+    }
+  ],
+  "left_panel_width": 350,
+  "panel_height": 220,
+  "details_open_by_default": false,
+  "disable_details_button": false,
+  "right_panel_width": 270,
+  "hide_when_completed": false
+}
