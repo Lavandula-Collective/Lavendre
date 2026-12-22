@@ -106,7 +106,7 @@ Thank you to everyone who played the earlier versions, reported bugs, and helped
 
 ### Server Pack
 
-- [Download the Lavendre 1.0.0 server pack](https://drive.google.com/file/d/1XPpp85bKUrnKBQhvM0ckK4lGtFfTVj8J/view?usp=sharing)
+- [Download the Lavendre 1.0.0 server pack](https://drive.google.com/file/d/1HO4hJbc-LOkR4MpVCf6uQFlIl9skF32K/view?usp=sharing)
 
 ## Behind the Scenes
 
